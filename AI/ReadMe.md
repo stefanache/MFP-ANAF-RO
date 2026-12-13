@@ -129,3 +129,29 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
     -- [GitHub Server](https://github.com/github/github-mcp-server): Manages code repositories.<br/>
    
  - [...](https://www.google.com/search?sca_esv=84558b4239d0d7dc&rlz=1C1CHBF_enRO1132RO1132&sxsrf=AHTn8zodTjyFI8fCpe_f4uB7jP6L0__2yg:1743498593387&q=python+llm+IFRS,IAS+IFRS+SIC&udm=2&fbs=ABzOT_BYhiZpMrUAF0c9tORwPGlsodhGu4F1UEhEeTehlBu7020oMQ7aBpF-aNynCVlndtbrl-4J-rajucdRXcWuI2dKH9PAaK3ysaU0BSsPt4nUY66XgK_i1ksX1t7wbJ4XlSN3_Sovl3KlCML7ME1cwouhGns_CkbpeIPnBxJEJSEGrnnH0JwIXbOS9r6Vd51OJD3AQnYmg6tzAhwyAP9i66uHsY6dbQ&sa=X&ved=2ahUKEwjF4syyvraMAxWsBdsEHYEZI0cQtKgLegQIDhAB&biw=1920&bih=911&dpr=1)
+
+   Daca aveti instalat un agent-AI precum OpenCode:
+   <code>
+# Ctrl+Alt+T - deschideti o fereastra terminal noua   
+DOMENIU="opencode.ai"
+CALE="v2/install"
+curl -fsSL "https://${DOMENIU}/${CALE}" | bash
+source ~/.bashrc
+opencode
+   </code
+   si bineinteles cURL
+   <code>
+   </code>
+   puteti rula direct de sub agent(aici OpenCode) czi(via cURL) de servicii web ale ANAF-ului:
+   <code>
+curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+  -H "Content-Type: application/json" \
+  -d '[
+    {
+      "cui": 14399840,
+      "data": "2026-12-13"
+    }
+  ]'
+   </code).
+   
+Pentru asta dupa ce ati deschis **OpenCode** in fereastra-shell/cli a terminalului Ubuntu 24.04 LTS(opencode), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* !
