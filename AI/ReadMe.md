@@ -143,7 +143,7 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
  source ~/.bashrc
  opencode</code>
    
-- ... si bineinteles,... avand instalate **cURL**(pt transmiterea cererii catre web-serviciul **ANAF**) si ***Jq**(pt formatea raspunsului primit de la ANAF)...
+- ... si bineinteles,... avand instalate **cURL**(pt transmiterea cererii catre web-serviciul **ANAF**) si **Jq**(pt formatea raspunsului primit de la ANAF)...
 
 <code>sudo apt update && sudo apt install curl -y
 sudo apt update && sudo apt install -y jq</code>,
