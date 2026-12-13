@@ -157,7 +157,7 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
     }
   ]'</code>
    
-- Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu/utilizand cda de sub opencode: **/models** urmata de tasta *enter* si apoi scriind **big** ca intrare pt *search* ! 
+- Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu/utilizand cda de sub **opencode**: **/models** urmata de tasta *enter* si apoi scriind **big** ca intrare pt *search* ! 
 
 Abia dupa ce ati ales/selectat/schimbat acel **LLM**( in acest caz **Big Pickle**) de sub **OpenCode**, puteti executa acea comanda **cURL**(de mai sus, si... tot de sub **OpenCode**) ca si cand ati fi executat-o direct de sub ***shell/CLI/BASH***!
 
