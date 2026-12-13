@@ -209,9 +209,9 @@ Iata ce a raspuns:
 
 <code>
  
- <b>/skills</b>
+ <b>/skills</b> #afiseaza inclusiv <b>skill</b>-ul nou-generat/creat de catre AI-Agentul <b><u>OpenCode</u></b>: <b>interpret-curl</b>
  
- <b>@interpret-curl --cui 14399840</b>
+ <b>@interpret-curl --cui 14399840</b> # testam <b>skill</b>-ul sa vedem ce produce....
  <pre>
  skill  interpret-curl 
 +1 command
