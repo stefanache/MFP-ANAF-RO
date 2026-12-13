@@ -341,7 +341,7 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
  Build · Big Pickle · 18.7s · 122.2 tok/s</pre></code>
 
- - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat cateva dintre comenzile oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut genera chiar eu, manual dar... desigur mult mai greu!!!:):
+ - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat(manual) cateva dintre comenzile-shell oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut genera chiar eu, manual dar... desigur mult mai greu!!!:):
 
 <code>
 <b>clear</b>
