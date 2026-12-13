@@ -341,7 +341,8 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
  Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
 
  - De curiozitate am deschis in paralel o alta fereastra terminal si am incercat cateva dintre comenzile oferite in raspuns:
-   <pre><b>cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
+
+<code><b>cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
 ---
 name: interpret-curl
 description: "Interprets curl/API JSON output as a formatted table using shell + jq. Useful for quickly viewing API responses, especially AFN/ARF tax services, company data (CUI), or any JSON API output."
@@ -481,4 +482,4 @@ flowchart TD
     I --> End
 ```nelu@master:~$ 
 
-</pre>
+</code>
