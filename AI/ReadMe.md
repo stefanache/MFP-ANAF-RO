@@ -175,7 +175,7 @@ Diferenta/Deosebirea(**OpenCode** versus(vs.) **shell/cli/bash**) este/ar fi ca.
 
 Dupa ce i-am cerut sa interpreteze rezultatul(**ai putea sa-l scrii interpretat sub forma de tabel ?**), iata ce mi-a oferit:
 
-<code>ai putea sa-l scrii interpretat sub forma de tabel ?
+<code><b>ai putea sa-l scrii interpretat sub forma de tabel ?</b>
 +1 thought
 Sigur, iată interpretarea datele API afișată ca tabel:
 Camp	Valoare
@@ -202,7 +202,7 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 
 **OpenCode**/**Big-Pickle** a efectuat acest lucru si dupa ce am verificat ca-l vad la **/skills* si ca functioneaza am cerut sa vad ce a rezultat din aceasta cerere:
 
-<code>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</code>
+<code><b>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</b></code>
 
 Iata ce a raspuns:
 
