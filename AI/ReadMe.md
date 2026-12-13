@@ -136,32 +136,26 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua :
 
-   <code>
-DOMENIU="opencode.ai"
+<code>DOMENIU="opencode.ai"
 CALE="v2/install"
 curl -fsSL "https://${DOMENIU}/${CALE}" | bash
 source ~/.bashrc
-opencode
-   </code>
+opencode</code>
    
 - ... si bineinteles avand instalat cURL...
 
-   <code>
-sudo apt update && sudo apt install curl -y
-   </code>,
+<code>sudo apt update && sudo apt install curl -y</code>,
 
 - ... puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
 
-   <code>
-curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+<code>curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
   -H "Content-Type: application/json" \
   -d '[
     {
       "cui": 14399840,
       "data": "2026-12-13"
     }
-  ]'
-   </code>.
+  ]'</code>.
    
 - Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* ! 
 
