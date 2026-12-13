@@ -172,3 +172,28 @@ cui:  14399840
 
 
 Diferenta/Deosebirea(**OpenCode** versus(vs.) **shell/cli/bash**) este/ar fi ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) sa il poata intelege mult mai usor(*human-redable*:).
+
+Dupa ce i-am cerut sa interpretese resultatul(ai putea sa-l scrii interpretat sub forma de tabel ?), iata ce mi-a oferit:
+
+<code>ai putea sa-l scrii interpretat sub forma de tabel ?
++1 thought
+Sigur, iată interpretarea datele API afișată ca tabel:
+Camp	Valoare
+Data consultației	2026-12-13
+CUI	14399840
+Denumire companie	DANTE INTERNATIONAL SA
+Status înregistrare	INREGISTRAT din data 29.08.2006
+Data înregistrării	2002-01-23
+Status RO-e-Factura	FALS
+Nr. înregistrare COM	J2002000372404
+Cod CAEN	4754
+TVA activ?	DA (scpTVA: true)
+Perioada TVA	Începând din 2002-02-01 (active)
+Adresă sediu social	Şos. Virtuţii, nr. 148, Sector 6, Bucureşti
+Cod postal sediu	60787
+Judet sediu	MUNICIPIUL BUCUREŞTI (cod 40, Auto: B)
+Adresă domiciliu fiscal	Str. Gara Herăstrău, nr. 6, Sector 2, Bucureşti
+Cod postal domiciliu	(vid)
+Judet domiciliu	MUNICIPIUL BUCUREŞTI (cod 40, Auto: B)
+ţară	(nu specificată explicit, presupun România)
+Note: Compania are înscrierea în Registrul Comerţului din 2002 și este activă pentru TVA din 2002-02-01. Adresa socială și fiscală coincide în același clădire Globalworth Square, dar sectorii diferă (Sector 6 vs Sector 2).</code>
