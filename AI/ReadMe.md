@@ -130,7 +130,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
    
  - [...](https://www.google.com/search?sca_esv=84558b4239d0d7dc&rlz=1C1CHBF_enRO1132RO1132&sxsrf=AHTn8zodTjyFI8fCpe_f4uB7jP6L0__2yg:1743498593387&q=python+llm+IFRS,IAS+IFRS+SIC&udm=2&fbs=ABzOT_BYhiZpMrUAF0c9tORwPGlsodhGu4F1UEhEeTehlBu7020oMQ7aBpF-aNynCVlndtbrl-4J-rajucdRXcWuI2dKH9PAaK3ysaU0BSsPt4nUY66XgK_i1ksX1t7wbJ4XlSN3_Sovl3KlCML7ME1cwouhGns_CkbpeIPnBxJEJSEGrnnH0JwIXbOS9r6Vd51OJD3AQnYmg6tzAhwyAP9i66uHsY6dbQ&sa=X&ved=2ahUKEwjF4syyvraMAxWsBdsEHYEZI0cQtKgLegQIDhAB&biw=1920&bih=911&dpr=1)
 
-   Daca aveti instalat un **Agent-AI** precum **OpenCode**...ceva de genul...
+   Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua :
    <code>
@@ -159,4 +159,6 @@ Pentru asta dupa ce ati deschis **OpenCode** in fereastra-shell/cli a terminalul
 
 Abia dupa ce ati ales acel **LLM**( in acest caz **Big Pickle**) puteti executa acea comanda **cURL**(de mai sus) ca si cand ati fi executat-o de sub shell direct.
 
-Diferenta este ca de sub agent rezultatul intors nu mai este atat de neprietenos la citit deoarece **LLM**-ul il va interpreta/parsa si-l va reda intr-un mod pe care utilizatoroul il va intelege mult mai usor(*human-redable*)
+**OpenCode** va trimite shell-ului spre executie acea comanda iar shellul folosind cURL-ul deja instalat il va trimite la ANAF si apoi va primi rezultatul(destul de greu de citit dar nu imposibil!!!).
+
+Diferenta(**OpenCode** versus(vs.) **shell/cli/bash**) este ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) il va intelege mult mai usor(*human-redable*:).
