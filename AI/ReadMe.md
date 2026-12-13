@@ -372,7 +372,7 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
 
  <b>cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
----1---
+
 name: interpret-curl
 description: "Interprets curl/API JSON output as a formatted table using shell + jq. Useful for quickly viewing API responses, especially AFN/ARF tax services, company data (CUI), or any JSON API output."
 ---
@@ -521,7 +521,6 @@ flowchart TD
 1 directory, 1 file
 
 <b>cat $HOME/bin/interpret-curl</b>
----2---
 
 #!/bin/bash
 # interpret-curl - Format curl/API JSON output as a table using shell + jq
