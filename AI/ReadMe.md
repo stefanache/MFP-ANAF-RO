@@ -273,8 +273,9 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 <b>$ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt</b>
  
 (47 earlier lines)
-Domiciliu fiscal:
-  Strada: Str. Gara Herăstrău, nr. 6
+
+ Domiciliu fiscal:
+  Strada:     Str. Gara Herăstrău, nr. 6
   Localitate: Sector 2 Mun. Bucureşti, sector 2
   Cod postal: 
 
@@ -334,6 +335,6 @@ Fișiere generate:
 20  (gol)                                 → dcod_Postal
 /tmp/interpret-curl-raw.json conține JSON-ul complet ANAF: date_generale (inclusiv adresa completă, cod poștal, forma de proprietate, organ fiscal competent), inregistrare_scop_Tva, inregistrare_RTVAI, stare_inactiv, inregistrare_SplitTVA, adresa_sediu_social, adresa_domiciliu_fiscal, plus notFound: [].
 
- Observație: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
+ <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
  Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
