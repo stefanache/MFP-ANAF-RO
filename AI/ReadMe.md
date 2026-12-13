@@ -134,7 +134,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
 
    Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
-- Ctrl+Alt+T - deschideti o fereastra terminal noua :
+- Ctrl+Alt+T - deschideti o fereastra terminal noua : ....si instalati **OpenCode**...
 
 <code>clear
 DOMENIU="opencode.ai"
@@ -143,12 +143,12 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
  source ~/.bashrc
  opencode</code>
    
-- ... si bineinteles avand instalat cURL(pt transmiterea cererii catre web-serviciul ANAF) si Jq(pt formatea raspunsului primit de la ANAF)...
+- ... si bineinteles,... avand instalate **cURL**(pt transmiterea cererii catre web-serviciul **ANAF**) si ***Jq**(pt formatea raspunsului primit de la ANAF)...
 
 <code>sudo apt update && sudo apt install curl -y
 sudo apt update && sudo apt install -y jq</code>,
 
-- ... puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
+- ... puteti rula(dupa ce le veti fi incercat/testat deja/in prealabil de sub **shell/CLI/bash**)... direct de sub **AI-Agent**(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
 
 <code>clear
 TODAY=$(date +%Y-%m-%d)
