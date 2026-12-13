@@ -197,3 +197,120 @@ Cod postal domiciliu	(vid)
 Judet domiciliu	MUNICIPIUL BUCUREŞTI (cod 40, Auto: B)
 ţară	(nu specificată explicit, presupun România)
 Note: Compania are înscrierea în Registrul Comerţului din 2002 și este activă pentru TVA din 2002-02-01. Adresa socială și fiscală coincide în același clădire Globalworth Square, dar sectorii diferă (Sector 6 vs Sector 2).</code>
+
+Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-shell de mai sus(cele care care in final lanseaza **cURL**-ul) impreuna cu **jq**(ca interpretor al rezultatului json receptionat de la ANAF) si sa scrie un interprrtor in bash(shell/**.sh**) iar dupa aceea sa creeze pt acesta si un skill.md astfel ca munca sa nu o mai repet pe viitor.
+
+**OpenCode**/**Big-Pickle** a efectuat acest lucru si dupa ce am verificat ca-l vad la **/skills* si ca functioneaza am cerut sa vad ce a rezultat din aceasta cerere:
+
+<code>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</code>
+
+Iata ce a raspuns:
+
+<pre>/skills
+ 
+ @interpret-curl --cui 14399840
+ skill  interpret-curl 
++1 command
+============================================================
+API RESPONSE TABLE
+============================================================
+Data consultației: 2026-12-13
+CUI: 14399840
+Denumire: DANTE INTERNATIONAL SA
+Status înregistrare: INREGISTRAT din data 29.08.2006
+Data înregistrării: 2002-01-23
+Status RO-e-Factura: false
+Nr. înregistrare COM: J2002000372404
+Cod CAEN: 4754
+
+TVA Registration:
+  scpTVA: true
+  Perioada TVA: de la 2002-02-01 până la 
+
+Addresses:
+  Sediu social: Şos. Virtuţii, nr. 148
+  Localitate: Sector 6 Mun. Bucureşti, sector 6
+  Cod postal: 60787
+
+Domiciliu fiscal:
+  Strada: Str. Gara Herăstrău, nr. 6
+  Localitate: Sector 2 Mun. Bucureşti, sector 2
+  Cod postal: 
+
+===========================================================
+Build · Big Pickle · 4.4s · 138.4 tok/s
+arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin
+−3 commands, 2 thoughts, 1 read
++Thought · 1.3s
+$ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1
+(22 earlier lines)
+total 20
+drwxrwxr-x  3 nelu nelu 4096 Aug  7 10:31 .
+drwxr-x--- 93 nelu nelu 4096 Dec 13 19:03 ..
+-rw-rw-r--  1 nelu nelu  228 Aug  7 09:56 CLAUDE.md
+-rw-rw-r--  1 nelu nelu  457 Aug  7 10:31 settings.json
+drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
+→Explored: 1 read
++Thought · 528ms
+$ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md
+(131 earlier lines)
+    D --> E
+    E --> F[Extract fields with jq > /tmp/interpret-curl-fields.txt]
+    F --> G[Read each field by line number with sed]
+    G --> H[Format as table]
+    H --> I[Output to stdout]
+    I --> End
+```
+$ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt
+(47 earlier lines)
+Domiciliu fiscal:
+  Strada: Str. Gara Herăstrău, nr. 6
+  Localitate: Sector 2 Mun. Bucureşti, sector 2
+  Cod postal: 
+
+===========================================================
+Fișiere generate
+1. Definiția skill-ului (permanent)
+/home/nelu/.claude/skills/interpret-curl/SKILL.md — 3.852 bytes
+Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
+2. Scriptul executabil (permanent)
+/home/nelu/bin/interpret-curl — 4.142 bytes, chmod +x, în $PATH
+Conținut pe scurt (129 linii):
+#!/bin/bash
+# parsează --cui <nr> și --date <yyyy-mm-dd>
+# dacă --cui e dat → curl POST către webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva
+# altfel → citește JSON de pe stdin
+# salvează în /tmp/interpret-curl-raw.json
+# jq extrage 20 câmpuri (date_generale, inregistrare_scop_Tva,
+#   adresa_sediu_social, adresa_domiciliu_fiscal) în /tmp/interpret-curl-fields.txt
+# sed -n 'Np' citește fiecare linie în variabile
+# scrie tabelul în /tmp/interpret-curl-output.txt și îl afișează
+3. Fișiere temporare (se suprascriu la fiecare rulare)
+Fișier	Mărime	Conținut
+/tmp/interpret-curl-raw.json	1.896 B	Răspunsul JSON brut de la ANAF (ultima rulare: CUI 14399840)
+/tmp/interpret-curl-fields.txt	223 B	Cele 20 de valori extrase, câte una pe linie
+/tmp/interpret-curl-output.txt	769 B	Tabelul formatat final
+/tmp/interpret-curl-fields.txt — maparea linie → câmp:
+ 1  14399840                              → CUI
+ 2  DANTE INTERNATIONAL SA                → denumire
+ 3  INREGISTRAT din data 29.08.2006       → stare_inregistrare
+ 4  2002-01-23                            → data_inregistrare
+ 5  false                                 → statusRO_e_Factura
+ 6  J2002000372404                        → nrRegCom
+ 7  4754                                  → cod_CAEN
+ 8  true                                  → scpTVA
+ 9  2002-02-01                            → data_inceput_ScpTVA
+10  (gol)                                 → data_sfarsit_ScpTVA
+11  Şos. Virtuţii                         → sdenumire_Strada
+12  148                                   → snumar_Strada
+13  Sector 6 Mun. Bucureşti              → sdenumire_Localitate
+14  6                                     → scod_Localitate
+15  60787                                 → scod_Postal
+16  Str. Gara Herăstrău                   → ddenumire_Strada
+17  6                                     → dnumar_Strada
+18  Sector 2 Mun. Bucureşti              → ddenumire_Localitate
+19  2                                     → dcod_Localitate
+20  (gol)                                 → dcod_Postal
+/tmp/interpret-curl-raw.json conține JSON-ul complet ANAF: date_generale (inclusiv adresa completă, cod poștal, forma de proprietate, organ fiscal competent), inregistrare_scop_Tva, inregistrare_RTVAI, stare_inactiv, inregistrare_SplitTVA, adresa_sediu_social, adresa_domiciliu_fiscal, plus notFound: [].
+Observație: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
+Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
