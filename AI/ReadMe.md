@@ -148,12 +148,13 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
 
 - ... puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
 
-<code>curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+<code>TODAY=$(date +%Y-%m-%d)
+curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
   -H "Content-Type: application/json" \
   -d '[
     {
       "cui": 14399840,
-      "data": "2026-12-13"
+      "data": $TODAY
     }
   ]'</code>
    
