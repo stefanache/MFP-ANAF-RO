@@ -163,4 +163,4 @@ Abia dupa ce ati ales acel **LLM**( in acest caz **Big Pickle**) puteti executa 
 
 **OpenCode** va trimite shell-ului spre executie acea comanda iar shellul(folosind la randul sau ...**cURL-ul**, deja instalat!) il va trimite la ANAF spre procesare iar apoi va primi rezultatul(destul de greu de citit dar nu imposibil!!!).
 
-Diferenta(**OpenCode** versus(vs.) **shell/cli/bash**) este ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) il va intelege mult mai usor(*human-redable*:).
+Diferenta/Deosebirea(**OpenCode** versus(vs.) **shell/cli/bash**) este/ar fi ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) sa il poata intelege mult mai usor(*human-redable*:).
