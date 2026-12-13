@@ -208,9 +208,10 @@ Iata ce a raspuns:
 
 <pre>
  
- **/skills**
+ <b>/skills</b>
  
- @interpret-curl --cui 14399840
+ <b>@interpret-curl --cui 14399840</b>
+ 
  skill  interpret-curl 
 +1 command
 ============================================================
@@ -241,7 +242,9 @@ Domiciliu fiscal:
 
 ===========================================================
 Build · Big Pickle · 4.4s · 138.4 tok/s
-arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin
+
+ <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>
+ 
 −3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
 $ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1
