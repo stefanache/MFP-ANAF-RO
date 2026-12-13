@@ -155,7 +155,7 @@ opencode</code>
       "cui": 14399840,
       "data": "2026-12-13"
     }
-  ]'</code>.
+  ]'</code>
    
 - Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* ! 
 
