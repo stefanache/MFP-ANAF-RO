@@ -152,11 +152,11 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
 CUI=14399840
 curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
   -H "Content-Type: application/json" \
-  -d '[
-    {
-      "cui": $CUI,
-      "data": $TODAY
-    }
+  -d '[ \
+    { \
+      "cui": $CUI, \
+      "data": $TODAY \
+    } \
   ]'</code>
    
 - Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu/utilizand cda de sub **opencode**: **/models** urmata de tasta *enter* si apoi scriind **big** ca intrare pt *search* ! 
