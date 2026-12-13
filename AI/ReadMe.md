@@ -143,9 +143,10 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
  source ~/.bashrc
  opencode</code>
    
-- ... si bineinteles avand instalat cURL...
+- ... si bineinteles avand instalat cURL(pt transmiterea cererii catre web-serviciul ANAF) si Jq(pt formatea raspunsului primit de la ANAF)...
 
-<code>sudo apt update && sudo apt install curl -y</code>,
+<code>sudo apt update && sudo apt install curl -y
+sudo apt update && sudo apt install -y jq</code>,
 
 - ... puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
 
