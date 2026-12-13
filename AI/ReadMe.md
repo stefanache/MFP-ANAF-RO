@@ -652,3 +652,9 @@ Domiciliu fiscal:
 EOF
 
 ...nelu@master:~$</pre></code>
+
+<u>Observatie -Importanta: </u>
+<pre>
+<i>Intrebare pusa lui Module-AI:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
+
+<b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău — este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
