@@ -198,9 +198,9 @@ Judet domiciliu	MUNICIPIUL BUCUREŞTI (cod 40, Auto: B)
 ţară	(nu specificată explicit, presupun România)
 Note: Compania are înscrierea în Registrul Comerţului din 2002 și este activă pentru TVA din 2002-02-01. Adresa socială și fiscală coincide în același clădire Globalworth Square, dar sectorii diferă (Sector 6 vs Sector 2).</code>
 
-Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-shell de mai sus(cele care care in final lanseaza **cURL**-ul) impreuna cu **jq**(ca interpretor al rezultatului json receptionat de la ANAF) si sa scrie un interprrtor in bash(shell/**.sh**) iar dupa aceea sa creeze pt acesta si un skill.md astfel ca munca sa nu o mai repet pe viitor.
+Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-shell de mai sus(cele care care in final lanseaza **cURL**-ul) impreuna cu **jq**(ca interpretor al rezultatului json receptionat de la **ANAF**) si sa scrie un interprrtor in bash(shell / **.sh**) iar dupa aceea sa creeze pt acesta si un fisier **skill.md** astfel ca munca asta(de fapt planul acesta) sa nu mai fie nevoie sa o mai repet pe/in viitor.
 
-**OpenCode**/**Big-Pickle** a efectuat acest lucru si dupa ce am verificat ca-l vad la **/skills* si ca functioneaza am cerut sa vad ce a rezultat din aceasta cerere:
+**OpenCode**/**Big-Pickle** a efectuat acest lucru si dupa ce am verificat ca-l vad la **/skills** si ca functioneaza am cerut sa vad ce a rezultat din aceasta cerere:
 
 <code><b>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</b></code>
 
