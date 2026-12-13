@@ -342,7 +342,35 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
  - De curiozitate am deschis in paralel o alta fereastra terminal si am incercat cateva dintre comenzile oferite in raspuns:
 
-<code><b>cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
+<code>
+nelu@master:~$ 
+<b>sudo apt update && sudo apt install tree -y</b>
+#<b>sudo tree /tmp/</b>
+ 
+<b>tree /home/nelu/.claude/</b>
+ 
+/home/nelu/.claude/
+├── CLAUDE.md
+├── settings.json
+└── skills
+    ├── graphify
+    │   ├── references
+    │   │   ├── add-watch.md
+    │   │   ├── exports.md
+    │   │   ├── extraction-spec.md
+    │   │   ├── github-and-merge.md
+    │   │   ├── hooks.md
+    │   │   ├── query.md
+    │   │   ├── transcribe.md
+    │   │   └── update.md
+    │   └── SKILL.md
+    └── interpret-curl
+        └── SKILL.md
+
+5 directories, 12 files
+
+
+ <b>cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
 ---
 name: interpret-curl
 description: "Interprets curl/API JSON output as a formatted table using shell + jq. Useful for quickly viewing API responses, especially AFN/ARF tax services, company data (CUI), or any JSON API output."
