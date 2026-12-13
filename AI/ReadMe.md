@@ -156,13 +156,7 @@ echo $TODAY
 echo $CUI
 curl -s -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \\
   -H "Content-Type: application/json" \\
-  -d "[{\"cui\": $CUI, \"data\": \"$TODAY\"}]" | jq '.found[0] | { 
-    denumire: .date_generale.denumire, 
-    cui: .date_generale.cui, 
-    platitor_tva: .inregistrare_scop_Tva.scpTVA, 
-    status_tva: .inregistrare_scop_Tva.mesaj_ScpTVA, 
-    inactiv: .stare_inactiv.statusInactivi 
-  }'</code>
+  -d "[{\"cui\": $CUI, \"data\": \"$TODAY\"}]"</code>
    
 - Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu/utilizand cda de sub **opencode**: **/models** urmata de tasta *enter* si apoi scriind **big** ca intrare pt *search* ! 
 
