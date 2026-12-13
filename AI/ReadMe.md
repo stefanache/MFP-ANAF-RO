@@ -344,11 +344,12 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
 <code>
 <b>clear</b>
+ 
 <b>sudo apt update && sudo apt install tree -y</b>
 #<b>sudo tree /tmp/</b>
  
 <b>tree /home/nelu/.claude/</b>
- 
+
 /home/nelu/.claude/
 ├── CLAUDE.md
 ├── settings.json
@@ -510,7 +511,8 @@ flowchart TD
     I --> End
 ```nelu@master:~$ 
 
-==============================================================================
+#################################################################################################################################################################
+
 <b>tree $HOME/bin/</b>
 
 /home/nelu/bin/
@@ -649,5 +651,5 @@ Domiciliu fiscal:
 ===========================================================
 EOF
 
-nelu@master:~$ 
+...nelu@master:~$ 
 </code>
