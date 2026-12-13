@@ -136,7 +136,8 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua :
 
-<code>DOMENIU="opencode.ai"
+<code>clear
+DOMENIU="opencode.ai"
  CALE="v2/install"
 curl -fsSL "https://${DOMENIU}/${CALE}" | bash
  source ~/.bashrc
