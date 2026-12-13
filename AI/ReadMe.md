@@ -135,7 +135,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
    Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua :
-- 
+
    <code>
 DOMENIU="opencode.ai"
 CALE="v2/install"
@@ -144,13 +144,13 @@ source ~/.bashrc
 opencode
    </code>
    
-... si bineinteles avand instalat cURL...
+- ... si bineinteles avand instalat cURL...
 
    <code>
 sudo apt update && sudo apt install curl -y
    </code>,
-   
-puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
+
+- ... puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
 
    <code>
 curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
@@ -163,7 +163,7 @@ curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
   ]'
    </code>.
    
-Pentru asta dupa ce ati deschis **OpenCode** in fereastra-shell/cli a terminalului Ubuntu 24.04 LTS(opencode), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* ! 
+- Pentru aceasta,... dupa ce ati deschis **OpenCode**, in fereastra-shell/cli a terminalului ***Ubuntu 24.04 LTS***(utilizand cda de mai sus: **opencode**), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* ! 
 
 Abia dupa ce ati ales acel **LLM**( in acest caz **Big Pickle**) puteti executa acea comanda **cURL**(de mai sus) ca si cand ati fi executat-o de sub shell direct.
 
