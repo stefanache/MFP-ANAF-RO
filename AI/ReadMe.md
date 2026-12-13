@@ -139,7 +139,7 @@ CALE="v2/install"
 curl -fsSL "https://${DOMENIU}/${CALE}" | bash
 source ~/.bashrc
 opencode
-   </code
+   </code>
 ... si bineinteles avand instalat cURL...
    <code>
    </code>,
@@ -153,7 +153,7 @@ curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
       "data": "2026-12-13"
     }
   ]'
-   </code).
+   </code>.
    
 Pentru asta dupa ce ati deschis **OpenCode** in fereastra-shell/cli a terminalului Ubuntu 24.04 LTS(opencode), folositi un model ca **big-pickle**(al **OpenCode**). Schimbati/Selectati modelul curent cu cda openscode **/models** urmat de enter si scriind big ca intrare pt *search* ! 
 
