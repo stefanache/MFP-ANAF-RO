@@ -207,12 +207,12 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 
 Iata ce a raspuns:
 
-<pre>
+<code>
  
  <b>/skills</b>
  
  <b>@interpret-curl --cui 14399840</b>
- 
+ <pre>
  skill  interpret-curl 
 +1 command
 ============================================================
@@ -243,9 +243,10 @@ Domiciliu fiscal:
 
 ===========================================================
 Build · Big Pickle · 4.4s · 138.4 tok/s
+</pre>
 
  <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>
- 
+ <pre>
 −3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
 
@@ -338,7 +339,7 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
  <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
- Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
+ Build · Big Pickle · 18.7s · 122.2 tok/s</pre></code>
 
  - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat cateva dintre comenzile oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut genera chiar eu, manual dar... desigur mult mai greu!!!:):
 
