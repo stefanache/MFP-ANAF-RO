@@ -206,7 +206,9 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 
 Iata ce a raspuns:
 
-<pre>/skills
+<pre>
+ 
+ **/skills**
  
  @interpret-curl --cui 14399840
  skill  interpret-curl 
