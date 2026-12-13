@@ -280,15 +280,15 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
   Cod postal: 
 
 ===========================================================
-Fișiere generate:
+<b>Fișiere generate:</b>
 
- 1. Definiția skill-ului (permanent)
+ <b>1.</b> Definiția skill-ului (<i>permanent</i>)
 ====================================
 /home/nelu/.claude/skills/interpret-curl/SKILL.md — 3.852 bytes
 
  Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
 
- 2. Scriptul executabil (permanent)
+ <b>2.</b>Scriptul executabil (<i>permanent</i>)
 ====================================
 /home/nelu/bin/interpret-curl — 4.142 bytes, chmod +x, în $PATH
 
@@ -304,7 +304,7 @@ Fișiere generate:
 # sed -n 'Np' citește fiecare linie în variabile
 # scrie tabelul în /tmp/interpret-curl-output.txt și îl afișează
 
- 3. Fișiere temporare (se suprascriu la fiecare rulare)
+ <b>3.</b> Fișiere <i>temporare</i>(se suprascriu la fiecare rulare)
 =========================================================
  
  Fișier	Mărime	Conținut
