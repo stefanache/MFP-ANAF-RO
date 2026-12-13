@@ -247,7 +247,9 @@ Build · Big Pickle · 4.4s · 138.4 tok/s
  
 −3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
-$ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1
+
+ <b>$ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1 </b>
+ 
 (22 earlier lines)
 total 20
 drwxrwxr-x  3 nelu nelu 4096 Aug  7 10:31 .
@@ -257,7 +259,9 @@ drwxr-x--- 93 nelu nelu 4096 Dec 13 19:03 ..
 drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 →Explored: 1 read
 +Thought · 528ms
-$ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md
+
+ <b>$ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md</b>
+ 
 (131 earlier lines)
     D --> E
     E --> F[Extract fields with jq > /tmp/interpret-curl-fields.txt]
@@ -266,7 +270,8 @@ $ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md
     H --> I[Output to stdout]
     I --> End
 ```
-$ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt
+<b>$ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt</b>
+ 
 (47 earlier lines)
 Domiciliu fiscal:
   Strada: Str. Gara Herăstrău, nr. 6
@@ -274,13 +279,20 @@ Domiciliu fiscal:
   Cod postal: 
 
 ===========================================================
-Fișiere generate
-1. Definiția skill-ului (permanent)
+Fișiere generate:
+
+ 1. Definiția skill-ului (permanent)
+====================================
 /home/nelu/.claude/skills/interpret-curl/SKILL.md — 3.852 bytes
-Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
-2. Scriptul executabil (permanent)
+
+ Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
+
+ 2. Scriptul executabil (permanent)
+====================================
 /home/nelu/bin/interpret-curl — 4.142 bytes, chmod +x, în $PATH
-Conținut pe scurt (129 linii):
+
+ Conținut pe scurt (129 linii):
+ ------------------------------
 #!/bin/bash
 # parsează --cui <nr> și --date <yyyy-mm-dd>
 # dacă --cui e dat → curl POST către webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva
@@ -290,8 +302,12 @@ Conținut pe scurt (129 linii):
 #   adresa_sediu_social, adresa_domiciliu_fiscal) în /tmp/interpret-curl-fields.txt
 # sed -n 'Np' citește fiecare linie în variabile
 # scrie tabelul în /tmp/interpret-curl-output.txt și îl afișează
-3. Fișiere temporare (se suprascriu la fiecare rulare)
-Fișier	Mărime	Conținut
+
+ 3. Fișiere temporare (se suprascriu la fiecare rulare)
+=========================================================
+ 
+ Fișier	Mărime	Conținut
+ ------ ------ --------
 /tmp/interpret-curl-raw.json	1.896 B	Răspunsul JSON brut de la ANAF (ultima rulare: CUI 14399840)
 /tmp/interpret-curl-fields.txt	223 B	Cele 20 de valori extrase, câte una pe linie
 /tmp/interpret-curl-output.txt	769 B	Tabelul formatat final
@@ -317,5 +333,7 @@ Fișier	Mărime	Conținut
 19  2                                     → dcod_Localitate
 20  (gol)                                 → dcod_Postal
 /tmp/interpret-curl-raw.json conține JSON-ul complet ANAF: date_generale (inclusiv adresa completă, cod poștal, forma de proprietate, organ fiscal competent), inregistrare_scop_Tva, inregistrare_RTVAI, stare_inactiv, inregistrare_SplitTVA, adresa_sediu_social, adresa_domiciliu_fiscal, plus notFound: [].
-Observație: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
-Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
+
+ Observație: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
+
+ Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
