@@ -133,6 +133,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
    Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua :
+- 
    <code>
 DOMENIU="opencode.ai"
 CALE="v2/install"
@@ -140,10 +141,15 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
 source ~/.bashrc
 opencode
    </code>
+   
 ... si bineinteles avand instalat cURL...
+
    <code>
+sudo apt update && sudo apt install curl -y
    </code>,
+   
 puteti rula direct de sub AI-Agent(in acest caz **OpenCode**) czi(via cURL) de **servicii web** ale **ANAF**-ului:
+
    <code>
 curl -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
   -H "Content-Type: application/json" \
@@ -159,6 +165,6 @@ Pentru asta dupa ce ati deschis **OpenCode** in fereastra-shell/cli a terminalul
 
 Abia dupa ce ati ales acel **LLM**( in acest caz **Big Pickle**) puteti executa acea comanda **cURL**(de mai sus) ca si cand ati fi executat-o de sub shell direct.
 
-**OpenCode** va trimite shell-ului spre executie acea comanda iar shellul folosind cURL-ul deja instalat il va trimite la ANAF si apoi va primi rezultatul(destul de greu de citit dar nu imposibil!!!).
+**OpenCode** va trimite shell-ului spre executie acea comanda iar shellul(folosind la randul sau ...**cURL-ul**, deja instalat!) il va trimite la ANAF spre procesare iar apoi va primi rezultatul(destul de greu de citit dar nu imposibil!!!).
 
 Diferenta(**OpenCode** versus(vs.) **shell/cli/bash**) este ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) il va intelege mult mai usor(*human-redable*:).
