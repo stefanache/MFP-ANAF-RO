@@ -353,19 +353,19 @@ nelu@master:~$
 ├── CLAUDE.md
 ├── settings.json
 └── skills
-    ├── graphify
-    │   ├── references
-    │   │   ├── add-watch.md
-    │   │   ├── exports.md
-    │   │   ├── extraction-spec.md
-    │   │   ├── github-and-merge.md
-    │   │   ├── hooks.md
-    │   │   ├── query.md
-    │   │   ├── transcribe.md
-    │   │   └── update.md
-    │   └── SKILL.md
-    └── interpret-curl
-        └── SKILL.md
+....├── graphify
+....│   ├── references
+....│   │   ├── add-watch.md
+....│   │   ├── exports.md
+....│   │   ├── extraction-spec.md
+....│   │   ├── github-and-merge.md
+....│   │   ├── hooks.md
+....│   │   ├── query.md
+....│   │   ├── transcribe.md
+....│   │   └── update.md
+....│   └── SKILL.md
+....└── interpret-curl
+.... ...└── SKILL.md
 
 5 directories, 12 files
 
