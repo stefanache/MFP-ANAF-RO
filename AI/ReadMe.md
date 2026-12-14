@@ -667,3 +667,6 @@ EOF
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**,<br/>
    -- **eFactura**,**eTrasport**,**eTVA**,**declaratii** fiscale precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
+
+- In incheiere as vrea sa va spun ca mai sunt si alti Agenti-AI si ca acestia la randul lor, pot fi cuplati la servere de LLM(**Ollama**,**Studio**,**vLLM**,...) pt a folosi LLM- expuse de catre acestea.
+- In toata treaba/povestea asta, **LLM**-ul asigura dicutia si este creierul intregii discutii iar **Agentul** la randul sau, folosind un/scest LLM,  poate coordona/inlesni/guverna activitatea acestuia. **Skills**-urile nu sunt altceva decat pachete de functii/sarcini sau daca vreti un plan de sarcini repetitive care sunt memorate pt a fi re-utilizate de catre dumneavoastra in/pe viitor!
