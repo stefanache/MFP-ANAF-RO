@@ -696,7 +696,7 @@ Cum le legi rapid în [**OpenCode**](https://github.com/jamait/awesome-opencode-
 
 **OpenCode** este gratuit?
 
-**Da**, aplicația OpenCode este 100% gratuită și open-source (licență **MIT**), fără abonament obligatoriu sau funcții blocate. Dar...<br/>
+**Da**, aplicația **OpenCode** este **100% gratuită** și **open-source**(licență **MIT**), fără abonament *obligatoriu* sau funcții *blocate*. Dar...<br/>
 Singurul lucru care poate genera costuri este modelul AI(**LLM**) pe care îl conectezi pentru a rula agentul. Ai patru moduri de utilizare:
 <br/>• **Complet gratuit(0 lei)**. Poți folosi modelele gratuite incluse-direct(integrate/incorporate si gata/ready de/to lucru/work: **on-boarding**) în **OpenCode Console**(ex. **DeepSeek V4.1 Flash Free**, **Nemotron 3.5**, **Big Pickle**) *fără cont și fără card*, sau poți rula modele local pe PC-ul tău prin **Ollama**. <br/>(Atenție: modelele gratuite găzduite extern pot folosi datele pentru antrenare, deci nu sunt recomandate pentru date fiscale/confidențiale.)
 <br/>• **Cu abonamentele tale existente**. Dacă ai deja **GitHub Copilot** sau **ChatGPT Plus/Pro**, le poți conecta direct(si gratuit) în **OpenCode** fără costuri suplimentare.
