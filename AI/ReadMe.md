@@ -677,7 +677,7 @@ EOF
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**:<br/>
    **ex-1**: <code>curl -s https://curs.bnr.ro/nbrfxrates.xml</code>,<br/>
    **ex-2**:<code>curl -s https://curs.bnr.ro/nbrfxrates.xml | xmllint --xpath "string(//*[local-name()='Rate'][@currency='EUR'])" -</code><br/>
-   -- **eFactura**,**eTrasport**,**eTVA**,[**declaratii** fiscale](https://github.com/IncrementalCommunity/declaratii-anaf) precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
+   -- [**eFactura**](https://mfinante.gov.ro/web/efactura/aplicatii-web-ro-efactura),**eTrasport**,**eTVA**,[**declaratii** fiscale](https://github.com/IncrementalCommunity/declaratii-anaf) precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
    
 - Am intrebat ***Module-AI***/**Google**(***multumiri!***) ce alte astfel de proiecte mai pot gasi pe [**Github**](https://www.google.com/search?q=exista+astazi+un+server-MCP+sau+un+skill.md+pt+OpenCode+sau+alt+agent+care+creaza+e-factura+xml+in+format+UBL2.2+stocat+public+in+github%3F&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mtid=A9kfa9_dBserxc8P1sz1iQQ&mstk=AUtExfDx5P09qdfv_HDxgYN_uH7soszfUj0aQhcYh8XDzo_rhv13rQZJYuI377gnDkCY6G4sRuas8B4GjBQb2pCpchVnYIgP2AbkLh92lDSXgWKOVjCephjoyneTSE4j8W-OjJpiV1DqZxipSy3KwcItMEBTOwP_w5oQjWz3q-oCd1LZg6opqsn3UDSSRDH5w8dwmYxeWAC6rnQb0C_yyBQgvKchobyBL3XJvmMJZfDVH9o0vv5E-Q97OSK3JxlnEvFGsB8_RKmE1MHy2g&csuir=1&udm=50).
