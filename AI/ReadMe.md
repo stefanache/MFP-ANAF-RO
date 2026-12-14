@@ -667,6 +667,28 @@ EOF
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**,<br/>
    -- **eFactura**,**eTrasport**,**eTVA**,**declaratii** fiscale precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
+- Am intrebat Module-AI/Google(multumiri!) ce alte astfel de proiecte mai pot gasi pe Github. Iata raspunsul:
+  <pre>În acest moment pe GitHub nu există colecții dedicate de tip SKILL.md (formatul OpenCode / Claude Skills) strict pentru instituțiile din România, însă soluția pe care o recomand este folosirea serverelor MCP (Model Context Protocol) — OpenCode suportă nativ MCP, iar comunitatea din România a publicat deja mai multe servere și SDK-uri pe GitHub.
+
+1. Servere MCP pe GitHub (compatibile cu OpenCode, Claude Code, Cursor)
+
+Acestea oferă agentului unelte directe de apelare a API-urilor oficiale (e-Factura, SPV, BNR, CUI), fără să fie nevoie să scrii tu integrarea:
+• Raportare completă ANAF + BNR. robert-malai/anafpy — cel mai complet proiect actual; include clienți Python și un server MCP local pentru e-Factura (încărcare/descărcare XML CIUS-RO), e-Transport (UIT), SPV (mesaje), validare/depunere declarații fiscale, registre publice ANAF și cursul BNR.
+• Interogări publice ANAF & BNR (fără certificat). sergiudanstan/anaf-mcp — un server MCP într-un singur fișier Python (fără dependențe externe) pentru verificare firme după CUI, statut TVA, contribuabili inactivi, bilanțuri anuale și cursul valutar BNR.
+• e-Factura în TypeScript. florin-szilagyi/efactura-anaf-ts-sdk (ts-anaf) — SDK, CLI și server MCP pentru încărcare facturi, verificare status, descărcare răspunsuri și validare UBL.
+• Alternativă Hosted / Documentație. iSpv MCP Server — expune datele publice din registrele ANAF direct către asistenți compatibili MCP.
+
+2. Resurse și documentație pentru a-ți crea propriul Skill (SKILL.md)
+
+Dacă vrei să îi creezi agentului tău un skill custom (în .opencode/skills/anaf/SKILL.md) ca să știe structura XML-urilor, validatoarele sau regulile fiscale:
+• Documentație și nomenclatoare MFP / ANAF. stefanache/MFP-ANAF-RO — cel mai bun repository de referință cu specificații pentru RO e-Factura (UBL 2.1, RO_CIUS), RO e-TVA, D406 (SAF-T), e-Transport, nomenclatoare și validatoare (DUKIntegrator). Poți pune fișierele din acest repo în folderul references/ al unui skill OpenCode.
+• Depunere declarații (J / PDF inteligent). IncrementalCommunity/declaratii-anaf — variantă open-source a softului J de validare și semnare a declarațiilor ANAF, utilă dacă vrei să automatizezi fluxul prin CLI/bash tool-ul din OpenCode.
+• Curs valutar BNR (Node/TS). AllRates-Today/bnr-exchange-rate — bibliotecă fără dependențe pentru preluarea cursurilor oficiale BNR necesare în facturare și raportări.
+
+Cum le legi rapid în OpenCode
+
+1. Pentru acțiuni (API calls): Configurează serverul MCP (de ex. anafpy sau anaf-mcp) în fișierul tău opencode.json la secțiunea "mcp".
+2. Pentru reguli și context: Creează un fișier .opencode/skills/raportare-ro/SKILL.md în care îi explici agentului când să apeleze uneltele MCP, unde sunt certificatele digitale (sau token-ul OAuth2 ANAF) și cum să valideze XML-urile înainte de trimitere.</pre>
 
 - In incheiere as vrea sa va spun ca mai sunt si alti Agenti-AI si ca acestia la randul lor, pot fi cuplati la servere de LLM(**Ollama**,**Studio**,**vLLM**,...) pt a folosi LLM- expuse de catre acestea.
 - In toata treaba/povestea asta, **LLM**-ul asigura dicutia si este creierul intregii discutii iar **Agentul** la randul sau, folosind un/scest LLM,  poate coordona/inlesni/guverna activitatea acestuia. **Skills**-urile nu sunt altceva decat pachete de functii/sarcini sau daca vreti un plan de sarcini repetitive care sunt memorate pt a fi re-utilizate de catre dumneavoastra in/pe viitor!
