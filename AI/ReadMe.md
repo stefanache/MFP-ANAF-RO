@@ -669,7 +669,6 @@ EOF
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
    
 - Am intrebat ***Module-AI***/**Google**(***multumiri!***) ce alte astfel de proiecte mai pot gasi pe **Github**. Iata raspunsul:
-  
   <pre>În acest moment pe **GitHub** nu există colecții dedicate de tip **SKILL.md**(formatul **OpenCode** / **Claude** ***Skills***) strict pentru instituțiile din **România(RO)**, însă soluția pe care o recomand este folosirea serverelor **MCP**(Model Context Protocol) — **OpenCode** suportă nativ **MCP**, iar comunitatea din **România** a publicat deja mai multe servere și **SDK**-uri pe **GitHub**.
 
 1. **[Servere MCP](https://mcpservers.org/servers/github-com-foreverworks-mcps-tree-main-servers-anaf-efactura) / Servere** ce expun **LLM**-uri pe ***GitHub*** (compatibile cu [**OpenCode**](https://github.com/farmage/opencode-skills), **Claude Code**, **Cursor**)
