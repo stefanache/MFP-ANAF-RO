@@ -658,7 +658,7 @@ EOF
 
 <u>Observatie -Importanta: </u>
 <pre>
-<i>Intrebare pusa lui <b>Module-AI</b>/<b>Google</b>:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si <br/>as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
+<i>Intrebare pusa lui <b>Module-AI</b>/<b>Google</b>:</i> <b>opencode</b> are un <b>LLM</b> al lui denumit <b>Big-Pickle</b> si <br/>as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
 
 <i>Raspuns:</i> <b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău <br/>— este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
 
@@ -680,7 +680,9 @@ EOF
    -- **eFactura**,**eTrasport**,**eTVA**,[**declaratii** fiscale](https://github.com/IncrementalCommunity/declaratii-anaf) precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
    
-- Am intrebat ***Module-AI***/**Google**(***multumiri!***) ce alte astfel de proiecte mai pot gasi pe **Github**. Iata raspunsul:
+- Am intrebat ***Module-AI***/**Google**(***multumiri!***) ce alte astfel de proiecte mai pot gasi pe [**Github**](https://www.google.com/search?q=exista+astazi+un+server-MCP+sau+un+skill.md+pt+OpenCode+sau+alt+agent+care+creaza+e-factura+xml+in+format+UBL2.2+stocat+public+in+github%3F&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mtid=A9kfa9_dBserxc8P1sz1iQQ&mstk=AUtExfDx5P09qdfv_HDxgYN_uH7soszfUj0aQhcYh8XDzo_rhv13rQZJYuI377gnDkCY6G4sRuas8B4GjBQb2pCpchVnYIgP2AbkLh92lDSXgWKOVjCephjoyneTSE4j8W-OjJpiV1DqZxipSy3KwcItMEBTOwP_w5oQjWz3q-oCd1LZg6opqsn3UDSSRDH5w8dwmYxeWAC6rnQb0C_yyBQgvKchobyBL3XJvmMJZfDVH9o0vv5E-Q97OSK3JxlnEvFGsB8_RKmE1MHy2g&csuir=1&udm=50).
+
+Iata raspunsul:
 
 În acest moment pe **GitHub** nu există colecții dedicate de tip **SKILL.md**(formatul **OpenCode** / **Claude** ***Skills***) strict pentru instituțiile din **România(RO)**, însă soluția pe care o recomand este folosirea serverelor **MCP**(Model Context Protocol) — **OpenCode** suportă nativ **MCP**, iar comunitatea din **România** a publicat deja mai multe servere și **SDK**-uri pe **GitHub**.
 1. **[Servere MCP](https://mcpservers.org/servers/github-com-foreverworks-mcps-tree-main-servers-anaf-efactura) / Servere** ce expun **LLM**-uri pe ***GitHub*** (compatibile cu [**OpenCode**](https://github.com/farmage/opencode-skills), **Claude Code**, **Cursor**)
