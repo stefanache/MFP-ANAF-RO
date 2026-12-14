@@ -689,7 +689,7 @@ Acestea oferă agentului unelte directe de apelare a **API**-urilor *oficiale*(*
 <br/>• Raportare completă **ANAF** + **BNR**. [robert-malai/anafpy](https://github.com/robert-malai/anafpy) — cel mai complet proiect actual; include clienți **Python** și un server **MCP** local pentru **e-Factura** (încărcare/descărcare ***XML*** **CIUS**-**RO**), **e-Transport**(**UIT**), **SPV**(mesaje), validare/depunere **declarații fiscale**, **registre publice** ***ANAF*** și **cursul** ***BNR***(banca centrala a **RO**).
 <br/>• Interogări publice **ANAF** & **BNR** (fără certificat). [sergiudanstan/anaf-mcp](https://github.com/sergiudanstan/anaf-mcp) — un server **MCP** într-un singur fișier **Python**(fără dependențe externe) pentru verificare firme după **CUI**, statut **TVA**, contribuabili inactivi, bilanțuri anuale și [cursul valutar **BNR**](https://github.com/AllRates-Today/bnr-exchange-rate).
 • **e-Factura** în **TypeScript(TS)**. [florin-szilagyi/efactura-anaf-ts-sdk (ts-anaf)](https://github.com/florin-szilagyi/efactura-anaf-ts-sdk) — **SDK**, **CLI** și server **MCP** pentru încărcare facturi, verificare status, descărcare răspunsuri și validare **UBL**.
-<br/>• Alternativă Hosted / Documentație. [**iSpv MCP-Server**](https://ispv.ro/mcp/documentatie) — expune datele publice din registrele **ANAF** direct către asistenți compatibili **MCP**.
+<br/>• Alternativă **Host**ed / Documentație. [**iSpv MCP-Server**](https://ispv.ro/mcp/documentatie) — expune datele publice din registrele **ANAF** direct către asistenți compatibili **MCP**.
 
 2. Resurse și documentație pentru a-ți crea propriul/custom [**Skill**](https://github.com/topics/opencode-skill?l=shell) (**SKILL.md**)
 
