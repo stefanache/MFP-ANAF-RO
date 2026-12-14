@@ -694,7 +694,7 @@ Cum le legi rapid în [**OpenCode**](https://github.com/jamait/awesome-opencode-
 - In toata treaba/povestea asta, **LLM**-ul asigura dicutia si este creierul intregii discutii iar **Agentul** la randul sau, folosind un/acest **LLM**,  poate coordona/inlesni/guverna activitatea acestuia. **Skills**-urile nu sunt altceva decat pachete de functii/sarcini sau daca vreti un plan de sarcini repetitive care sunt memorate pt a fi re-utilizate de catre dumneavoastra in/pe viitor!
 
 
-Agentul **OpenCode** este gratuit?
+Agentul **OpenCode** este gratuit? Dar **LLM**-ul sau **LLM**-urile folosite de catre acesta?
 
 **Da**, aplicația **OpenCode**(nu si LLM-ul/urile unde locrurile sunt discutabile/de discutat...vezi mai jos alternativele propuse)  este **100% gratuită** și **open-source**(licență **MIT**), fără abonament *obligatoriu* sau funcții/facilitati/capabilitati/caracteristici *blocate*. Dar...<br/>
 Singurul lucru care poate genera costuri este modelul AI(**LLM**) pe care îl conectezi pentru a rula agentul. Ai patru moduri de utilizare:
