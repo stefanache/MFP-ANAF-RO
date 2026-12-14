@@ -689,7 +689,6 @@ Dacă vrei să îi creezi agentului tău un skill custom (în .opencode/skills/a
 Cum le legi rapid în [**OpenCode**](https://github.com/jamait/awesome-opencode-skills/blob/master/OPENCODE_SKILLS.md)?
 
 1. Pentru acțiuni (API calls): Configurează serverul **MCP** (de ex. ***anafpy*** sau ***anaf-mcp***) în fișierul tău ***opencode.json*** la secțiunea "**mcp**".
-2. Pentru reguli și context: Creează un fișier ***.opencode/skills/raportare-ro***/**SKILL.md** în care îi explici agentului când să apeleze uneltele **MCP**, unde sunt **certificatele digitale**(sau *token*-ul **OAuth2 ANAF**) și cum să valideze **XML**-urile înainte de trimitere.
-
+2. Pentru reguli și context: Creează un fișier ***.opencode/skills/raportare-ro***/**SKILL.md** în care îi explici agentului când să apeleze uneltele **MCP**, unde sunt **certificatele digitale**(sau *token*-ul **OAuth2 ANAF**) și cum să valideze **XML**-urile înainte de trimitere.<br/><br/>
 - In incheiere as vrea sa va spun ca mai sunt(in afara de **OpenCode**) si alti Agenti-AI(**Claude Code**, **Cursor**,...) si ca acestia la randul lor, pot fi cuplati la servere de LLM(**Ollama**,**Studio**,**vLLM**,...) pt a folosi **LLM**- expuse de catre acestea.
 - In toata treaba/povestea asta, **LLM**-ul asigura dicutia si este creierul intregii discutii iar **Agentul** la randul sau, folosind un/acest **LLM**,  poate coordona/inlesni/guverna activitatea acestuia. **Skills**-urile nu sunt altceva decat pachete de functii/sarcini sau daca vreti un plan de sarcini repetitive care sunt memorate pt a fi re-utilizate de catre dumneavoastra in/pe viitor!
