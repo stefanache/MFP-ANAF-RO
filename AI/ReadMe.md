@@ -655,13 +655,13 @@ EOF
 
 <u>Observatie -Importanta: </u>
 <pre>
-<i>Intrebare pusa lui Module-AI:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
+<i>Intrebare pusa lui Module-AI:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si <br/>as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
 
-<b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău — este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
+<b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău <br/>— este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
 
 - Va rog sa retineti ca intregul proiect se desfasoara pe PC-ul dumnoavoastra local *fara alte costuri* de hosting!
 
-- La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodJS**,**java**,**php**,**go**,**rust**...(in loc de **bash/shell/CLI**).
+- La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodeJS**,**java**,**php**,**go**,**rust**...(in loc de **bash/shell/CLI**).
 - Tot la fel putem proceda si pt alte facilitati/abilitati:<br/>
    -- oricare alt serviciu-web ale **ANAF**,**MFP****, **DATA.GOV.RO**,...<br/>
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**,<br/>
