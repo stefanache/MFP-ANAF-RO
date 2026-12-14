@@ -691,7 +691,7 @@ Acestea oferă agentului unelte directe de apelare a **API**-urilor *oficiale*(*
 • **e-Factura** în **TypeScript(TS)**. [florin-szilagyi/efactura-anaf-ts-sdk (ts-anaf)](https://github.com/florin-szilagyi/efactura-anaf-ts-sdk) — **SDK**, **CLI** și server **MCP** pentru încărcare facturi, verificare status, descărcare răspunsuri și validare **UBL**.
 <br/>• Alternativă Hosted / Documentație. [**iSpv MCP-Server**](https://ispv.ro/mcp/documentatie) — expune datele publice din registrele **ANAF** direct către asistenți compatibili **MCP**.
 
-2. Resurse și documentație pentru a-ți crea propriul [**Skill**](https://github.com/topics/opencode-skill?l=shell) (**SKILL.md**)
+2. Resurse și documentație pentru a-ți crea propriul/custom [**Skill**](https://github.com/topics/opencode-skill?l=shell) (**SKILL.md**)
 
 Dacă vrei să îi creezi agentului tău un **skill custom**/personalizat(al tau)/creat de tine(în *.opencode/skills/anaf*/**SKILL.md**) ca să știe structura **XML**-urilor, validatoarele sau regulile fiscale:
 <br/>• Documentație și nomenclatoare **MFP** / **ANAF**. [stefanache/MFP-ANAF-RO](https://github.com/stefanache/MFP-ANAF-RO) — un repository cu specificații pentru RO **e-Factura** (**UBL 2.1**, **RO_CIUS**), RO **e-TVA**, **D406 (SAF-T)**, **e-Transport**, nomenclatoare și validatoare (**DUKIntegrator**). Poți pune fișierele din acest repo în folderul references/ al unui skill **OpenCode**.
