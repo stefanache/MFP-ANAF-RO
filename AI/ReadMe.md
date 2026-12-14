@@ -659,9 +659,11 @@ EOF
 
 <b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău — este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
 
-- La fel de bine puteam sa-i cer sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca python,nodJS,java,php,go,rust...(in loc de bash/shell/CLI).
+- Va rog sa retineti ca intregul proiect se desfasoara pe PC-ul dumnoavoastra local *fara alte costuri* de hosting!
+
+- La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodJS**,**java**,**php**,**go**,**rust**...(in loc de **bash/shell/CLI**).
 - Tot la fel putem proceda si pt alte facilitati/abilitati:<br/>
-   -- oricare alt serviciu ANAF,MFP sau DATA.GOV.RO,<br/>
-   -- curs valutar zilnic sau pt o perioadata data/ceruta BNR,<br/>
-   -- eFactura,eTrasport,eTVA,...<br/>
-   -- etc.<br/>
+   -- oricare alt serviciu-web ale **ANAF**,**MFP****, **DATA.GOV.RO**,...<br/>
+   -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**,<br/>
+   -- **eFactura**,**eTrasport**,**eTVA**,**declaratii** fiscale precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
+   -- oricare alta sarcina/task repetitiv[a], etc.<br/>
