@@ -693,5 +693,15 @@ Cum le legi rapid în [**OpenCode**](https://github.com/jamait/awesome-opencode-
 - In incheiere as vrea sa va spun ca mai sunt(in afara de **OpenCode**) si alti Agenti-AI(**Claude Code**, **Cursor**,...) si ca acestia la randul lor, pot fi cuplati la servere de LLM(**Ollama**,**Studio**,**vLLM**,...) pt a folosi **LLM**- expuse de catre acestea.
 - In toata treaba/povestea asta, **LLM**-ul asigura dicutia si este creierul intregii discutii iar **Agentul** la randul sau, folosind un/acest **LLM**,  poate coordona/inlesni/guverna activitatea acestuia. **Skills**-urile nu sunt altceva decat pachete de functii/sarcini sau daca vreti un plan de sarcini repetitive care sunt memorate pt a fi re-utilizate de catre dumneavoastra in/pe viitor!
 
+
+**OpenCode** este gratuit?
+
+**Da**, aplicația OpenCode este 100% gratuită și open-source (licență **MIT**), fără abonament obligatoriu sau funcții blocate. Dar...<br/>
+Singurul lucru care poate genera costuri este modelul AI(**LLM**) pe care îl conectezi pentru a rula agentul. Ai patru moduri de utilizare:
+<br/>• **Complet gratuit(0 lei)**. Poți folosi modelele gratuite incluse-direct(integrate/incorporate si gata/ready de/to lucru/work: **on-boarding**) în **OpenCode Console**(ex. **DeepSeek V4.1 Flash Free**, **Nemotron 3.5**, **Big Pickle**) *fără cont și fără card*, sau poți rula modele local pe PC-ul tău prin **Ollama**. <br/>(Atenție: modelele gratuite găzduite extern pot folosi datele pentru antrenare, deci nu sunt recomandate pentru date fiscale/confidențiale.)
+<br/>• **Cu abonamentele tale existente**. Dacă ai deja **GitHub Copilot** sau **ChatGPT Plus/Pro**, le poți conecta direct(si gratuit) în **OpenCode** fără costuri suplimentare.
+<br/>• **BYOK(Bring Your Own Key)**. Îți pui propria **cheie API** (de la ***Anthropic***, ***OpenAI***, ***Google***, ***DeepSeek*** etc.) și plătești strict cât consumi direct către ***furnizorul*** respectiv, fără comision(nu adauga costuri suplimentare) din partea **OpenCode**.
+<br/>• **Abonamente opționale OpenCode-Go**. Dacă vrei acces la modele performante fără să gestionezi **chei API**, există planurile opționale **OpenCode Go** la **$10/lună** sau **Go Plus** la **$40/lună**.
+
 <hr/>
 
