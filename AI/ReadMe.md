@@ -705,9 +705,9 @@ Singurul lucru care poate genera costuri este modelul AI(**LLM**) pe care îl co
 <br/>• **Abonamente opționale OpenCode-Go**. Dacă vrei acces la modele performante **fără** să gestionezi **chei API**(de la provideri de **LLM**), există planurile opționale **OpenCode Go** la **$10/lună** sau **Go Plus** la **$40/lună**.
 
 Poți răsfoi și descărca skill-uri AI (fișiere de tip [SKILL.md](https://skills.md/) / agent skills) pe platforme precum **skills.md**, **SkillsMD** și **ProSkills.md**.
-<br/>• [**skills.md**](https://skills.md/): oferă peste 290 de skill-uri curate pe care agenții le pot rula în cloud, cu returnarea fișierelor rezultate.
-<br/>• **SkillsMD**(: registru deschis cu peste 91.000 de skill-uri indexate pentru agenți de codare (precum **Claude Code**, **Cursor**, **VSCode**, **Windsurf**, **Cline** sau **Codex**).
-<br/>• [**ProSkills.md**](https://proskills.md/skills): catalog de skill-uri pentru asistenți și agenți AI precum ChatGPT, Claude, Claude Code, Codex și Cursor.
+<br/>• [**skills.md**](https://skills.md/): oferă peste **290** de **skill**-uri curate pe care **agenții** le pot rula în **cloud,** cu returnarea fișierelor rezultate.
+<br/>• **SkillsMD**: registru deschis cu peste **91.000** de **skill**-uri indexate pentru *agenți* de codare(precum **Claude Code**, **Cursor**, **VSCode**, **Windsurf**, **Cline** sau **Codex**).
+<br/>• [**ProSkills.md**](https://proskills.md/skills): *catalog* de **skill**-uri pentru asistenți și **agenți-AI** precum **ChatGPT**, **Claude**, **Claude Code**, **Codex** și **Cursor**.
 
 
 <hr/>
