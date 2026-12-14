@@ -664,7 +664,7 @@ EOF
 
 - Va rog sa retineti ca intregul proiect se desfasoara pe PC-ul dumnoavoastra local *fara alte costuri* de hosting!
 
-- La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodeJS**,**java**,**php**,**go**,**rust**...(in loc de **bash/shell/CLI**).
+- La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodeJS**,**java**,[**php**](https://www.licomp.ro/anaf_webserv.aspx),**go**,**rust**...(in loc de **bash/shell/CLI**).
 - Tot la fel putem proceda si pt alte facilitati/abilitati:<br/>
    -- oricare alt serviciu-web ale **ANAF**,**MFP**, **DATA.GOV.RO**,...<br/>
   <br/>***ex1***: <code>curl -X POST "https://webservicesp.anaf.ro/RegAgric/api/v2/ws/agric" \
