@@ -655,7 +655,7 @@ EOF
 
 <u>Observatie -Importanta: </u>
 <pre>
-<i>Intrebare pusa lui **Module-AI**/***Google***:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si <br/>as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
+<i>Intrebare pusa lui <b>Module-AI</b>/<b>Google</b>:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si <br/>as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
 
 <i>Raspuns:</i> <b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău <br/>— este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
 
