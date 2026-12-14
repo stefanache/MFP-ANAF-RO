@@ -664,6 +664,10 @@ EOF
 - La fel de bine puteam sa-i cer(LLM-ului **Big-Pickle** sau oricarui alt model adecvat si guvernat de Agentul-AI **OpenCode**) sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca **python**,**nodeJS**,**java**,**php**,**go**,**rust**...(in loc de **bash/shell/CLI**).
 - Tot la fel putem proceda si pt alte facilitati/abilitati:<br/>
    -- oricare alt serviciu-web ale **ANAF**,**MFP**, **DATA.GOV.RO**,...<br/>
+   ex1: <code>curl -X POST "https://webservicesp.anaf.ro/RegAgric/api/v2/ws/agric" \
+  -H "Content-Type: application/json" \
+  -d '[{"cui": 14399840, "data": "2026-12-14"}]'</code>
+
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**:<br/>
    <code>curl -s https://curs.bnr.ro/nbrfxrates.xml</code>,<br/>
    -- **eFactura**,**eTrasport**,**eTVA**,[**declaratii** fiscale](https://github.com/IncrementalCommunity/declaratii-anaf) precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
