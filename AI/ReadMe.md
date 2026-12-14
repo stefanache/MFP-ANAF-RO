@@ -661,6 +661,7 @@ EOF
 
 - La fel de bine puteam sa-i cer sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca python,nodJS,java,php,go,rust...(in loc de bash/shell/CLI).
 - Tot la fel putem proceda si pt alte facilitati/abilitati:
+  
    -- oricare alt serviciu ANAF,MFP sau DATA.GOV.RO
    -- curs valutar zilnic sau pt o perioadata data/ceruta BNR
    -- eFactura,eTrasport,eTVA,...
