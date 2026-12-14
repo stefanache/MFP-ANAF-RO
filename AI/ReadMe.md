@@ -658,3 +658,10 @@ EOF
 <i>Intrebare pusa lui Module-AI:</i> <b>opencode</b> are un LLM al lui denumit <b>Big-Pickle</b> si as vrea sa stiu daca este necesar <b>GPU</b> sau se ruleaza si sau doar pe <b>CPU</b>?
 
 <b>Nu ai nevoie de GPU</b> (și <b>nici de un CPU puternic</b>), deoarece <b>Big Pickle</b> nu rulează local pe calculatorul tău — este un model găzduit în <b>cloud</b> pe serverele <b>OpenCode</b>.</pre>
+
+- La fel de bine puteam sa-i cer sa-mi creeze aceasta abilitate/skill folosind un limbaj de programare ca python,nodJS,java,php,go,rust...(in loc de bash/shell/CLI).
+- Tot la fel putem proceda si pt alte facilitati/abilitati:
+   -- oricare alt serviciu ANAF,MFP sau DATA.GOV.RO
+   -- curs valutar zilnic sau pt o perioadata data/ceruta BNR
+   -- eFactura,eTrasport,eTVA,...
+   -- etc.
