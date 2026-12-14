@@ -133,7 +133,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
    <hr/>
    <hr/>
 
-   <h5>Crearea de skills-uri(**skill.md**) pentru un shell/CLI/bash(**.sh**) local(un **cURL** care verifica, daca... o companie/firma identificata prin CUI/ID-fiscal... este inregistrata la **ANAF**/MFP/Gov.RO, in **registrul de TVA/VAT**),  realizat cu si pt agentul-AI **OpenCode**(folosind ready-made ***Big Pickle*** ca si ***LLM***)</h5>
+   <h5>Crearea de skills-uri(<b>skill.md</b>) pentru un shell/CLI/bash(<b>.sh</b>) local(un <b>cURL</b> care verifica, daca... o companie/firma identificata prin <b>CUI</b>/ID-fiscal... este inregistrata la <b>ANAF</b>/MFP/Gov.RO, in <i>registrul de TVA/VAT</i>),  realizat cu si pt agentul-AI **OpenCode**(folosind ready-made ***Big Pickle*** ca si ***LLM***)</h5>
 
    Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
