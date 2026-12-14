@@ -710,9 +710,9 @@ Poți răsfoi și descărca [**skill**](https://www.cosimo.dev/ro/blog/claude-sk
 <br/>• [**ProSkills.md**](https://proskills.md/skills): *catalog* de **skill**-uri pentru asistenți și **agenți-AI** precum **ChatGPT**, **Claude**, **Claude Code**, **Codex** și **Cursor**.
 
 Există inca două(2) platforme din zona **AI** cu nume aproape identic, în funcție de ce cauți exact:
-<br/>• [Agensi](https://www.agensi.io/)(**agensi.io**): Este unul dintre cele mai mari magazine de skill-uri (SKILL.md) pentru agenți AI. Are peste 40.000 de skill-uri gratuite și plătite (de la programare și analiză de date până la generare video sau marketing) care se conectează prin MCP la Claude, ChatGPT, Cursor, Codex și alte peste 30 de platforme, fără să fie nevoie să descarci manual fișierele.
-<br/>• [Agensio](https://agensio.ai/en/)(**agensio.ai**): Este o platformă de agenți AI gata construiți pentru business, axată pe automatizări administrative (e-mail, calendar, contabilitate, CRM, facturare) și integrări cu unelte precum HubSpot, Stripe, Slack sau Gmail.
-<br/>(Notă: În România există și [Agensio](https://agensio.ro/)(agensio.ro), o agenție de marketing digital și CRO din Iași, fără legătură cu magazinele de skill-uri AI.)
+<br/>• [**Agensi**](https://www.agensi.io/)(**agensi.io**): Este unul dintre cele mai mari magazine de **skill**-uri(**SKILL.md**) pentru agenți AI. Are peste **40.000** de **skill**-uri **gratuite** dsr unele și **plătite**(de la **programare** și **analiză de date** până la **generare video** sau **marketing**) care se conectează prin **MCP** la **Claude**, **ChatGPT**, **Cursor**, **Codex* și alte peste **30** de **platforme**, fără să fie nevoie să descarci manual fișierele.
+<br/>• [**Agensio**](https://agensio.ai/en/)(**agensio.ai**): Este o **platformă** de **agenți AI** gata construiți pentru ***business***, axată pe ***automatizări administrative***(***e-mail***, ***calendar***, ***contabilitate***, ***CRM***, ***facturare***) și ***integrări*** cu ***unelte/tools***-uri precum ***HubSpot***, ***Stripe***, ***Slack*** sau ***Gmail***.
+<br/>(Notă: În România(RO) există și [Agensio](https://agensio.ro/)(agensio.ro), o *agenție de marketing digital* și *CRO* din **Iași/IS**, <u>fără legătură cu magazinele de **skill**-uri **AI**</u>.)
 
 Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum se scrie un fișier **SKILL.md**, poți citi [ghidul Cosimo despre Claude Skills](https://www.cosimo.dev/ro/blog/claude-skills-cum-creezi-un-skill-de-la-zero).
 
