@@ -665,6 +665,7 @@ EOF
 - Tot la fel putem proceda si pt alte facilitati/abilitati:<br/>
    -- oricare alt serviciu-web ale **ANAF**,**MFP****, **DATA.GOV.RO**,...<br/>
    -- curs valutar zilnic sau pt o perioadata data/ceruta **BNR**,<br/>
+   <code>curl -s https://curs.bnr.ro/nbrfxrates.xml</code><br/>
    -- **eFactura**,**eTrasport**,**eTVA**,[**declaratii** fiscale](https://github.com/IncrementalCommunity/declaratii-anaf) precum si orice alta **raportare** repetitiva/periodica doriti dvs...<br/>
    -- oricare alta sarcina/task repetitiv[a], etc.<br/>
    
