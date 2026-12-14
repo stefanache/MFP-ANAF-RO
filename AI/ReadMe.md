@@ -188,7 +188,7 @@ CUI	14399840
 Denumire companie	DANTE INTERNATIONAL SA
 Status înregistrare	INREGISTRAT din data 29.08.2006
 Data înregistrării	2002-01-23
-Status RO-e-Factura	FALS
+Status [RO-e-Factura](https://efactura.docuhelp.ro/docs/api-v2-ro.pdf)	FALS
 Nr. înregistrare COM	J2002000372404
 Cod CAEN	4754
 TVA activ?	DA (scpTVA: true)
