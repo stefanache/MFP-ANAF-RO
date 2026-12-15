@@ -842,27 +842,27 @@ Deși aplicația <b>OpenCode</b> în sine este open-source(licență MIT) și r�
 modelul cloud <b>Big Pickle</b> face parte din oferta gratuită <b>OpenCode Zen</b> și vine cu câteva 
 <b>limitări și condiții</b> importante:
 • <b>Gratuit doar pe perioadă limitată</b>. 
-  Conform documentației oficiale OpenCode Console Models, 
-  Big Pickle este un model de tip stealth oferit gratuit temporar pentru a colecta feedback și a-l îmbunătăți. 
-  Modelele gratuite de pe OpenCode se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
+  Conform documentației oficiale <i><b>OpenCode Console Models</b></i>, 
+  <b>Big Pickle</b>b> este un model de tip <b>stealth</b>b> oferit gratuit temporar pentru a colecta <b>feedback</b>b> și a-l îmbunătăți. 
+  Modelele gratuite de pe <b>OpenCode</b>b> se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
 • <b>Limite de utilizare(Rate Limits)</b>. 
-  Chiar dacă nu plătești nimic și nu ai nevoie de card sau cont pentru a-l porni, 
-  există o limită zilnică/periodică de cereri(free usage limit). 
-  Dacă o depășești, vei primi erori de tip FreeUsageLimitError și va trebui să aștepți resetarea sau 
+  Chiar dacă nu plătești nimic și nu ai nevoie de card-bancar sau cont-utilizator pentru a-l porni, 
+  există o limită zilnică/periodică de cereri(<b>free usage limit</b>b>). 
+  Dacă o depășești, vei primi erori de tip <b>FreeUsageLimitError</b>b> și va trebui să aștepți resetarea sau 
   să treci pe un model plătit.
 • <b>Confidențialitatea datelor(Antrenament)</b>. 
-  Spre deosebire de modelele plătite de pe <b>OpenCode</b>(care au politică de zero-retention), termenii pentru <b>Big Pickle</b> 
+  Spre deosebire de modelele plătite de pe <b>OpenCode</b>(care au politică de <b>zero-retention</b>b>), termenii pentru <b>Big Pickle</b> 
   specifică faptul că datele și codul trimise pot fi colectate și folosite pentru a îmbunătăți modelul. 
   <b>Nu este recomandat</b> să îl folosești pe <b>cod proprietar</b>, <b>date sensibile</b> sau proiecte comerciale <b>confidențiale</b>.
 • <b>Restricții de client</b>. 
-  Accesul gratuit la <b>API</b>-ul acestui model funcționează exclusiv prin clientul oficial <b>OpenCode</b>(începând cu versiunea v2); 
-  apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare HTTP 403).
+  Accesul gratuit la <b>API</b>-ul acestui model funcționează exclusiv prin clientul-oficial <b>OpenCode</b>(începând cu versiunea <b>v2</b>b>); 
+  apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare <b>HTTP 403</b>b>).
 
 <i><b>Ce alternative ai dacă vrei gratuitate 100% permanentă?</b></i>
 
 Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta <b>OpenCode</b> la 
 un server local precum <b>Ollama</b>b> sau <b>LM Studio</b>b>, rulând modele open-weights
-(ex. <b>Qwen</b>b>, <b>DeepSeek</b>b>, <b>Llama</b>b>) direct pe placa ta video/GPU.</pre>
+(ex. <b>Qwen</b>b>, <b>DeepSeek</b>b>, <b>Llama</b>b>) direct pe placa ta video/<b>GPU</b>b>.</pre>
 
 *Cam asta este tot!*
 
