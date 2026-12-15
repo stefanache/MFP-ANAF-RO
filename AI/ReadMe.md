@@ -811,7 +811,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/><br/> ... ca in final sa-l **utilizati** de sub <b>opencode</b>
 <br/><br/><b><code>@interpret-curl 14399840</code></b>
 <br/>...*ori* 
-<br/><br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
+<br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
 <br/><i>De <u>Remarcat</u></i>: 
 
