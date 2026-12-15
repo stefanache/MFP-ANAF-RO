@@ -838,10 +838,10 @@ Dar stai...sa lamurim totusi limitarile...
 Q: <i><b>OpenCode</b> instalat local este free 100% dar modelul lor din cloud 
    <b>Big Pickle</b> este 100% free for ever si in orice conditii?</i>
 
-A: Nu, modelul <b>Big Pickle</b> nu este garantat gratuit pentru totdeauna și nici în orice condiții.
+A: <b>Nu</b>, modelul <b>Big Pickle</b> <b>nu</b> este garantat <i>gratuit</i> pentru <i>totdeauna</i> și nici în orice <i>condiții</i>.
 Deși aplicația <b>OpenCode</b> în sine este <b>open-source</b>(licență <b>MIT</b>) și rămâne <b>100% gratuită local</b>, 
-modelul cloud <b>Big Pickle</b> face parte din oferta gratuită <b>OpenCode Zen</b> și vine cu câteva 
-<b>limitări și condiții</b> importante:
+modelul-cloud <b>Big Pickle</b> face parte din oferta <i>gratuită</i> <b>OpenCode Zen</b> și vine cu câteva 
+<b>limitări și condiții</b> <i>importante</i>:
 • <b>Gratuit doar pe perioadă limitată</b>. 
   Conform documentației oficiale <i><b>OpenCode Console Models</b></i>, 
   <b>Big Pickle</b>b> este un model de tip <b>stealth</b> oferit gratuit temporar pentru a colecta <b>feedback</b> și a-l îmbunătăți. 
