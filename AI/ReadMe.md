@@ -67,7 +67,7 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 
 <hr/>
 
-<br/>Revenind la **Agenti**, de pilda in conversatia ta ai putea sa-i ceri sa transmiti direct din agentul <b>OpenCode</b>(poate folosind chiar **LLM-ul** sau propriu din cloud: <b>Big Pickle</b>), mesaje catre/prin <b>WhatsApp</b> fara a fi nevoie de un **API**(cu chei,logari etc...) ci direct de pe PC=ul tau, spunandu-i in terminal...ceva de genul [urmator](https://github.com/issacjohn/opencode-whatsapp):
+<br/>Revenind la **Agenti**, de pilda in conversatia ta, ai putea sa-i ceri Agentului tau <b>OpenCode</b>(poate folosind chiar **LLM-ul** sau propriu din cloud: <b>Big Pickle</b>), mesaje catre/prin <b>WhatsApp</b> sa instaleze un **plugin/bridge**-**OpenCode**, pt **Whatsapp**, fara a fi nevoie de un **API**(cu chei,logari etc...), care  in final sa-ti permita sa trasnmitem... direct de pe smartPhone-ul tau local, instalare care este ceruta aplicatiei **OpenCode** din PC, spunandu-i(in/din terminalul PC-ului)... intr-o sesiune de aplicatie, **OpenCode**,... ceva de genul [urmator](https://github.com/issacjohn/opencode-whatsapp):
 
 <br/><pre><b>Instalează pluginul opencode-whatsapp de la https://github.com/issacjohn/opencode-whatsapp,
  folosind comanda: opencode plugin add opencode-whatsapp(sau scriptul de instalare din repo dacă e nevoie), 
