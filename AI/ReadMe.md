@@ -53,6 +53,10 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 <br/>Si sa nu uitam ca totusi LLM-ul nici macar nu este un cautator veritabil de informatii sigure ca exactitate ci se bazeaza pe predictie/ghicire destul de eficienta.
 <br/>Asadar LLM-ul este un CAUTATOR/PREDICTOR care "aproximeaza/anticipa" cel mai probabil raspuns la o intrebare data, bazandu-se pe antrenamentul/training-ul anterior!
 <br/>In acest context trebuie sa ne asteptam din parte LLM-ului, la raspunsuri din ce mai precise daca pui intrebari din ce mai bine tintite(nu voalate) sau hai sa spunem mai tehnice.
+<br/>Mai mult, daca ne referim la datele private/particulare/intime/personale/GDPR/HIPAA...
+<br/>(de care numai noi stim si pe care LLM-ul acesta nu le-a putut invata nu pt ca mu ar fi putut ci pentru ca nu i s-au oferit spre invatare)
+<br/>atunci ne putem imagina/astepta ca anumite intrebari ar trebui intarite(cu instructiuni,precizari argumentate de date specifice,...) cu aceste detalii specifice(oferite pe tava),
+<br/>pt a putea...continua rationamentul/gandirea critica si primi un raspuns mai apropiat de asteptarile noastre.
 
  - [A step-by-step guide to creating an AI Travel Agent with Microsoft AutoGen Studio](https://medium.com/@wxia8888/a-step-by-step-guide-to-creating-an-ai-travel-agent-with-microsoft-autogen-studio-7295592331ac)
  - [30 LLM-uri pt. drept(law)-financiar](https://www.lawstudies.ro/llm/drept-financiar); [FinGPT](https://levelup.gitconnected.com/fingpt-open-source-llm-for-finance-e8ec10d0bf40)-[framework(img)](https://miro.medium.com/v2/resize:fit:1400/1*NcxcT0TfKAK8vZYBAsFAFQ.png)
