@@ -20,9 +20,9 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
    <b>Agenții</b> pot(decide si orchestra sau actiona) apela <b><i>instrumente</i></b> și pot(decide si actiona) <b><i>recupera</i></b> <i>date</i>(în sens general!).
    Aici ne putem concentra pe <i>documente</i>(fisierele sunt containere de continut-document care sunt vazute ca si <i>sursa de date</i>!).
    <b>Agenții</b> pot interacționa cu <i>documentele</i> în câteva moduri:
-   1. <b><i>Căutare</i></b>:    Ei pot <b><i>interoga</i></b> o interfață API cu parametri preciși pentru a căuta <i>fișiere</i>/<i>metadate pe/de fișiere</i>.
+   1. <b><i>Căutare</i></b>:    Ei pot <b><i>interoga</i></b> o interfață <b>API</b> cu parametri preciși pentru a căuta <i>fișiere</i>/<i>metadate pe/de fișiere</i>.
    2. <b><i>Recuperare</i></b>: Pot face <b><i>căutări semantice</i></b> pentru a găsi <i>sursa relevantă de date</i> (acesta este doar <b>RAG</b>!)
-   3. <b><i>Analiză</i></b>:    Pot <b><i>interoga</i></b> o bază de date(BD) structurată pentru a obține informații agregate din <i>documentele</i> lor
+   3. <b><i>Analiză</i></b>:    Pot <b><i>interoga</i></b> o bază de date(<b>BD</b>) structurată pentru a obține informații agregate din <i>documentele</i> lor
                                 (rezumate/sumarizari).
    4. <b><i>Manipulare</i></b>: Pot apela un set de funcții expuse de/dupa tipul-de-<i>fișier</i> pentru a <b><i>manipula</i></b> <i>fișierul</i>
       (de exemplu, efectuarea <b><i>calculelor</i></b> pe o <i>foaie Excel</i>, <b><i>editarea</i></b> în <i>Word/PowerPoint</i>)
@@ -47,7 +47,7 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 <br/>Ghidul-OpenAI defineşte agentul ca
 <br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow) în numele/pt utilizator[ului]”,
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
-<br/>O simplă interfaţă de chat pe un LLM nu este agent dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>.
+<br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>.
  - [A step-by-step guide to creating an AI Travel Agent with Microsoft AutoGen Studio](https://medium.com/@wxia8888/a-step-by-step-guide-to-creating-an-ai-travel-agent-with-microsoft-autogen-studio-7295592331ac)
  - [30 LLM-uri pt. drept(law)-financiar](https://www.lawstudies.ro/llm/drept-financiar); [FinGPT](https://levelup.gitconnected.com/fingpt-open-source-llm-for-finance-e8ec10d0bf40)-[framework(img)](https://miro.medium.com/v2/resize:fit:1400/1*NcxcT0TfKAK8vZYBAsFAFQ.png)
  - [19 LLM-uri pt. drept(law)-bancar](https://www.lawstudies.ro/llm/legea-bancar%C4%83)
