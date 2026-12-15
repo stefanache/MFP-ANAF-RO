@@ -737,20 +737,21 @@ Iata ce am obtinut:
 - Arhivă: $HOME/**interpret-curl-skill.zip**
 - Installer redenumit: **install_interpret_curl_in_opencode.sh** (clar că e pentru OpenCode)
 - **README.1st** (RO/EN) include acum cerințele + instalarea în primul rând + exemple concrete
-- Include și exemplul cerut pentru execuție cu **Big Pickle** doar pe durata rulării, <br/>apoi revenire automată la modelul anterior(prin rulare separată opencode run)
+- Include și exemplul pentru o execuție cu **Big Pickle** doar pe durata rulării, <br/>apoi cu revenire automată la modelul anterior(prin rulare separată **opencode run...**)
 
-Deci ce aveti de facut pt a-l plasa in opencode-ul dvs preinstalat ?
+Deci ce aveti de facut pt a-l plasa in **opencode**-ul dvs preinstalat ?
 
 Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip**:
-<br> *Nota*: # Daca folositi  **Git** in loc de curl si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja git-ul instalat in prealabil?!*)
-<br>         # Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
+<br> *Nota*: 
+<br/>        - Daca folositi  **Git** in loc de curl si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja git-ul instalat in prealabil?!*)
+<br>         - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
 <br/><b><code>
 sudo apt update
 sudo apt install -y git unzip
 git --version</code></br><b>
 
 ....si apoi...
-# Descarcarea propriu-zisa din github-repository a [arhivei](https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip)...
+<br/>Descarcarea propriu-zisa din github-repository a [arhivei](https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip)...
 <br/><b><code>
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip
 #ori
