@@ -44,12 +44,13 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
    </details>
  - [ro-pt: Ghid agenti AI oferit de echipa OpenAI ](https://www.pt.ro/openai-ghid-agenti/)
    <br/>Q: Ce este un <b>Agent</b>?
-<br/>Ghidul-OpenAI defineşte agentul ca
+<br/>Ghidul <b>OpenAI</b> defineşte <b>Agentul</b> ca ...
 <br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow) în numele/pt utilizator[ului]”,
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
-<br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa ECICLOPEDIE pe care a
-<br/>Invatat-o/Insusit-o/Memorat-o", folosind o retea neuronala(<b>NN</b> si eventual recurenta <b>RNN</b>) .
+<br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
+<br/> ECICLOPEDIE pe care a <br/>Invatat-o/Insusit-o/Memorat-o", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
+
  - [A step-by-step guide to creating an AI Travel Agent with Microsoft AutoGen Studio](https://medium.com/@wxia8888/a-step-by-step-guide-to-creating-an-ai-travel-agent-with-microsoft-autogen-studio-7295592331ac)
  - [30 LLM-uri pt. drept(law)-financiar](https://www.lawstudies.ro/llm/drept-financiar); [FinGPT](https://levelup.gitconnected.com/fingpt-open-source-llm-for-finance-e8ec10d0bf40)-[framework(img)](https://miro.medium.com/v2/resize:fit:1400/1*NcxcT0TfKAK8vZYBAsFAFQ.png)
  - [19 LLM-uri pt. drept(law)-bancar](https://www.lawstudies.ro/llm/legea-bancar%C4%83)
