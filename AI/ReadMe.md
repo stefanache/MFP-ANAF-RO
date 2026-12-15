@@ -51,7 +51,8 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 <br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
 <br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil)", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
 <br/>Si sa nu uitam ca totusi LLM-ul nici macar nu este un cautator veritabil de informatii sigure ca exactitate ci se bazeaza pe predictie/ghicire destul de eficienta.
-<br/>Asadar este un CAUTATOR/PREDICTOR care "aproximeaza/anticipa" cel mai probabil raspuns bazandu-se pe antrenamentul/training-ul anterior!
+<br/>Asadar LLM-ul este un CAUTATOR/PREDICTOR care "aproximeaza/anticipa" cel mai probabil raspuns la o intrebare data, bazandu-se pe antrenamentul/training-ul anterior!
+<br/>In acest context trebuie sa ne asteptam din parte LLM-ului, la raspunsuri din ce mai precise daca pui intrebari din ce mai bine tintite(nu voalate) sau hai sa spunem mai tehnice.
 
  - [A step-by-step guide to creating an AI Travel Agent with Microsoft AutoGen Studio](https://medium.com/@wxia8888/a-step-by-step-guide-to-creating-an-ai-travel-agent-with-microsoft-autogen-studio-7295592331ac)
  - [30 LLM-uri pt. drept(law)-financiar](https://www.lawstudies.ro/llm/drept-financiar); [FinGPT](https://levelup.gitconnected.com/fingpt-open-source-llm-for-finance-e8ec10d0bf40)-[framework(img)](https://miro.medium.com/v2/resize:fit:1400/1*NcxcT0TfKAK8vZYBAsFAFQ.png)
