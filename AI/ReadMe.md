@@ -730,7 +730,7 @@ Există inca două(2) platforme din zona **AI** cu nume aproape identic, în fun
 
 Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum se scrie un fișier **SKILL.md**, poți citi [ghidul Cosimo despre Claude Skills](https://www.cosimo.dev/ro/blog/claude-skills-cum-creezi-un-skill-de-la-zero).
 
-***PS***: Am cerut in conversatia mea cu **opencode** sa-mi faca o arhiva **zip** pt a plasa acest exemplu direct(intr-un **opencode** *deja*/*pre-**instalat**):
+***PS***: Am cerut in conversatia mea cu **opencode** sa-mi creze/faca o arhiva **zip** pt a putea plasa/instala acest exemplu(*skill.md*) direct(intr-un **opencode** *deja*/*pre-**instalat**) si mai ales pt a o putea uterior sa o pot ditribui/share catre voi:
 
 Iata ce am obtinut:
 
