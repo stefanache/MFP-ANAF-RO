@@ -756,10 +756,10 @@ git --version</code></br></b>
 
 <br/>Descarcarea propriu-zisa din github-repository a [arhivei](https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip)...
 <br/><b><code>curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip
-#ori
+#*ori*
 curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip"
 
-#...si optional descarcarea acestui **ReadMe.md**
+#...si *optional* descarcarea acestui fisier **helper**/ghid: **ReadMe.md**
 #...(daca nu l-ati citit deja de aici sau vreti sa-l pastrati si pe viitor in aceasta forma de la momentul descarcarii)...
 
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md 
@@ -774,7 +774,7 @@ curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/Re
 - -O = salvează fișierul cu numele original
   
 
-1. **Instalare** (cu OpenCode deja instalat)
+***1.*** **Instalare** (Retineti: cu **OpenCode** deja instalat ca si... ***pre-Requirement***)
 
 <b><code>unzip interpret-curl-skill.zip
 cd interpret-curl-skill
@@ -782,31 +782,31 @@ chmod +x ./install_interpret_curl_in_opencode.sh
 ./install_interpret_curl_in_opencode.sh
 </code></b>
 
-2.Apoi **cititi** **README.1st** pt a stii
+***2.*** Apoi **cititi** **README.1st** pt a stii
 
-3. **Rulare* prin 2 cai/modalitati posibile(*la alegerea voastra*!):
-   - 3.a)fie direct din promptul shell/CLI terminal sau/ori,...
-   - 3.b)de sub opencode dupa ce l-ati lansat in executie
+***3.*** **Rulare** prin **2** cai/modalitati posibile(*la alegerea voastra*!):
+   - ***3.a)*** fie direct din promptul shell/CLI terminal sau/ori,...
+   - ***3.b)*** de sub opencode dupa ce l-ati lansat in executie
 
-3.a-1)Exemplu concret de executie de shub bash/shell/CLI direct din fereastra terminalului<br/>
+***3.a-1)*** Exemplu concret de executie de shub bash/shell/CLI direct din fereastra terminalului<br/>
 (**Big Pickle** doar la execuție, apoi revine la modelul anterior)
 <br/><b><code> CUI=14399840
  opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI $CUI și afișează rezultatul ca tabel."
 </code></b>
 
-3.a-2)Sau alt exemplu direct cu CUI în comandă-shell:
+***3.a-2)*** Sau alt exemplu direct cu CUI în comandă-shell:
 <br/><b><code>
 opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 14399840 și afișează rezultatul ca tabel."
 </code></b>
 
-3.b) Sau lansand mai intai **opencode**: <b><code>opencode</code></b>
+***3.b)*** Sau lansand mai intai **opencode**: <b><code>opencode</code></b>
 <br/>...si apoi ***verificand*** sau cerand sa aveti ca si model **Big Pickle** de sub **opencode**:
 <br/><b><code>/models</code></b> <br/>... apoi tastati <b>enter</b> si dupa aceia <br/>....faceti <b>search</b> / cautare dupa... sau tastand <b>big</b>
 <br/>....***verificand*** sa fie instalat acest **skill** cu urmatoarea cda opencode:
 <br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
-<br/> ca in final sa-l utilizati de sub <b>opencode</b>
+<br/> ca in final sa-l **utilizati** de sub <b>opencode</b>
 <br/><code>@interpret-curl 14399840</code>
-<br/>...ori </br>
+<br/>...*ori* </br>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
 *Cam asta este tot!*
