@@ -742,8 +742,10 @@ Iata ce am obtinut:
 Deci ce aveti de facut pt a-l plasa in **opencode**-ul dvs preinstalat ?
 
 Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip**:
-<br> *Nota*: 
-<br/>        - Daca folositi  **Git** in loc de curl si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja git-ul instalat in prealabil?!*)
+
+<br> Nota: 
+
+<br/>        - Daca folositi  **Git**( in loc de **curl**) si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja **git**-ul instalat in prealabil?!*)
 <br>         - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
 <br/><b><code>
 sudo apt update
