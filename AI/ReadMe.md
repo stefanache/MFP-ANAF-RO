@@ -748,9 +748,10 @@ Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta...
 <br/><b><code>
 sudo apt update
 sudo apt install -y git unzip
-git --version</code></br><b>
+git --version</code></br></b>
 
 ....si apoi...
+
 <br/>Descarcarea propriu-zisa din github-repository a [arhivei](https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip)...
 <br/><b><code>
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip
