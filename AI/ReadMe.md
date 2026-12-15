@@ -765,6 +765,10 @@ curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/in
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md 
 #ori
 curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md"
+
+dir *.zip
+ls -la *.zip
+
 </code></br></b>
 
 *Explicație opțiuni:*
@@ -808,6 +812,9 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/><code>@interpret-curl 14399840</code>
 <br/>...*ori* </br>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
+
+Remarca: Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda(desigur de sub opencode:):
+<br><b><code>/exit</code></b>
 
 *Cam asta este tot!*
 
