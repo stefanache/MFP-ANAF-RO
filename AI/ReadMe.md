@@ -2,6 +2,7 @@ Salut!
 
 Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?q=exista+astazi+un+server-MCP+sau+un+skill.md+pt+OpenCode+sau+alt+agent+care+creaza+e-factura+xml+in+format+UBL2.2+stocat+public+in+github%3F&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mtid=A9kfa9_dBserxc8P1sz1iQQ&mstk=AUtExfD3S1cyvKPWZyU7p3vt8TxTYF-uLmDyrFIobNaSB-j_53RR2MUWlRSNdteVDLl3VMyzD7IaeenSc-2W33nJbqL8uBxyX11qxXGrLQJHd-XJI-OHNprq2fFS81WYEnfYUA0L4EZ4JPtnPJuDQYPhTHdk4bg0aYHm_KkVDs95WV4aZmWC-KaSNSAzlLFqct4rUPf81Qp-BbOKxxUrw_GRdHwLA2HKhNHH5_4a6f9v0yUH0W7Qoqlnv1GsiuIFg3a8dB1HqQSlY7o90A&csuir=1&udm=50), ghiduri... pentru efectuarea unor sarcini/task-uri/activitati economice,drept,medical(si nu numai...) folosind AI([domain-specific-LLMs](https://medium.com/sage-ai/building-domain-specific-llms-for-reliable-accounting-solutions-at-sage-f5f49479c8ad), Mecanismul atentiei in transformatoare,...):
 
+<h3>Capitolul I. Link-uri utile:</h3>
  - [Jerry-Liu:  “document MCP server” for AI-agents](https://www.linkedin.com/posts/jerry-liu-64390071_ive-been-thinking-about-this-idea-of-a-activity-7326034385671983104-KU7l?utm_source=share&utm_medium=member_desktop&rcm=ACoAABLIPGMB6KpJrQjF9LX4I4WFQuRY84ckvhg)
    <br/>
    <details>
