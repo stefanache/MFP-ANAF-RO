@@ -731,6 +731,8 @@ Există inca două(2) platforme din zona **AI** cu nume aproape identic, în fun
 
 Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum se scrie un fișier **SKILL.md**, poți citi [ghidul Cosimo despre Claude Skills](https://www.cosimo.dev/ro/blog/claude-skills-cum-creezi-un-skill-de-la-zero).
 
+<hr/>
+
 ***PS***: Am cerut in conversatia mea cu **opencode** sa-mi creze/faca o arhiva **zip** pt a putea plasa/instala acest exemplu(*skill.md*) direct(intr-un **opencode** *deja*/*pre-**instalat**) si mai ales pt a o putea uterior sa o pot ditribui/share catre voi:
 
 Iata ce am obtinut:
@@ -748,8 +750,8 @@ Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta...
 
 <br/>        - Daca folositi  **Git**( in loc de **curl**) si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja **git**-ul instalat in prealabil?!*)
 <br>         - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
+<br> Asadar ... <b>Ctrl+Alt+T</b> - pt a deschide o ferestra de terminal <b>shell/CLI/bash</b> si apoi...<br/>
 <br/><b><code>
-# Ctrl+Alt+T - pt a deschide o ferestra de terminal shell/CLI/bash
 clear
 sudo apt update
 sudo apt install -y git unzip
