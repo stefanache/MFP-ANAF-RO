@@ -50,7 +50,8 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
 <br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
 <br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil)", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
-<br/>Si sa nu uitam ca totusi LLM-ul nici macar nu este un cautator veritabil de informatii sigure ca exactitate ci se bazeaza pe predictie/ghicire destul de eficienta.
+<br/>Si sa nu uitam ca totusi LLM-ul nici macar nu este un cautator veritabil de informatii sigure ca exactitate ci se bazeaza pe o predictie/ghicire destul de eficienta(prin cautarea/generarea "token by token/cuvant cu cuvant" a cuvintelor/radicalilor(radacinilor de cuvant) potrivite/apropiate cuvamtului anterior/precedent in/din spatiul vectorial de "similitudine(de precedenta/in sensul de cuvant urmator... dar nu si de semantica/inteles)" care a rezultat in urma antrenamentului trecut/prealabil).
+<br/>Pentru a-si actualiza spatiul-vectorial de similitudine(distanta de precedenta dintre tokeno/cuvinte) are nevoie de actualizari/re-antrenari/imbunatatiri/tunning/re-adaptari/perfectionari/re-calificari sau largirea sferei de cunoastere/culturalizari periodice pe date mai proaspete/recente.
 <br/>Asadar LLM-ul este un CAUTATOR/PREDICTOR care "aproximeaza/anticipa" cel mai probabil raspuns la o intrebare data, bazandu-se pe antrenamentul/training-ul anterior!
 <br/>In acest context trebuie sa ne asteptam din parte LLM-ului, la raspunsuri din ce mai precise daca pui intrebari din ce mai bine tintite(nu voalate) sau hai sa spunem mai tehnice.
 <br/>Mai mult, daca ne referim la datele private/particulare/intime/personale/GDPR/HIPAA...
