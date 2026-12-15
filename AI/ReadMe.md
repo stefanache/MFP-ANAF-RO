@@ -750,13 +750,14 @@ sudo apt install -y git unzip
 git --version</code></br><b>
 
 ....si apoi...
-# Descarcarea propriu-zisa din github-repository...
+# Descarcarea propriu-zisa din github-repository a [arhivei](https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip)...
 <br/><b><code>
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip
 #ori
 curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip"
 
-#...si optional...
+#...si optional descarcarea acestui **ReadMe.md**
+#...(daca nu l-ati citit deja de aici sau vreti sa-l pastrati si pe viitor in aceasta forma de la momentul descarcarii)...
 
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md 
 #ori
