@@ -818,7 +818,8 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 
 Si acum ca **Bonus**....
 <br>Toata aceasta procedura de instalare a acestui ***skill***... poate fi ceruta lui **OpenCode** si ...
-<br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces
+<br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces.
+<br/>In prealabil, poate ar trebui totusi sa schimbati doar modelul(**/models**) si sa treceti manual(prin comanda directa... de sub **OpenCode**) pe **Big Pickle**!
 
 *Cam asta este tot!*
 
