@@ -809,7 +809,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/>....***verificand*** sa fie instalat acest **skill** cu urmatoarea cda opencode:
 <br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
 <br/> ca in final sa-l **utilizati** de sub <b>opencode</b>
-<br/><code>@interpret-curl 14399840</code>
+<br/>>b><code>@interpret-curl 14399840</code></b>
 <br/>...*ori* </br>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
@@ -819,7 +819,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 Si acum ca **Bonus**....
 <br>Toata aceasta procedura de instalare a acestui ***skill***... poate fi ceruta lui **OpenCode** si ...
 <br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces.
-<br/>In prealabil, poate ar trebui totusi sa schimbati doar modelul(**/models**) si sa treceti manual(prin comanda directa... de sub **OpenCode**) pe **Big Pickle**!
+<br/>In prealabil, poate ar trebui totusi sa schimbati doar modelul(**/models**) si sa treceti manual(prin comanda directa de sub capota... deci de sub **OpenCode**) pe **Big Pickle**!
 
 *Cam asta este tot!*
 
