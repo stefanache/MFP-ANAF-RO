@@ -741,7 +741,34 @@ Iata ce am obtinut:
 
 Deci ce aveti de facut pt a-l plasa in opencode-ul dvs preinstalat ?
 
-Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip** si apoi...
+Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip**:
+<br> *Nota*: # Daca folositi  **Git** in loc de curl si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja git-ul instalat in prealabil?!*)
+<br>         # Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
+<br/><b><code>
+sudo apt update
+sudo apt install -y git unzip
+git --version</code></br><b>
+
+....si apoi...
+# Descarcarea propriu-zisa din github-repository...
+<br/><b><code>
+curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip
+#ori
+curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/interpret-curl-skill.zip"
+
+#...si optional...
+
+curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md 
+#ori
+curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md"
+</code></br><b>
+
+*Explicație opțiuni:*
+
+- -f = eroare dacă fișierul nu există(nu salvează o pagină HTML de eroare)
+- -L = urmărește redirect-urile GitHub
+- -O = salvează fișierul cu numele original
+  
 
 1. **Instalare** (cu OpenCode deja instalat)
 
