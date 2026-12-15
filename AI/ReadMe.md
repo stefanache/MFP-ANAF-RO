@@ -730,6 +730,13 @@ Există inca două(2) platforme din zona **AI** cu nume aproape identic, în fun
 
 Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum se scrie un fișier **SKILL.md**, poți citi [ghidul Cosimo despre Claude Skills](https://www.cosimo.dev/ro/blog/claude-skills-cum-creezi-un-skill-de-la-zero).
 
+PS: Am cerut in opencode sa-mi faca o arhiva zip pt a plasa acest exemplu :
+<code>
+unzip interpret-curl-skill.zip
+cd interpret-curl-skill
+chmod +x ./install_interpret_curl_in_opencode.sh
+./install_interpret_curl_in_opencode.sh
+</code>
 
 <hr/>
 
