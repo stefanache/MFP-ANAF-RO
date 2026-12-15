@@ -806,11 +806,11 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 ***3.b)*** Sau lansand mai intai **opencode**: <b><code>opencode</code></b>
 <br/>...si apoi ***verificand*** sau cerand sa aveti ca si model **Big Pickle** de sub **opencode**:
 <br/><b><code>/models</code></b> <br/>... apoi tastati <b>enter</b> si dupa aceia <br/>....faceti <b>search</b> / cautare dupa... sau tastand <b>big</b>
-<br/>....***verificand*** sa fie instalat acest **skill** cu urmatoarea cda opencode:
+<br/>....***verificand*** sa fie instalat acest **skill** cu/ls urmatoarea cda **opencode**:
 <br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
 <br/> ca in final sa-l **utilizati** de sub <b>opencode</b>
-<br/><b><code>@interpret-curl 14399840</code></b>
-<br/>...*ori* </br>
+<br/><br/><b><code>@interpret-curl 14399840</code></b>
+(br/><br/>...*ori* </br><br/>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
 *Remarca*: Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda urmatoare (desigur de sub **opencode**:)...:
