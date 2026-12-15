@@ -844,7 +844,7 @@ modelul-cloud <b>Big Pickle</b> face parte din oferta <i>gratuită</i> <b>OpenCo
 <b>limitări și condiții</b> <i>importante</i>:
 • <b>Gratuit doar pe perioadă limitată</b>. 
   Conform documentației oficiale <i><b>OpenCode Console Models</b></i>, 
-  <b>Big Pickle</b>b> este un model de tip <b>stealth</b> oferit gratuit temporar pentru a colecta <b>feedback</b> și a-l îmbunătăți. 
+  <b>Big Pickle</b> este un model de tip <b>stealth</b> oferit gratuit temporar pentru a colecta <b>feedback</b> și a-l îmbunătăți. 
   Modelele gratuite de pe <b>OpenCode</b> se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
 • <b>Limite de utilizare(Rate Limits)</b>. 
   Chiar dacă nu plătești nimic și nu ai nevoie de card-bancar sau cont-utilizator pentru a-l porni, 
@@ -863,7 +863,7 @@ modelul-cloud <b>Big Pickle</b> face parte din oferta <i>gratuită</i> <b>OpenCo
 
 Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta <b>OpenCode</b> la 
 un server local precum <b>Ollama</b> sau <b>LM Studio</b>, rulând modele open-weights
-(ex. <b>Qwen</b>, <b>DeepSeek</b>, <b>Llama</b>) direct pe placa ta video/<b>GPU</b>b>.</pre>
+(ex. <b>Qwen</b>, <b>DeepSeek</b>, <b>Llama</b>) direct pe placa ta video/<b>GPU</b>.</pre>
 
 *Cam asta este tot!*
 
