@@ -813,7 +813,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/><br/>...*ori* </br><br/>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
-*De Remarcat*: 
+<i>De <u>Remarcat</u></i>: 
 
 - Desigur acest **CUI** este ales de mine la intamlare(cu titlu de exemplu) dar...<br/> dumneavoastra trebuie sa il inlocuiti cu **CUI**-ul dorit *efectiv*(de dumneavoastra)!!!
 - Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda urmatoare (desigur de sub **opencode**:)...:
