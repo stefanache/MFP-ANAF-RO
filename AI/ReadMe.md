@@ -808,7 +808,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/><b><code>/models</code></b> <br/>... apoi tastati <b>enter</b> si dupa aceia <br/>....faceti <b>search</b> / cautare dupa... sau tastand <b>big</b>
 <br/>....***verificand*** sa fie instalat acest **skill** cu/ls urmatoarea cda **opencode**:
 <br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
-<br/><br/> ... ca in final sa-l **utilizati** de sub <b>opencode</b>
+<br/><br/> ... ca in final sa-l **utilizati** de sub <b>opencode</b>:
 <br/><br/><b><code>@interpret-curl 14399840</code></b>
 <br/>...*ori* 
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
