@@ -816,6 +816,10 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 Remarca: Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda(desigur de sub opencode:):
 <br><b><code>/exit</code></b>
 
+Si acum ca **Bonus**....
+<br>Toata aceasta procedura de instalare a acestui skill... poate fi ceruta lui **OpenCode** si ...
+<br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces
+
 *Cam asta este tot!*
 
 <hr/>
