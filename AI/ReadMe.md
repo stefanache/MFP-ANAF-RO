@@ -834,18 +834,35 @@ Dar stai...sa lamurim totusi limitarile...
 <hr/>
 
 <pre>
-Q: OpenCode instalat local este free 100% dar modelul lod din cloud Big Pickle este 100% free for ever si in orice conditii?
+Q: <i><b>OpenCode</b> instalat local este free 100% dar modelul lor din cloud 
+   <b>Big Pickle</b> este 100% free for ever si in orice conditii?</i>
 
-A: Nu, modelul Big Pickle nu este garantat gratuit pentru totdeauna și nici în orice condiții.
-Deși aplicația OpenCode în sine este open-source (licență MIT) și rămâne 100% gratuită local, modelul cloud Big Pickle face parte din oferta gratuită OpenCode Zen și vine cu câteva limitări și condiții importante:
-• Gratuit doar pe perioadă limitată. Conform documentației oficiale OpenCode Console Models, Big Pickle este un model de tip stealth oferit gratuit temporar pentru a colecta feedback și a-l îmbunătăți. Modelele gratuite de pe OpenCode se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
-• Limite de utilizare (Rate Limits). Chiar dacă nu plătești nimic și nu ai nevoie de card sau cont pentru a-l porni, există o limită zilnică/periodică de cereri (free usage limit). Dacă o depășești, vei primi erori de tip FreeUsageLimitError și va trebui să aștepți resetarea sau să treci pe un model plătit.
-• Confidențialitatea datelor (Antrenament). Spre deosebire de modelele plătite de pe OpenCode (care au politică de zero-retention), termenii pentru Big Pickle specifică faptul că datele și codul trimise pot fi colectate și folosite pentru a îmbunătăți modelul. Nu este recomandat să îl folosești pe cod proprietar, date sensibile sau proiecte comerciale confidențiale.
-• Restricții de client. Accesul gratuit la API-ul acestui model funcționează exclusiv prin clientul oficial OpenCode (începând cu versiunea v2); apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare HTTP 403).
+A: Nu, modelul <b>Big Pickle</b> nu este garantat gratuit pentru totdeauna și nici în orice condiții.
+Deși aplicația <b>OpenCode</b> în sine este open-source(licență MIT) și rămâne 100% gratuită local, 
+modelul cloud <b>Big Pickle</b> face parte din oferta gratuită <b>OpenCode Zen</b> și vine cu câteva 
+<b>limitări și condiții</b> importante:
+• <b>Gratuit doar pe perioadă limitată</b>. 
+  Conform documentației oficiale OpenCode Console Models, 
+  Big Pickle este un model de tip stealth oferit gratuit temporar pentru a colecta feedback și a-l îmbunătăți. 
+  Modelele gratuite de pe OpenCode se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
+• <b>Limite de utilizare(Rate Limits)</b>. 
+  Chiar dacă nu plătești nimic și nu ai nevoie de card sau cont pentru a-l porni, 
+  există o limită zilnică/periodică de cereri(free usage limit). 
+  Dacă o depășești, vei primi erori de tip FreeUsageLimitError și va trebui să aștepți resetarea sau 
+  să treci pe un model plătit.
+• <b>Confidențialitatea datelor(Antrenament)</b>. 
+  Spre deosebire de modelele plătite de pe <b>OpenCode</b>(care au politică de zero-retention), termenii pentru <b>Big Pickle</b> 
+  specifică faptul că datele și codul trimise pot fi colectate și folosite pentru a îmbunătăți modelul. 
+  <b>Nu este recomandat</b> să îl folosești pe <b>cod proprietar</b>, <b>date sensibile</b> sau proiecte comerciale <b>confidențiale</b>.
+• <b>Restricții de client</b>. 
+  Accesul gratuit la <b>API</b>-ul acestui model funcționează exclusiv prin clientul oficial <b>OpenCode</b>(începând cu versiunea v2); 
+  apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare HTTP 403).
 
-Ce alternative ai dacă vrei gratuitate 100% permanentă?
+<i><b>Ce alternative ai dacă vrei gratuitate 100% permanentă?</b></i>
 
-Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta OpenCode la un server local precum Ollama sau LM Studio, rulând modele open-weights (ex. Qwen, DeepSeek, Llama) direct pe placa ta video.</pre>
+Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta <b>OpenCode</b> la 
+un server local precum <b>Ollama</b>b> sau <b>LM Studio</b>b>, rulând modele open-weights
+(ex. <b>Qwen</b>b>, <b>DeepSeek</b>b>, <b>Llama</b>b>) direct pe placa ta video/GPU.</pre>
 
 *Cam asta este tot!*
 
