@@ -740,7 +740,9 @@ Iata ce am obtinut:
 
 Deci ce aveti de facut pt a-l plasa in opencode-ul dvs preinstalat ?
 
-1. Instalare (OpenCode deja instalat)
+Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip** si apoi...
+
+1. **Instalare** (cu OpenCode deja instalat)
 
 <code>
 unzip interpret-curl-skill.zip
@@ -749,20 +751,22 @@ chmod +x ./install_interpret_curl_in_opencode.sh
 ./install_interpret_curl_in_opencode.sh
 </code>
 
-2.Apoi cititi **README.1st** pt a stii
+2.Apoi **cititi** **README.1st** pt a stii
 
-3. Rulare prin 2 cai/modalitati:
+3. **Rulare* prin 2 cai/modalitati posibile(*la alegerea voastra*!):
    - 3.a)fie direct din promptul shell/CLI terminal sau/ori,...
-   - de sub opencode dupa ce l-ati lansat in executie
+   - 3.b)de sub opencode dupa ce l-ati lansat in executie
 
-3.a-1)Exemplu concret (Big Pickle doar la execuție, apoi revine la modelul anterior)
-<code>
+3.a-1)Exemplu concret (**Big Pickle** doar la execuție, apoi revine la modelul anterior)
+<br/><b><code>
  CUI=14399840
  opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI $CUI și afișează rezultatul ca tabel."
-</code>
+</code></b>
 
 3.a-2)Sau alt exemplu direct cu CUI în comandă:
+<br/><b><code>
 opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 14399840 și afișează rezultatul ca tabel."
+</code></b>
 
 3.b) Sau lansand mai intai opencode: <code>opencode</code>
 <br/>...si apoi verificand sau cerand sa aveti ca si model Big Pickle de sub opoencode:
@@ -772,7 +776,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/> ca in final sa-l utilizati de sub <b>opencode</b>
 <br/><code>@interpret-curl 14399840</code>
 <br/>...ori </br>
-<code>CUI=14399840 @interpret-curl $CUI</code>
+<br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
 cam asta este tot!
 <hr/>
