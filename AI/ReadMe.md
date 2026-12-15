@@ -764,7 +764,7 @@ curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/in
 curl -L -O https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md 
 #ori
 curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/ReadMe.md"
-</code></br><b>
+</code></br></b>
 
 *Explicație opțiuni:*
 
@@ -775,12 +775,12 @@ curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/Re
 
 1. **Instalare** (cu OpenCode deja instalat)
 
-<code>
+<b><code>
 unzip interpret-curl-skill.zip
 cd interpret-curl-skill
 chmod +x ./install_interpret_curl_in_opencode.sh
 ./install_interpret_curl_in_opencode.sh
-</code>
+</code></b>
 
 2.Apoi **cititi** **README.1st** pt a stii
 
@@ -809,6 +809,6 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/>...ori </br>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
-cam asta este tot!
+Cam asta este tot!
 <hr/>
 
