@@ -846,7 +846,9 @@ modelul-cloud <b>Big Pickle</b> face parte din oferta <i>gratuită</i> <b>OpenCo
   Conform documentației oficiale <i><b>OpenCode Console Models</b></i>, 
   <b>Big Pickle</b> este un model de tip <b>stealth/discret/aparent-gratuit/volatil(nu abureala!)</b> oferit <b>gratuit temporar</b> 
  pentru a colecta <b>feedback</b> și a-l <i>îmbunătăți</i>. 
-  Modelele gratuite de pe <b>OpenCode</b> se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
+  Modelele <i>gratuite</i> de pe <b>OpenCode</b> se <b>rotesc-periodic</b> și pot deveni <b>contra-cost</b> sau pot fi <b>retrase fără un termen fix</b>
+ (asadar nu prea va puteti baza pe ele ca fiind "<i>gratuite</i>"; cuvantul/titlul/termenul de... <b>gratuit/free/freeware</b> trebuie considerat/luati-l 
+ totusi sub rezerva <i>reclamei</i>/strategiei de <i>marketing</i>).
 • <b>Limite de utilizare(Rate Limits)</b>. 
   Chiar dacă nu plătești nimic și nu ai nevoie de card-bancar sau cont-utilizator pentru a-l porni, 
   există o limită zilnică/periodică de cereri(<b>free usage limit</b>). 
