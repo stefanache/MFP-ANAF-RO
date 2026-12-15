@@ -730,7 +730,18 @@ Există inca două(2) platforme din zona **AI** cu nume aproape identic, în fun
 
 Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum se scrie un fișier **SKILL.md**, poți citi [ghidul Cosimo despre Claude Skills](https://www.cosimo.dev/ro/blog/claude-skills-cum-creezi-un-skill-de-la-zero).
 
-PS: Am cerut in opencode sa-mi faca o arhiva zip pt a plasa acest exemplu :
+PS: Am cerut in conversatia mea cu **opencode** sa-mi faca o arhiva **zip** pt a plasa acest exemplu direct(intr-un opencode deja/pre-instalat):
+
+Iata ce am obtinut:
+- Arhivă: $HOME/**interpret-curl-skill.zip**
+- Installer redenumit: **install_interpret_curl_in_opencode.sh** (clar că e pentru OpenCode)
+- **README.1st** (RO/EN) include acum cerințele + instalarea în primul rând + exemple concrete
+- Include și exemplul cerut pentru execuție cu **Big Pickle** doar pe durata rulării, <br/>apoi revenire automată la modelul anterior(prin rulare separată opencode run)
+
+Deci ce aveti de facut pt a-l plasa in opencode-ul dvs preinstalat ?
+
+1. Instalare (OpenCode deja instalat)
+
 <code>
 unzip interpret-curl-skill.zip
 cd interpret-curl-skill
@@ -738,5 +749,31 @@ chmod +x ./install_interpret_curl_in_opencode.sh
 ./install_interpret_curl_in_opencode.sh
 </code>
 
+2.Apoi cititi **README.1st** pt a stii
+
+3. Rulare prin 2 cai/modalitati:
+   - 3.a)fie direct din promptul shell/CLI terminal sau/ori,...
+   - de sub opencode dupa ce l-ati lansat in executie
+
+3.a-1)Exemplu concret (Big Pickle doar la execuție, apoi revine la modelul anterior)
+<code>
+ CUI=14399840
+ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI $CUI și afișează rezultatul ca tabel."
+</code>
+
+3.a-2)Sau alt exemplu direct cu CUI în comandă:
+opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 14399840 și afișează rezultatul ca tabel."
+
+3.b) Sau lansand mai intai opencode: <code>opencode</code>
+<br/>...si apoi verificand sau cerand sa aveti ca si model Big Pickle de sub opoencode:
+<br/><b><code>/models</code></b> <br/>... apoi tastati <b>enter</b> si dupa aceia <br/>....faceti <b>search</b> / cautare dupa... sau tastand <b>big</b>
+<br/>....verificand sa fie instalat acest skill cu urmatoarea cda opencode:
+<br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
+<br/> ca in final sa-l utilizati de sub <b>opencode</b>
+<br/><code>@interpret-curl 14399840</code>
+<br/>...ori </br>
+<code>CUI=14399840 @interpret-curl $CUI</code>
+
+cam asta este tot!
 <hr/>
 
