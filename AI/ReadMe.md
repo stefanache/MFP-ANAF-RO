@@ -810,7 +810,7 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 <br/><b><code>/skills</code></b> <br/>... ar trebui sa vedeti acest nou skill....!!!
 <br/> ca in final sa-l **utilizati** de sub <b>opencode</b>
 <br/><br/><b><code>@interpret-curl 14399840</code></b>
-(br/><br/>...*ori* </br><br/>
+<br/><br/>...*ori* </br><br/>
 <br/><b><code>CUI=14399840 @interpret-curl $CUI</code></b>
 
 *Remarca*: Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda urmatoare (desigur de sub **opencode**:)...:
