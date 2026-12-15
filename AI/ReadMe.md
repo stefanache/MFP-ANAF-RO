@@ -43,8 +43,8 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
    
    </details>
  - [ro-pt: Ghid agenti AI oferit de echipa OpenAI ](https://www.pt.ro/openai-ghid-agenti/)
-   <br/>Q: Ce este un <b>Agent</b>?
-<br/>Ghidul <b>OpenAI</b> defineşte <b>Agentul</b> ca ...
+   <br/><br/><b>Q</b>: Ce este un <b>Agent</b>?
+<br/><br/><b>A</b>: Ghidul <b>OpenAI</b> defineşte <b>Agentul</b> ca ...
 <br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow) în numele/pt utilizator[ului]”,
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
