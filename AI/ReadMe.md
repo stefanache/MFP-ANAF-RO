@@ -749,6 +749,8 @@ Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta...
 <br/>        - Daca folositi  **Git**( in loc de **curl**) si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja **git**-ul instalat in prealabil?!*)
 <br>         - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
 <br/><b><code>
+# Ctrl+Alt+T - pt a deschide o ferestra de terminal shell/CLI/bash
+clear
 sudo apt update
 sudo apt install -y git unzip
 git --version</code></br></b>
