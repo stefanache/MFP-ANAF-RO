@@ -829,6 +829,24 @@ Si acum la final de capitol,...ca **Bonus**....
 <br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces.
 <br/>In prealabil, poate ar trebui totusi sa schimbati doar modelul(**/models**) si sa treceti manual(prin comanda directa de sub capota... <br/>deci direct de sub **OpenCode**) pe **Big Pickle**!
 
+Dar stai...sa lamurim totusi limitarile...
+
+<hr/>
+
+<pre>
+Q: OpenCode instalat local este free 100% dar modelul lod din cloud Big Pickle este 100% free for ever si in orice conditii?
+
+A: Nu, modelul Big Pickle nu este garantat gratuit pentru totdeauna și nici în orice condiții.
+Deși aplicația OpenCode în sine este open-source (licență MIT) și rămâne 100% gratuită local, modelul cloud Big Pickle face parte din oferta gratuită OpenCode Zen și vine cu câteva limitări și condiții importante:
+• Gratuit doar pe perioadă limitată. Conform documentației oficiale OpenCode Console Models, Big Pickle este un model de tip stealth oferit gratuit temporar pentru a colecta feedback și a-l îmbunătăți. Modelele gratuite de pe OpenCode se rotesc periodic și pot deveni contra cost sau pot fi retrase fără un termen fix.
+• Limite de utilizare (Rate Limits). Chiar dacă nu plătești nimic și nu ai nevoie de card sau cont pentru a-l porni, există o limită zilnică/periodică de cereri (free usage limit). Dacă o depășești, vei primi erori de tip FreeUsageLimitError și va trebui să aștepți resetarea sau să treci pe un model plătit.
+• Confidențialitatea datelor (Antrenament). Spre deosebire de modelele plătite de pe OpenCode (care au politică de zero-retention), termenii pentru Big Pickle specifică faptul că datele și codul trimise pot fi colectate și folosite pentru a îmbunătăți modelul. Nu este recomandat să îl folosești pe cod proprietar, date sensibile sau proiecte comerciale confidențiale.
+• Restricții de client. Accesul gratuit la API-ul acestui model funcționează exclusiv prin clientul oficial OpenCode (începând cu versiunea v2); apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare HTTP 403).
+
+Ce alternative ai dacă vrei gratuitate 100% permanentă?
+
+Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta OpenCode la un server local precum Ollama sau LM Studio, rulând modele open-weights (ex. Qwen, DeepSeek, Llama) direct pe placa ta video.</pre>
+
 *Cam asta este tot!*
 
 <hr/>
