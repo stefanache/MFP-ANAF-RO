@@ -70,8 +70,8 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 <br/>Revenind la **Agenti**,... de pilda,... in conversatia ta, ai putea sa-i ceri Agentului tau <b>OpenCode</b>(*aplicatiei*-**OpenCode**,...folosind pt conversatie chiar **LLM-ul** sau/propriu, din **cloud**: <b>Big Pickle</b>), sa instaleze un **plugin-bridge**-**OpenCode**, pt **Whatsapp**, fara a fi nevoie de un **API**(cu chei,logari etc...), si care  in final. sa-ti permita sa... transmiti mesaje/czi-**OpenCode**(pt *serviciul/serverul* sau permanent/activ **OpenCode**) via/prin <b>WhatsApp</b>,... direct de pe smartPhone-ul tau local, instalare(de **bridge**) care este ceruta *aplicatiei*-**OpenCode**(din PC), spunandu-i(in/din terminalul **OpenCode**-ului)... intr-o sesiune de terminal, din *aplicatia*-**OpenCode**,... ceva de genul [urmator](https://github.com/issacjohn/opencode-whatsapp):
 
 <pre><b>Q: Instalează pluginul opencode-whatsapp de la https://github.com/issacjohn/opencode-whatsapp,
- folosind comanda: opencode plugin add opencode-whatsapp(sau scriptul de instalare din repo dacă e nevoie), 
- configurează-l și pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</b></pre><br/>
+    folosind comanda: opencode plugin add opencode-whatsapp(sau scriptul de instalare din repo dacă e nevoie), 
+    configurează-l și pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</b></pre><br/>
 
 ...si dupa instalarea <b>bridge</b>-ului/<b>plugin</b>-ului,...direct din aplicatia-<b>OpenCode</b>, rulati comanda urmatoare...<br/><b><code> xdg-open ~/.local/share/opencode/whatsapp/qr.html</code></b>
 
@@ -80,8 +80,8 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 <pre>...
 
 <b>Q:</b> <i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
-     <b>opencode plugin add opencode-whatsapp</b>(sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
-     pornește-l ca să pot scana codul <b>QR</b> și să îți dau comenzi <i>direct</i> din <b>WhatsApp</b>.</i>
+   <b>opencode plugin add opencode-whatsapp</b>(sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
+   pornește-l ca să pot scana codul <b>QR</b> și să îți dau comenzi <i>direct</i> din <b>WhatsApp</b>.</i>
  
 +19 commands, 11 thoughts, 2 tools
 
