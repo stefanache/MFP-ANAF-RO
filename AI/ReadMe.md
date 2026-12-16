@@ -182,14 +182,17 @@ bun adu-mi si mie ultimul mesaj din whatsapp de pe myFamily
 
 <b>Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
 
-Pluginul opencode-whatsapp conectat acum ascultă doar mesajele din chat-ul tău (self/target, „Message yourself”) și 
-le rutează către OpenCode — nu citește istoricul altor chat-uri/grupuri și nu are o funcție de „fetch last message din grup”. 
+Pluginul opencode-whatsapp conectat acum ascultă doar mesajele din 
+chat-ul tău(self/target, „Message yourself”) și
+le rutează către OpenCode(<i>server</i> / <i>service</i>) — nu citește istoricul altor chat-uri/grupuri și 
+nu are o funcție de „<i>fetch last message din grup</i>”. 
 Din log se vede doar traficul bridge-ului (QR/conectare/mesaje trimise), nu conținut din grupuri.
 
 Opțiuni rapide:
 - Trimite (forward) acel mesaj către Message yourself în WhatsApp, 
   iar apoi îmi poți spune „preia ultimul mesaj primit”; sau copiază-l aici.
-- Dacă vrei, pot modifica pluginul să captureze/raporteze mesaje dintr-un grup specific (ex. „myFamily”) pe viitor, 
+- Dacă vrei, pot modifica pluginul să captureze/raporteze mesaje 
+  dintr-un grup specific(ex. „myFamily”) pe viitor, 
   dar nu pot recupera mesaje vechi deja trimise.
 
 Build · Big Pickle · 1m 18s · 56.1 tok/s
