@@ -119,9 +119,10 @@ Scanează QR-ul(ca să-l legi de WhatsApp)
 3. După conectare, pagina trece pe „WhatsApp Connected” și primești un mesaj de bun venit în chat-ul tău („Message yourself”).
 
 Fișiere utile
-- Date/auth/QR/log: ~/.local/share/opencode/whatsapp/ (auth/, qr.html, qr.png, status.json, bridge.log)
+- Date/auth/QR/log: ~/.local/share/opencode/whatsapp/ (auth/, <b>qr.html</b>, qr.png, status.json, bridge.log)
 
-După ce scanezi, poți trimite comenzi direct din WhatsApp (ex. help, ls, status, where, sau orice mesaj către sesiunea activă). 
+După ce scanezi, poți trimite comenzi direct din WhatsApp 
+(ex. <b>help</b>, <b>ls</b>, <b>status</b>, <b>where</b>, sau orice mesaj către sesiunea activă). 
 Dacă vrei, pot verifica din log/status când apare conexiunea.
 
 Build · Big Pickle · 7m 37s · 65.6 tok/s
