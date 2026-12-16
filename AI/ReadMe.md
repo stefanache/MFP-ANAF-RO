@@ -279,7 +279,7 @@ Două precizări:
 
 Build · Big Pickle · 14.1s · 54.8 tok/s
 
- <i>trebuie sa tin deschis <b>opencode</b>(</i>serviciul<i>) ca sa primeasca comenzi sau pot sa-l inchid cu <b>/exit</b> ?</i>
+<b>trebuie sa tin deschis <i>opencode</i>(</i>serviciul<i>) ca sa primeasca comenzi sau pot sa-l inchid cu <i>/exit</i> ?</b>
  
 +1 command, 2 thoughts
 
