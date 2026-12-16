@@ -220,7 +220,8 @@ Pluginul opencode-whatsapp pe care l-am instalat nu este un cititor de inbox Wha
 El nu poate vedea mesajele necitite din alte conversații/grupuri (cum e „myFamily”) și nu le poate lista.
  
 La ce e util, de fapt:
-- să controlezi OpenCode de pe telefon, din chat-ul tău (Message yourself): help, ls, status, where, comenzi către sesiuni;
+- să controlezi OpenCode de pe telefon, din chat-ul tău (Message yourself): 
+  <b>help</b>, <b>ls</b>, <b>status</b>, <b>where</b>, <i>comenzi către sesiuni(OpenCode)</i>;
 - să primești pe WhatsApp întrebările/permisiunile agentului și să răspunzi când nu ești la PC;
 - să primești notificări când o sesiune termină o sarcină;
 - să ceri screenshot sau să primești fișiere trimise de agent.
@@ -239,10 +240,13 @@ Build · Big Pickle · 25.8s · 47.4 tok/s
 Trimite în WhatsApp doar:
 14
 
-Asta comută pe sesiunea 14 (o face activă). După aceea, orice mesaj trimiți din WhatsApp va merge în sesiunea 14.
+Asta comută pe sesiunea 14 (o face activă). 
+După aceea, orice mesaj trimiți din WhatsApp va merge în sesiunea 14.
+ 
 Utile:
-- where — vezi în ce sesiune ești acum
-- ls — vezi din nou lista
+- <b>where</b> — vezi în ce sesiune ești acum
+- <b>ls</b> — vezi din nou lista
+
 Build · Big Pickle · 14.8s · 62.1 tok/s
 
 <b>cu alte cuvinte in loc sa dau comenzi de aici le dau de la distanta din whatsapp?</b>
