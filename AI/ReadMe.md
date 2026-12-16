@@ -97,7 +97,7 @@ Build · Big Pickle · 6m 43s · 66.0 tok/s · interrupted
  +2 commands, 2 thoughts
 
 Am instalat și pornit pluginul(folosind și scriptul de instalare din <b>repo</b>, 
-pentru că intrarea npm adăugată de <b>opencode plugin add opencode-whatsapp</b> nu era compatibilă cu 
+pentru că intrarea <b>npm</b> adăugată de <b>opencode plugin add opencode-whatsapp</b> nu era compatibilă cu 
 API-ul de plugin <b>OpenCode v2</b> din acest mediu; 
 varianta locală din <b>repo</b> este cea activă).
  
