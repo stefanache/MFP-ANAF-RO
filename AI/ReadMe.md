@@ -82,30 +82,32 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 <i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
  <b>opencode plugin add opencode-whatsapp</b>
 (sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
-pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</i>
+pornește-l ca să pot scana codul <b>QR</b> și să îți dau comenzi <i>direct</i> din <b>WhatsApp</b>.</i>
  
 +19 commands, 11 thoughts, 2 tools
 
- ◈Instructions updated: core/skill-guidance
-+22 commands, 15 thoughts
+ ◈Instructions updated: <b>core/skill-guidance</b>
+
+ +22 commands, 15 thoughts
 Build · Big Pickle · 6m 43s · 66.0 tok/s · interrupted
 
  ◈Continuing after restart
 
- ◈Instructions updated: core/codemode
-+2 commands, 2 thoughts
+ ◈Instructions updated: <b>core/codemode</b>
 
-Am instalat și pornit pluginul (folosind și scriptul de instalare din repo, 
+ +2 commands, 2 thoughts
+
+Am instalat și pornit pluginul(folosind și scriptul de instalare din <b>repo</b>, 
 pentru că intrarea npm adăugată de <b>opencode plugin add opencode-whatsapp</b> nu era compatibilă cu 
 API-ul de plugin <b>OpenCode v2</b> din acest mediu; 
 varianta locală din <b>repo</b> este cea activă).
  
 Ce am făcut
-- Am rulat <b>opencode plugin add opencode-whatsapp</b> (a adăugat pachetul), apoi 
+- Am rulat <b>opencode plugin add opencode-whatsapp</b>(a adăugat pachetul), apoi 
   am instalat varianta funcțională din <b>repo</b> cu <b>scripts/install.sh</b>.
 - Plugin copiat în:       <b>~/.config/opencode/plugins/whatsapp/index.ts</b>
 - Skill  copiat în:       <b>~/.config/opencode/skills/whatsapp/SKILL.md</b>
-- Dependințe instalate în <b>~/.config/opencode</b> (<b>@whiskeysockets/baileys</b>, <b>qrcode</b>, <b>pino</b>).
+- Dependințe instalate în <b>~/.config/opencode</b>(<b>@whiskeysockets/baileys</b>, <b>qrcode</b>, <b>pino</b>).
 - Am curățat intrarea npm incompatibilă din <b>~/.config/opencode/opencode.json</b> și am repornit <i>serviciul</i>-<b>OpenCode</b> 
   (<b>opencode service restart</b>) ca să încarce pluginul.
 
@@ -122,7 +124,7 @@ Scanează QR-ul(ca să-l legi de WhatsApp)
    primești un mesaj de bun venit în chat-ul tău („Message yourself”).
 
 Fișiere utile
-- Date/auth/QR/log: ~/.local/share/opencode/whatsapp/ (auth/, <b>qr.html</b>, qr.png, status.json, bridge.log)
+- Date/auth/QR/log: ~/.local/share/opencode/whatsapp/(auth/, <b>qr.html</b>, qr.png, status.json, bridge.log)
 
 După ce scanezi, poți trimite comenzi direct din WhatsApp 
 (ex. <b>help</b>, <b>ls</b>, <b>status</b>, <b>where</b>, sau orice mesaj către sesiunea activă). 
@@ -136,17 +138,19 @@ Build · Big Pickle · 7m 37s · 65.6 tok/s
 
 Da.
 
-1. Pe calculator, deschide codul QR:
-- fișier: ~/.local/share/opencode/whatsapp/qr.html (sau ~/.local/share/opencode/whatsapp/qr.png)
+1. Pe calculator, deschide codul <b>QR</b>:
+- fișier: <b>~/.local/share/opencode/whatsapp/qr.html</b> 
+          (sau <b>~/.local/share/opencode/whatsapp/qr.png</b>)
 - poți rula: <b>xdg-open ~/.local/share/opencode/whatsapp/qr.html</b>
 2. Pe telefon, deschide WhatsApp:
 - Android: ⋮ <b>(Meniu) → Dispozitive conectate → Conectează un dispozitiv</b>
 - iPhone: Setări → Dispozitive conectate → Conectează un dispozitiv
-- scanează <b>QR-ul afișat pe calculator.</b>
+- scanează <b>QR-ul afișat pe calculator</b>.
 
-După scanare, bridge-ul se conectează și ar trebui să primești 
-un mesaj de confirmare în WhatsApp (“Message yourself”). 
+După scanare, <b>bridge</b>-ul se conectează și ar trebui să primești 
+un mesaj de confirmare în <b>WhatsApp</b> (“Message yourself”). 
 Apoi poți trimite din WhatsApp comenzi precum <b>help</b>, <b>status</b> sau <b>ls</b>.
+ 
 Build · Big Pickle · 13.5s · 70.3 tok/s
 
 <b>pai ruleaza tu acel xdg-open</b>
@@ -156,8 +160,8 @@ Build · Big Pickle · 13.5s · 70.3 tok/s
 <b>Am rulat xdg-open /home/nelu/.local/share/opencode/whatsapp/qr.html.</b>
  
 Dacă nu s-a deschis automat, poți deschide manual:
-- ~/.local/share/opencode/whatsapp/qr.html
-- sau ~/.local/share/opencode/whatsapp/qr.png
+- <b>~/.local/share/opencode/whatsapp/qr.html</b>
+- sau <b>~/.local/share/opencode/whatsapp/qr.png</b>
 
 Apoi, pe telefon: <b>WhatsApp → Dispozitive conectate → Conectează un dispozitiv și scanează codul</b>.
 
@@ -170,7 +174,7 @@ Build · Big Pickle · 17.5s · 76.0 tok/s
 Da, poți închide pagina din browser.
 Conexiunea e deja făcută (status: connected) și a fost trimis un mesaj de confirmare pe WhatsApp. 
 
-De aici poți scrie direct în WhatsApp (în chat-ul tău / “Message yourself”), de ex.:
+De aici poți scrie <i>direct</i> în <b>WhatsApp</b> (în chat-ul tău / “Message yourself”), de ex.:
 - <b>help</b>
 - <b>status</b>
 - <b>ls</b>
@@ -178,21 +182,25 @@ De aici poți scrie direct în WhatsApp (în chat-ul tău / “Message yourself�
 <i>Dacă vrei, poți ține QR-ul deschis doar când trebuie să reconectezi.</i>
 
 Build · Big Pickle · 12.9s · 86.2 tok/s
-bun adu-mi si mie ultimul mesaj din whatsapp de pe myFamily
+
+<b>bun adu-mi si mie ultimul mesaj din whatsapp de pe myFamily</b>
+
 +6 commands, 4 thoughts
 
 <b>Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
 
-Pluginul opencode-whatsapp conectat acum ascultă doar mesajele din 
+Pluginul <b>opencode-whatsapp</b> conectat acum ascultă doar mesajele din 
 chat-ul tău(self/target, „Message yourself”) și
 le rutează către OpenCode(<i>server</i> / <i>service</i>) — nu citește istoricul altor chat-uri/grupuri și 
 nu are o funcție de „<i>fetch last message din grup</i>”. 
-Din log se vede doar traficul bridge-ului (QR/conectare/mesaje trimise), nu conținut din grupuri.
+Din <b>log</b> se vede doar traficul <b>bridge</b>-ului(QR/conectare/mesaje trimise), nu conținut din grupuri.
 
 Opțiuni rapide:
-- Trimite (forward) acel mesaj către Message yourself în WhatsApp, 
+ 
+- Trimite(<i>forward</i>) acel mesaj către Message yourself în <b>WhatsApp</b>, 
   iar apoi îmi poți spune „preia ultimul mesaj primit”; sau copiază-l aici.
-- Dacă vrei, pot modifica pluginul să captureze/raporteze mesaje 
+ 
+- Dacă vrei, pot modifica <b>pluginul</b> să captureze/raporteze mesaje 
   dintr-un grup specific(ex. „myFamily”) pe viitor, 
   dar nu pot recupera mesaje vechi deja trimise.
 
@@ -202,14 +210,15 @@ Build · Big Pickle · 1m 18s · 56.1 tok/s
 
 +1 thought
 
- <b>Nu pot vedea mesajele necitite din WhatsApp din acest mediu.</b>
+ <i>Nu pot vedea mesajele necitite din WhatsApp din acest mediu</i>.
  
-Pluginul opencode-whatsapp configurat aici nu are acces la inbox-ul tău și nu citește starea de „necitit” din 
-alte conversații/grupuri (inclusiv „myFamily”). 
-El ascultă doar mesajele din chat-ul tău (Message yourself) pentru a le trimite către OpenCode.
+Pluginul <b>opencode-whatsapp</b> configurat aici nu are acces la inbox-ul tău și 
+nu citește starea de „necitit” din alte conversații/grupuri (inclusiv „myFamily”). 
+El ascultă doar mesajele din chat-ul tău(Message yourself) pentru a le trimite către <b>OpenCode</b>(*service*).
 
 Dacă vrei, poți:
-- să redirecționezi (forward) mesajul către Message yourself și îl preiau de acolo, sau
+ 
+- să redirecționezi(<i>forward</i>) mesajul către Message yourself și îl preiau de acolo, sau
 - să-mi trimiți aici conținutul/captura.
 
 Build · Big Pickle · 18.4s · 51.1 tok/s
@@ -220,20 +229,22 @@ Build · Big Pickle · 18.4s · 51.1 tok/s
 
 Ai dreptate — pentru cazul ăsta, nu are sens.
 
-Pluginul opencode-whatsapp pe care l-am instalat nu este un cititor de inbox WhatsApp. 
+Pluginul <b>opencode-whatsapp</b> pe care l-am instalat nu este un cititor de inbox <b>WhatsApp</b>. 
 El nu poate vedea mesajele necitite din alte conversații/grupuri (cum e „myFamily”) și nu le poate lista.
  
 La ce e util, de fapt:
-- să controlezi OpenCode de pe telefon, din chat-ul tău (Message yourself): 
+ 
+- să controlezi <b>OpenCode</b> de pe telefon, din chat-ul tău(Message yourself): 
   <b>help</b>, <b>ls</b>, <b>status</b>, <b>where</b>, <i>comenzi către sesiuni(OpenCode)</i>;
-- să primești pe WhatsApp întrebările/permisiunile agentului și să răspunzi când nu ești la PC;
+- să primești pe <b>WhatsApp</b> întrebările/permisiunile agentului și să răspunzi când nu ești la PC;
 - să primești notificări când o sesiune termină o sarcină;
-- să ceri screenshot sau să primești fișiere trimise de agent.
+- să ceri screenshot sau să primești fișiere trimise de <b>agent</b>("OpenCode").
 
-Dacă obiectivul tău e „spune-mi ce mesaje noi au venit în myFamily”, ar trebui altă integrare sau 
-o modificare a pluginului ca să monitorizeze acel grup și să-ți trimită alerte/rezumate(alt caz de folosire). 
+Dacă obiectivul tău e „spune-mi ce mesaje noi au venit în myFamily”, ar trebui <i>altă integrare</i> sau 
+o modificare a pluginului ca să monitorizeze acel grup și să-ți trimită alerte/rezumate
+ (alt caz de utilizare/folosire). 
 
-În forma actuală, nu merită să faci forward manual doar ca să mă întrebi pe mine.
+În forma actuală, nu merită să faci <i>forward</i> manual doar ca să mă întrebi pe mine.
 
 Build · Big Pickle · 25.8s · 47.4 tok/s
 
@@ -257,29 +268,29 @@ Build · Big Pickle · 14.8s · 62.1 tok/s
 
 +1 thought
 
-Da, exact — pentru OpenCode.
+Da, exact — pentru <b>OpenCode</b>(<i>service</i>).
 
-Din WhatsApp (în chat-ul tău, Message yourself) poți controla de la distanță sesiunile OpenCode de pe acest calculator: 
-ls, 14, where, status, sau orice mesaj/instrucțiune (va ajunge în sesiunea activă).
+Din <b>WhatsApp</b>(în chat-ul tău, <i>Message yourself</i>) poți controla de la <b>distanță</i> sesiunile-<b>OpenCode</b> de pe acest calculator: 
+<b>ls</b>, <i>14</i>, <b>where</b>, <b>status</b>, sau orice <i>mesaj/instrucțiune</i> (va ajunge în sesiunea activă,... deschisa in/cu <i>serviciul</i>-<b>OpenCode</b>).
 
 Două precizări:
-- Controlezi OpenCode-ul care rulează pe acest PC, nu telefonul/WhatsApp-ul în general.
-- Nu citește mesajele din alte conversații/grupuri; funcționează ca interfață de la distanță către OpenCode.
+- Controlezi <b>OpenCode/OC</b>-ul(<i>serviciul</i>-<b>OC</b>) care rulează pe acest PC, nu telefonul/<b>WhatsApp</b>-ul în general.
+- Nu citește mesajele din alte conversații/grupuri; funcționează ca interfață de la distanță către serviciul-<b>OpenCode</b>.
 
 Build · Big Pickle · 14.1s · 54.8 tok/s
 
- <b>trebuie sa tin deschis opencode ca sa primeasca comenzi sau pot sa-l inchid cu /exit ?</b>
+ <i>trebuie sa tin deschis <b>opencode</b>(</i>serviciul<i>) ca sa primeasca comenzi sau pot sa-l inchid cu <b>/exit</b> ?</i>
  
 +1 command, 2 thoughts
 
-Nu trebuie să ții deschis **TUI**-ul(*aplicatiei*-OpenCode).
+Nu trebuie să ții deschis <b>TUI</b>-ul(<i>aplicatiei</i>-<b>OpenCode</b>).
 
-- Poți da /exit (sau închide fereastra) — comenzile din WhatsApp vor merge în continuare 
+- Poți da <b>/exit</b>(sau închide fereastra) — comenzile din <b>WhatsApp</b> vor merge în continuare 
   cât timp rulează *serviciul* OpenCode pe acest PC.
-- Acum serviciul e activ: opencode service status → http://127.0.0.1:49374.
+- Acum serviciul e activ: <b>opencode service status</b> → <i>http://127.0.0.1:49374.</i>
 
-Atenție: dacă închizi complet OpenCode astfel încât se oprește și serviciul, bridge-ul WhatsApp se oprește și el. 
-Verificare rapidă: opencode service status.
+Atenție: dacă închizi complet <b>OpenCode</b> astfel încât se oprește și serviciul, <b>bridge</b>-ul <b>WhatsApp</b> se oprește și el. 
+Verificare rapidă: <b>opencode service status</b>.
 
 Build · Big Pickle · 36.5s · 56.2 tok/s
 
