@@ -118,20 +118,20 @@ Scanează QR-ul(ca să-l legi de WhatsApp)
 1. Deschide pagina de pairing: <b>~/.local/share/opencode/whatsapp/qr.html</b>
 (alternativ imaginea QR: ~/.local/share/opencode/whatsapp/qr.png)
 2. Pe telefon: 
-   WhatsApp → Linked devices / Dispozitive conectate → Link a device / Conectează un dispozitiv → scanează codul.
-3. După conectare, pagina trece pe „WhatsApp Connected” și 
-   primești un mesaj de bun venit în chat-ul tău („Message yourself”).
+   <b>WhatsApp</b> → <b>Linked devices / Dispozitive conectate → Link a device / Conectează un dispozitiv → scanează codul</b>.
+3. După conectare, pagina trece pe „<i>WhatsApp Connected</i>” și 
+   primești un mesaj de bun venit în chat-ul tău („<i>Message yourself</i>”).
 
 Fișiere utile
 - Date/auth/QR/log: ~/.local/share/opencode/whatsapp/(auth/, <b>qr.html</b>, qr.png, status.json, bridge.log)
 
-După ce scanezi, poți trimite comenzi direct din WhatsApp 
+După ce scanezi, poți trimite comenzi direct din <b>WhatsApp</b> 
 (ex. <b>help</b>, <b>ls</b>, <b>status</b>, <b>where</b>, sau orice mesaj către sesiunea activă). 
 Dacă vrei, pot verifica din log/status când apare conexiunea.
 
 Build · Big Pickle · 7m 37s · 65.6 tok/s
  
-<b>Q: deci ce sa fac sa deschid whatsapp-ul de pe telefon sau ce ?</b>
+<b>Q: deci ce sa fac sa deschid <i>whatsapp</i>-ul de pe telefon sau ce ?</b>
 
  +1 thought
 
@@ -141,7 +141,7 @@ Da.
 - fișier: <b>~/.local/share/opencode/whatsapp/qr.html</b> 
           (sau <b>~/.local/share/opencode/whatsapp/qr.png</b>)
 - poți rula: <b>xdg-open ~/.local/share/opencode/whatsapp/qr.html</b>
-2. Pe telefon, deschide WhatsApp:
+2. Pe telefon, deschide <b>WhatsApp</b>:
 - Android: ⋮ <b>(Meniu) → Dispozitive conectate → Conectează un dispozitiv</b>
 - iPhone: Setări → Dispozitive conectate → Conectează un dispozitiv
 - scanează <b>QR-ul afișat pe calculator</b>.
