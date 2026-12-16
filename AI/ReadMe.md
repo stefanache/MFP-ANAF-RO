@@ -101,7 +101,8 @@ API-ul de plugin OpenCode v2 din acest mediu;
 varianta locală din repo este cea activă).
  
 Ce am făcut
-- Am rulat opencode plugin add opencode-whatsapp (a adăugat pachetul), apoi am instalat varianta funcțională din repo cu scripts/install.sh.
+- Am rulat opencode plugin add opencode-whatsapp (a adăugat pachetul), apoi 
+  am instalat varianta funcțională din repo cu scripts/install.sh.
 - Plugin copiat în: ~/.config/opencode/plugins/whatsapp/index.ts
 - Skill copiat în: ~/.config/opencode/skills/whatsapp/SKILL.md
 - Dependințe instalate în ~/.config/opencode (@whiskeysockets/baileys, qrcode, pino).
@@ -115,8 +116,10 @@ Stare curentă (pornit, QR gata de scanat)
 Scanează QR-ul(ca să-l legi de WhatsApp)
 1. Deschide pagina de pairing: ~/.local/share/opencode/whatsapp/qr.html
 (alternativ imaginea QR: ~/.local/share/opencode/whatsapp/qr.png)
-2. Pe telefon: WhatsApp → Linked devices / Dispozitive conectate → Link a device / Conectează un dispozitiv → scanează codul.
-3. După conectare, pagina trece pe „WhatsApp Connected” și primești un mesaj de bun venit în chat-ul tău („Message yourself”).
+2. Pe telefon: 
+   WhatsApp → Linked devices / Dispozitive conectate → Link a device / Conectează un dispozitiv → scanează codul.
+3. După conectare, pagina trece pe „WhatsApp Connected” și 
+   primești un mesaj de bun venit în chat-ul tău („Message yourself”).
 
 Fișiere utile
 - Date/auth/QR/log: ~/.local/share/opencode/whatsapp/ (auth/, <b>qr.html</b>, qr.png, status.json, bridge.log)
@@ -141,7 +144,8 @@ Da.
 - iPhone: Setări → Dispozitive conectate → Conectează un dispozitiv
 - scanează <b>QR-ul afișat pe calculator.</b>
 
-După scanare, bridge-ul se conectează și ar trebui să primești un mesaj de confirmare în WhatsApp (“Message yourself”). 
+După scanare, bridge-ul se conectează și ar trebui să primești 
+un mesaj de confirmare în WhatsApp (“Message yourself”). 
 Apoi poți trimite din WhatsApp comenzi precum <b>help</b>, <b>status</b> sau <b>ls</b>.
 Build · Big Pickle · 13.5s · 70.3 tok/s
 
