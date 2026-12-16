@@ -183,7 +183,7 @@ De aici poți scrie <i>direct</i> în <b>WhatsApp</b> (în chat-ul tău / “Mes
 
 Build · Big Pickle · 12.9s · 86.2 tok/s
 
-<b>bun adu-mi si mie ultimul mesaj din whatsapp de pe myFamily</b>
+<b>Q: bun adu-mi si mie ultimul mesaj din whatsapp de pe myFamily</b>
 
 +6 commands, 4 thoughts
 
