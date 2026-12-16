@@ -270,7 +270,7 @@ Build · Big Pickle · 14.8s · 62.1 tok/s
 
 Da, exact — pentru <b>OpenCode</b>(<i>service</i>).
 
-Din <b>WhatsApp</b>(în chat-ul tău, <i>Message yourself</i>) poți controla de la <b>distanță</i> sesiunile-<b>OpenCode</b> de pe acest calculator: 
+Din <b>WhatsApp</b>(în chat-ul tău, <i>Message yourself</i>) poți controla de la <i>distanță</i> sesiunile-<b>OpenCode</b> de pe acest calculator: 
 <b>ls</b>, <i>14</i>, <b>where</b>, <b>status</b>, sau orice <i>mesaj/instrucțiune</i> (va ajunge în sesiunea activă,... deschisa in/cu <i>serviciul</i>-<b>OpenCode</b>).
 
 Două precizări:
