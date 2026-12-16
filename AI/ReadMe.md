@@ -79,7 +79,7 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 
 <pre>...
 
-<i>Q: Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
+<b>Q:</b> <i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
  <b>opencode plugin add opencode-whatsapp</b>
 (sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
 pornește-l ca să pot scana codul <b>QR</b> și să îți dau comenzi <i>direct</i> din <b>WhatsApp</b>.</i>
