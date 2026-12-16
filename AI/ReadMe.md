@@ -79,7 +79,10 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 
 <pre>...
 
-<b>Instalează pluginul opencode-whatsapp de la https://github.com/issacjohn/opencode-whatsapp folosind comanda opencode plugin add opencode-whatsapp (sau scriptul de instalare din repo dacă e nevoie), configurează-l și pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</b>
+<i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
+ opencode plugin add opencode-whatsapp 
+(sau scriptul de instalare din repo dacă e nevoie), configurează-l și 
+pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</i>
  
 +19 commands, 11 thoughts, 2 tools
 
@@ -102,7 +105,8 @@ Ce am făcut
 - Plugin copiat în: ~/.config/opencode/plugins/whatsapp/index.ts
 - Skill copiat în: ~/.config/opencode/skills/whatsapp/SKILL.md
 - Dependințe instalate în ~/.config/opencode (@whiskeysockets/baileys, qrcode, pino).
-- Am curățat intrarea npm incompatibilă din ~/.config/opencode/opencode.json și am repornit serviciul OpenCode (opencode service restart) ca să încarce pluginul.
+- Am curățat intrarea npm incompatibilă din ~/.config/opencode/opencode.json și am repornit serviciul OpenCode 
+  (<b>opencode service restart</b>) ca să încarce pluginul.
 
 Stare curentă (pornit, QR gata de scanat)
 - Status: qr_ready (~/.local/share/opencode/whatsapp/status.json)
