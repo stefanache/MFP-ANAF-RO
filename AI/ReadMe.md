@@ -69,7 +69,7 @@ Aici in acest prim capitol, voi plasa [tutoriale](https://www.google.com/search?
 
 <br/>Revenind la **Agenti**,... de pilda,... in conversatia ta, ai putea sa-i ceri Agentului tau <b>OpenCode</b>(*aplicatiei*-**OpenCode**,...folosind pt conversatie chiar **LLM-ul** sau/propriu, din **cloud**: <b>Big Pickle</b>), sa instaleze un **plugin-bridge**-**OpenCode**, pt **Whatsapp**, fara a fi nevoie de un **API**(cu chei,logari etc...), si care  in final. sa-ti permita sa... transmiti mesaje/czi-**OpenCode**(pt *serviciul/serverul* sau permanent/activ **OpenCode**) via/prin <b>WhatsApp</b>,... direct de pe smartPhone-ul tau local, instalare(de **bridge**) care este ceruta *aplicatiei*-**OpenCode**(din PC), spunandu-i(in/din terminalul **OpenCode**-ului)... intr-o sesiune de terminal, din *aplicatia*-**OpenCode**,... ceva de genul [urmator](https://github.com/issacjohn/opencode-whatsapp):
 
-<pre><b>Instalează pluginul opencode-whatsapp de la https://github.com/issacjohn/opencode-whatsapp,
+<pre><b>Q: Instalează pluginul opencode-whatsapp de la https://github.com/issacjohn/opencode-whatsapp,
  folosind comanda: opencode plugin add opencode-whatsapp(sau scriptul de instalare din repo dacă e nevoie), 
  configurează-l și pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</b></pre><br/>
 
@@ -79,7 +79,7 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 
 <pre>...
 
-<i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
+<i>Q: Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
  <b>opencode plugin add opencode-whatsapp</b>
 (sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
 pornește-l ca să pot scana codul <b>QR</b> și să îți dau comenzi <i>direct</i> din <b>WhatsApp</b>.</i>
@@ -132,7 +132,7 @@ Dacă vrei, pot verifica din log/status când apare conexiunea.
 
 Build · Big Pickle · 7m 37s · 65.6 tok/s
  
-<b>deci ce sa fac sa deschid whatsapp-ul de pe telefon sau ce ?</b>
+<b>Q: deci ce sa fac sa deschid whatsapp-ul de pe telefon sau ce ?</b>
 
  +1 thought
 
@@ -153,7 +153,7 @@ Apoi poți trimite din WhatsApp comenzi precum <b>help</b>, <b>status</b> sau <b
  
 Build · Big Pickle · 13.5s · 70.3 tok/s
 
-<b>pai ruleaza tu acel xdg-open</b>
+<b>Q: pai ruleaza tu acel xdg-open</b>
 
 +1 command, 2 thoughts
 
@@ -167,7 +167,7 @@ Apoi, pe telefon: <b>WhatsApp → Dispozitive conectate → Conectează un dispo
 
 Build · Big Pickle · 17.5s · 76.0 tok/s
 
-<b>gata si acum ce fac inchid pagina din browser?</b>
+<b>Q: gata si acum ce fac inchid pagina din browser?</b>
 
 +1 command, 2 thoughts
 
@@ -187,7 +187,7 @@ Build · Big Pickle · 12.9s · 86.2 tok/s
 
 +6 commands, 4 thoughts
 
-<b>Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
+<b>Q: Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
 
 Pluginul <b>opencode-whatsapp</b> conectat acum ascultă doar mesajele din 
 chat-ul tău(self/target, „Message yourself”) și
@@ -206,11 +206,11 @@ Opțiuni rapide:
 
 Build · Big Pickle · 1m 18s · 56.1 tok/s
 
-<b>dar care este ultimul mesaj necitit?</b>
+<b>Q: dar care este ultimul mesaj necitit?</b>
 
 +1 thought
 
- <i>Nu pot vedea mesajele necitite din WhatsApp din acest mediu</i>.
+ <b>Q: Nu pot vedea mesajele necitite din WhatsApp din acest mediu</b>.
  
 Pluginul <b>opencode-whatsapp</b> configurat aici nu are acces la inbox-ul tău și 
 nu citește starea de „necitit” din alte conversații/grupuri (inclusiv „myFamily”). 
@@ -223,7 +223,7 @@ Dacă vrei, poți:
 
 Build · Big Pickle · 18.4s · 51.1 tok/s
 
-<b>pai daca intru si fac forward la fiecare mesaj ce sens mai are sa te intreb pe tine ce mesaje au mai sosit ?</b>
+<b>Q: pai daca intru si fac forward la fiecare mesaj ce sens mai are sa te intreb pe tine ce mesaje au mai sosit ?</b>
  
 +1 thought
 
@@ -248,7 +248,7 @@ o modificare a pluginului ca să monitorizeze acel grup și să-ți trimită ale
 
 Build · Big Pickle · 25.8s · 47.4 tok/s
 
-<b>am dat <b>ls</b> si mi-a dat o lista numerotata, cum  fac sa rulez optiunea 14 din telefon</b>
+<b>Q: am dat <b>ls</b> si mi-a dat o lista numerotata, cum  fac sa rulez optiunea 14 din telefon</b>
  
 +1 thought
 
@@ -264,7 +264,7 @@ Utile:
 
 Build · Big Pickle · 14.8s · 62.1 tok/s
 
-<b>cu alte cuvinte in loc sa dau comenzi de aici le dau de la distanta din whatsapp?</b>
+<b>Q: cu alte cuvinte in loc sa dau comenzi de aici le dau de la distanta din whatsapp?</b>
 
 +1 thought
 
@@ -279,7 +279,7 @@ Două precizări:
 
 Build · Big Pickle · 14.1s · 54.8 tok/s
 
-<b>trebuie sa tin deschis <i>opencode</i>(</i>serviciul<i>) ca sa primeasca comenzi sau pot sa-l inchid cu <i>/exit</i> ?</b>
+<b>Q: trebuie sa tin deschis <i>opencode</i>(</i>serviciul<i>) ca sa primeasca comenzi sau pot sa-l inchid cu <i>/exit</i> ?</b>
  
 +1 command, 2 thoughts
 
