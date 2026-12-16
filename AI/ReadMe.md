@@ -80,8 +80,8 @@ Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 <pre>...
 
 <i>Instalează pluginul <b>opencode-whatsapp</b> de la <b>https://github.com/issacjohn/opencode-whatsapp</b> folosind comanda 
- opencode plugin add opencode-whatsapp 
-(sau scriptul de instalare din repo dacă e nevoie), configurează-l și 
+ <b>opencode plugin add opencode-whatsapp</b>
+(sau scriptul de instalare din <b>repo</b> dacă e nevoie), configurează-l și 
 pornește-l ca să pot scana codul QR și să îți dau comenzi direct din WhatsApp.</i>
  
 +19 commands, 11 thoughts, 2 tools
@@ -96,25 +96,25 @@ Build · Big Pickle · 6m 43s · 66.0 tok/s · interrupted
 +2 commands, 2 thoughts
 
 Am instalat și pornit pluginul (folosind și scriptul de instalare din repo, 
-pentru că intrarea npm adăugată de opencode plugin add opencode-whatsapp nu era compatibilă cu 
-API-ul de plugin OpenCode v2 din acest mediu; 
-varianta locală din repo este cea activă).
+pentru că intrarea npm adăugată de <b>opencode plugin add opencode-whatsapp</b> nu era compatibilă cu 
+API-ul de plugin <b>OpenCode v2</b> din acest mediu; 
+varianta locală din <b>repo</b> este cea activă).
  
 Ce am făcut
-- Am rulat opencode plugin add opencode-whatsapp (a adăugat pachetul), apoi 
-  am instalat varianta funcțională din repo cu scripts/install.sh.
-- Plugin copiat în: ~/.config/opencode/plugins/whatsapp/index.ts
-- Skill copiat în: ~/.config/opencode/skills/whatsapp/SKILL.md
-- Dependințe instalate în ~/.config/opencode (@whiskeysockets/baileys, qrcode, pino).
-- Am curățat intrarea npm incompatibilă din ~/.config/opencode/opencode.json și am repornit serviciul OpenCode 
+- Am rulat <b>opencode plugin add opencode-whatsapp</b> (a adăugat pachetul), apoi 
+  am instalat varianta funcțională din <b>repo</b> cu <b>scripts/install.sh</b>.
+- Plugin copiat în:       <b>~/.config/opencode/plugins/whatsapp/index.ts</b>
+- Skill  copiat în:       <b>~/.config/opencode/skills/whatsapp/SKILL.md</b>
+- Dependințe instalate în <b>~/.config/opencode</b> (<b>@whiskeysockets/baileys</b>, <b>qrcode</b>, <b>pino</b>).
+- Am curățat intrarea npm incompatibilă din <b>~/.config/opencode/opencode.json</b> și am repornit <i>serviciul</i>-<b>OpenCode</b> 
   (<b>opencode service restart</b>) ca să încarce pluginul.
 
-Stare curentă (pornit, QR gata de scanat)
-- Status: qr_ready (~/.local/share/opencode/whatsapp/status.json)
-- Log: ~/.local/share/opencode/whatsapp/bridge.log arată „QR code received; generating qr.png and qr.html”
+Stare curentă(pornit, QR gata de scanat)
+- Status: <b>qr_ready</b> (<b>~/.local/share/opencode/whatsapp/status.json</b>)
+- Log: <b>~/.local/share/opencode/whatsapp/bridge.log</b> arată „QR code received; generating qr.png and <b>qr.html</b>”
 
 Scanează QR-ul(ca să-l legi de WhatsApp)
-1. Deschide pagina de pairing: ~/.local/share/opencode/whatsapp/qr.html
+1. Deschide pagina de pairing: <b>~/.local/share/opencode/whatsapp/qr.html</b>
 (alternativ imaginea QR: ~/.local/share/opencode/whatsapp/qr.png)
 2. Pe telefon: 
    WhatsApp → Linked devices / Dispozitive conectate → Link a device / Conectează un dispozitiv → scanează codul.
@@ -159,7 +159,8 @@ Dacă nu s-a deschis automat, poți deschide manual:
 - ~/.local/share/opencode/whatsapp/qr.html
 - sau ~/.local/share/opencode/whatsapp/qr.png
 
-Apoi, pe telefon: WhatsApp → Dispozitive conectate → Conectează un dispozitiv și scanează codul.
+Apoi, pe telefon: <b>WhatsApp → Dispozitive conectate → Conectează un dispozitiv și scanează codul</b>.
+
 Build · Big Pickle · 17.5s · 76.0 tok/s
 
 <b>gata si acum ce fac inchid pagina din browser?</b>
@@ -286,7 +287,7 @@ Build · Big Pickle · 36.5s · 56.2 tok/s
 
 </pre>
  
-<br/>Astfel, dupa "legarea"/atasarea dintre  **bridge**-ului(nou instalat de aplicatia-opencode) din PC-ul meu local, cu decice-ul/smartphone-ul meu(atasarea telefonului meu din Android OS din aplicatia **WhatsApp**, prin citirea, din aplicatia **WhatsApp(Android)**, a codului-**QR** din PC-ul meu, deschisa de aplicatia-OpenCode, prin deschiderea in browser a fisierului **qr.html**, deschis in browserul de pe PC, cu ajutorul utilitarul **xdg-open**), am putut da comenzi specifice(ls,status,where...) dar si oricare alte comenzi de la distanta(din reteaua mea locala totusi), direct din **Whatsapp**-ul de pe smartPhone-ul personal(conectat la reteaua mea locala si atasat la bridge-ul, instalat ca plugin in/din **OpenCode**), ca si cand as fi fost in fata terminalului cu **opencode** deschis. Numai ca... *aplicatia* **opencode** din PC, nu trebuie deschisa, deoarece **opencode**-ul are deja un *serviciu* deschis/activ/in functiune permanent si acesta poate recepta comenzile mele din sesiunea mea, deschisa pe telefon, adresate direct din grupul meu **WhatsApp-denumit de catre mine: "**me**"(din care fac parte numai eu, adica numarul meu personal de telefon).
+<br/>Astfel, dupa "legarea"/atasarea/"<b>pair</b><i>ing</i>" dintre  **bridge**-ului(nou instalat de aplicatia-opencode) din PC-ul meu local, cu decice-ul/smartphone-ul meu(atasarea telefonului meu din Android OS din aplicatia **WhatsApp**, prin citirea, din aplicatia **WhatsApp(Android)**, a codului-**QR** din PC-ul meu, deschisa de aplicatia-OpenCode, prin deschiderea in browser a fisierului **qr.html**, deschis in browserul de pe PC, cu ajutorul utilitarul **xdg-open**), am putut da comenzi specifice(ls,status,where...) dar si oricare alte comenzi de la distanta(din reteaua mea locala totusi), direct din **Whatsapp**-ul de pe smartPhone-ul personal(conectat la reteaua mea locala si atasat la bridge-ul, instalat ca plugin in/din **OpenCode**), ca si cand as fi fost in fata terminalului cu **opencode** deschis. Numai ca... *aplicatia* **opencode** din PC, nu trebuie deschisa, deoarece **opencode**-ul are deja un *serviciu* deschis/activ/in functiune permanent si acesta poate recepta comenzile mele din sesiunea mea, deschisa pe telefon, adresate direct din grupul meu **WhatsApp-denumit de catre mine: "**me**"(din care fac parte numai eu, adica numarul meu personal de telefon).
 Astfel pot da comenzi din **Whatsapp**(de pe telefonul/smarPhone-ul meu... de parca ar fi o "*teleComanda* pt PC") si asta...in timp ce... ma uit sa spunem la TV, sau/ori navighez pe internet.
 <br/>Practic plasez comenzi, pentru serviciul-**OpenCode** instalat de aplicatia-**OpenCode**, din/de pe PC-ul meu, direct si de la distanta(max 30m)...din smartPhone-ul meu(conectat la routerul retelei mele locale).
 <hr/>
