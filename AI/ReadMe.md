@@ -187,7 +187,7 @@ Build · Big Pickle · 12.9s · 86.2 tok/s
 
 +6 commands, 4 thoughts
 
-<b>Q: Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
+<b>Nu pot citi ultimul mesaj dintr-un grup WhatsApp („myFamily”) cu setup-ul actual.</b>
 
 Pluginul <b>opencode-whatsapp</b> conectat acum ascultă doar mesajele din 
 chat-ul tău(self/target, „Message yourself”) și
@@ -210,7 +210,7 @@ Build · Big Pickle · 1m 18s · 56.1 tok/s
 
 +1 thought
 
- <b>Q: Nu pot vedea mesajele necitite din WhatsApp din acest mediu</b>.
+ <b>Nu pot vedea mesajele necitite din WhatsApp din acest mediu</b>.
  
 Pluginul <b>opencode-whatsapp</b> configurat aici nu are acces la inbox-ul tău și 
 nu citește starea de „necitit” din alte conversații/grupuri (inclusiv „myFamily”). 
@@ -252,11 +252,11 @@ Build · Big Pickle · 25.8s · 47.4 tok/s
  
 +1 thought
 
-Trimite în WhatsApp doar:
-14
+Trimite în <b>WhatsApp</b> doar:
+<b>14</b>
 
-Asta comută pe sesiunea 14 (o face activă). 
-După aceea, orice mesaj trimiți din WhatsApp va merge în sesiunea 14.
+Asta comută pe <i>sesiunea</i> <b>14</b>(o face activă). 
+După aceea, orice mesaj trimiți din <b>WhatsApp</b> va merge în <i>sesiunea</i> <b>14</b>.
  
 Utile:
 - <b>where</b> — vezi în ce sesiune ești acum
