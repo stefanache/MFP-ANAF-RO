@@ -97,8 +97,8 @@ Build · Big Pickle · 6m 43s · 66.0 tok/s · interrupted
  +2 commands, 2 thoughts
 
 Am instalat și pornit pluginul(folosind și scriptul de instalare din <b>repo</b>, 
-pentru că intrarea <b>npm</b> adăugată de <b>opencode plugin add opencode-whatsapp</b> nu era compatibilă cu 
-API-ul de plugin <b>OpenCode v2</b> din acest mediu; 
+pentru că intrarea <b>npm</b> adăugată de <b>opencode plugin add opencode-whatsapp</b> <i>nu era compatibilă</i> cu 
+<b>API</b>-ul de plugin <b>OpenCode v2</b> din acest mediu; 
 varianta locală din <b>repo</b> este cea activă).
  
 Ce am făcut
@@ -107,7 +107,7 @@ Ce am făcut
 - Plugin copiat în:       <b>~/.config/opencode/plugins/whatsapp/index.ts</b>
 - Skill  copiat în:       <b>~/.config/opencode/skills/whatsapp/SKILL.md</b>
 - Dependințe instalate în <b>~/.config/opencode</b>(<b>@whiskeysockets/baileys</b>, <b>qrcode</b>, <b>pino</b>).
-- Am curățat intrarea npm incompatibilă din <b>~/.config/opencode/opencode.json</b> și am repornit <i>serviciul</i>-<b>OpenCode</b> 
+- Am curățat intrarea <b>npm</b> <i>incompatibilă</i> din <b>~/.config/opencode/opencode.json</b> și am repornit <i>serviciul</i>-<b>OpenCode</b> 
   (<b>opencode service restart</b>) ca să încarce pluginul.
 
 Stare curentă(pornit, QR gata de scanat)
