@@ -56,9 +56,18 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 
   <hr/>
 
-  Pentru [**RO e-Factura**](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)(inclusiv **listele de coduri/nomenclatoarele** - selectoarele din aplicațiile online **ANAF**), standardele de referință sunt cele din **SR EN 16931-1** și specificația națională **RO_CIUS**(**Ord. MF nr. 1366/2021**), împreună cu **listele de coduri**(nomenclatoare,...) aferente publicate în pachetul de **artefacte/validare ANAF**.
+  Pentru [**RO e-Factura**](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)(inclusiv **listele de coduri/nomenclatoarele** - selectoarele din aplicațiile online **ANAF**),
+
+  standardele de referință sunt
   
-**Nomenclatoare/coduri** utilizate uzual(in selectoare/elemente de eFactură):
+   - cele din **SR EN 16931-1** și
+   - specificația națională **RO_CIUS**(**Ord. MF nr. 1366/2021**),
+  
+  împreună cu
+
+   - **listele de coduri**(nomenclatoare,...) aferente publicate în pachetul de **artefacte/validare ANAF**.
+  
+**Nomenclatoare/listele de coduri** utilizate in mod uzual/comun/deseori/cu o frecventa destul de ridicata(in selectoare/elemente de [**eFactură**](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)):
 
 - *Valută/monedă*(**BT-5**, **BT-6**): **ISO 4217**(cod alfabetic pe 3 litere, ex. **RON**, **EUR**, **USD**).
 - *Țară*: **ISO 3166-1 alpha-2**(cod pe 2 litere).
