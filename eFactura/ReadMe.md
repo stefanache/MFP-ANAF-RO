@@ -72,6 +72,6 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 
 ***Surse oficiale***:
 - *Informații tehnice* **RO e-Factura**(include ***liste de coduri/artefacte*** **Schematron RO_CIUS**): **https://mfinante.gov.ro/web/efactura/informatii-tehnice**
-- *Ghid coduri facturi*(confirmă **UNTDID 1001** pentru **BT-3**): [**Ghid cod facturi_final%20v2.9.pdf**](https://static.anaf.ro/static/10/Anaf/Informatii_R/Ghid%20cod%20facturi_final%20v2.9.pdf)
+- *Ghid coduri facturi*(confirmă **UNTDID 1001** pentru **BT-3**): [**Ghid cod facturi_final v2.9.pdf**](https://static.anaf.ro/static/10/Anaf/Informatii_R/Ghid%20cod%20facturi_final%20v2.9.pdf)
   <hr/>
 
