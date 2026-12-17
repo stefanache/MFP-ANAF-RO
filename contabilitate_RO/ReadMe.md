@@ -1,5 +1,5 @@
 
-Aici am pus/plasat in general referinte catre documente/link-uri si informatii si in general referiri la **Ordine ANAF / MFP – listă de referință pentru contabilitate (România)**
+Aici am pus/plasat in general referinte catre documente/link-uri si informatii si in general referiri la [**Ordine ANAF / MFP – listă de referință pentru contabilitate (România)**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/contabilitate_RO/ordine-anaf-contabilitate-ro.md#ordine-anaf--mfp--list%C4%83-de-referin%C8%9B%C4%83-pentru-contabilitate-rom%C3%A2nia)
 
 [MFP-Ordine](https://danubius.org/contabilitate-si-raportare-financiara-care-sunt-standardele-internationale-si-de-ce-trebuie-sa-tii-cont-ca-antreprenor/)<br/>
 [ANAF - Raportari anuale](https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/programeutile/RAP/raportari_anuale.html)<br/>
