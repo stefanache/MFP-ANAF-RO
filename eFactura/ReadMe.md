@@ -43,6 +43,7 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
   <hr/>
   <pre>
   Conform paginii oficiale „Informații tehnice – RO e-Factura” (Ministerul Finanțelor/ANAF), standardele/cerințele tehnice relevante sunt:
+
 - Standard semantic european: EN 16931 (modelul de bază al facturii electronice, CEN/TC 434).
 - Sintaxe acceptate (format XML):
 - UBL 2.1 (schemele Invoice-2 și CreditNote-2);
@@ -50,5 +51,5 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 - Specificație națională (CIUS): RO_CIUS – „Specificații tehnice și de utilizare a elementelor de bază ale facturii electronice — RO_CIUS — și a regulilor operaționale specifice aplicabile la nivel național” (aprobat prin Ordinul MF nr. 1.366/2021).
 - Reguli de validare: artefacte Schematron pentru RO_CIUS/EN 16931 (pachetul ro16931-ubl, ex. v1.0.9), plus listele de coduri utilizate; validare pentru sintaxele UBL și CII.
 - Interfață/API (servicii web RO e-Factura): servicii REST expuse de ANAF pentru upload, stare mesaj, listă mesaje, descărcare, validare, transformare XML->PDF (detaliate în „Prezentare servicii web…” și fișierele Swagger de pe pagina de informații tehnice). Accesul se face în contextul SPV/autentificării ANAF (certificat digital calificat, după caz).
-Dacă prin „selectoare” te refereai la parametrii/filtrele de selecție ale API-ului (ex. endpointul „listă mesaje”), spune-mi exact care endpoint te interesează și îți extrag parametrii/cerințele din specificația Swagger oficială.
+
 </pre>
