@@ -84,3 +84,4 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 - *Ghid coduri facturi*(confirmă **UNTDID 1001** pentru **BT-3**): [**Ghid cod facturi_final v2.9.pdf**](https://static.anaf.ro/static/10/Anaf/Informatii_R/Ghid%20cod%20facturi_final%20v2.9.pdf)
   <hr/>
 
+ - [stiri pe surse](https://www.stiripesurse.ro/anaf-pune-lupa-pe-firmele-care-ascund-facturile-trei-luni-fara-raportari-in-e-factura-pot-aduce-inactivitatea-fiscala-cine-scapa-de-masura_3945430#ce-firme-nu-risca-sa-fie-declarate-inactive)
