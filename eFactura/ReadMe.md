@@ -42,7 +42,7 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 
   <hr/>
   
-  Conform paginii oficiale „**Informații tehnice – RO e-Factura**”  - Ministerul Finanțelor(**MF** ori **MFP**)/**ANAF**, standardele/cerințele tehnice relevante sunt:
+  Conform paginii oficiale „**Informații tehnice – [RO e-Factura](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)**”  - Ministerul Finanțelor(**MF** ori **MFP**)/**ANAF**, standardele/cerințele tehnice relevante sunt:
 
 - *Standard semantic european*: **EN 16931**(modelul de bază al facturii electronice, **CEN/TC 434**).
 - *Sintaxe acceptate(format XML)*:
