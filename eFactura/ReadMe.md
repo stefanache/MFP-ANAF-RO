@@ -52,3 +52,5 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 - Reguli de validare: artefacte Schematron pentru RO_CIUS/EN 16931 (pachetul ro16931-ubl, ex. v1.0.9), plus listele de coduri utilizate; validare pentru sintaxele UBL și CII.
 - Interfață/API (servicii web RO e-Factura): servicii REST expuse de ANAF pentru upload, stare mesaj, listă mesaje, descărcare, validare, transformare XML->PDF (detaliate în „Prezentare servicii web…” și fișierele Swagger de pe pagina de informații tehnice). Accesul se face în contextul SPV/autentificării ANAF (certificat digital calificat, după caz).
 
+  Sursa: https://mfinante.gov.ro/web/efactura/informatii-tehnice
+
