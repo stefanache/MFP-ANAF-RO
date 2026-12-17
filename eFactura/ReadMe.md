@@ -42,36 +42,36 @@ sau direct descarcate din [arhiva-zip](https://mfinante.gov.ro/static/10/eFactur
 
   <hr/>
   
-  Conform paginii oficiale „Informații tehnice – RO e-Factura” (Ministerul Finanțelor/ANAF), standardele/cerințele tehnice relevante sunt:
+  Conform paginii oficiale „**Informații tehnice – RO e-Factura**”  - Ministerul Finanțelor(**MF** ori **MFP**)/**ANAF**, standardele/cerințele tehnice relevante sunt:
 
-- Standard semantic european: EN 16931 (modelul de bază al facturii electronice, CEN/TC 434).
-- Sintaxe acceptate (format XML):
-- UBL 2.1 (schemele Invoice-2 și CreditNote-2);
-- UN/CEFACT CII (Cross Industry Invoice), sintaxa CII.
-- Specificație națională (CIUS): RO_CIUS – „Specificații tehnice și de utilizare a elementelor de bază ale facturii electronice — RO_CIUS — și a regulilor operaționale specifice aplicabile la nivel național” (aprobat prin Ordinul MF nr. 1.366/2021).
-- Reguli de validare: artefacte Schematron pentru RO_CIUS/EN 16931 (pachetul ro16931-ubl, ex. v1.0.9), plus listele de coduri utilizate; validare pentru sintaxele UBL și CII.
-- Interfață/API (servicii web RO e-Factura): servicii REST expuse de ANAF pentru upload, stare mesaj, listă mesaje, descărcare, validare, transformare XML->PDF (detaliate în „Prezentare servicii web…” și fișierele Swagger de pe pagina de informații tehnice). Accesul se face în contextul SPV/autentificării ANAF (certificat digital calificat, după caz).
+- *Standard semantic european*: **EN 16931**(modelul de bază al facturii electronice, **CEN/TC 434**).
+- *Sintaxe acceptate(format XML)*:
+   - **UBL 2.1**(schemele **Invoice-2** și **CreditNote-2**);
+   - **UN/CEFACT CII**(Cross Industry Invoice), sintaxa CII.
+- *Specificație națională(CIUS)*: **RO_CIUS** – „Specificații tehnice și de utilizare a elementelor de bază ale facturii electronice — RO_CIUS — și a regulilor operaționale specifice aplicabile la nivel național”(aprobat prin ***Ordinul MF nr. 1.366/2021***).
+- *Reguli de validare*: artefacte Schematron pentru **RO_CIUS/EN 16931**(pachetul **ro16931-ubl**, ex. **v1.0.9**), plus listele de coduri utilizate; validare pentru sintaxele UBL și CII.
+- *Interfață/API(servicii web RO e-Factura)*: servicii **REST** expuse de **ANAF** pentru upload, stare mesaj, listă mesaje, descărcare, validare, transformare **XML->PDF**(detaliate în „**Prezentare servicii web…**” și fișierele **Swagger** de pe pagina de informații tehnice). Accesul se face în contextul **SPV**/**autentificării ANAF**(**certificat digital calificat**, după caz).
 
-  Sursa: https://mfinante.gov.ro/web/efactura/informatii-tehnice
+  ***Sursa***: **https://mfinante.gov.ro/web/efactura/informatii-tehnice**
 
   <hr/>
 
-  Pentru RO e-Factura (inclusiv nomenclatoarele/selectoarele din aplicațiile online ANAF), standardele de referință sunt cele din SR EN 16931-1 și specificația națională RO_CIUS (Ord. MF nr. 1366/2021), împreună cu listele de coduri aferente publicate în pachetul de artefacte/validare ANAF.
+  Pentru **RO e-Factura**(inclusiv nomenclatoarele/selectoarele din aplicațiile online **ANAF**), standardele de referință sunt cele din **SR EN 16931-1** și specificația națională **RO_CIUS**(**Ord. MF nr. 1366/2021**), împreună cu **listele de coduri**(nomenclatoare,...) aferente publicate în pachetul de **artefacte/validare ANAF**.
   
-Nomenclatoare/coduri utilizate uzual (selectoare/elemente de factură):
+**Nomenclatoare/coduri** utilizate uzual(selectoare/elemente de factură):
 
-- Valută/monedă (BT-5, BT-6): ISO 4217 (cod alfabetic pe 3 litere, ex. RON, EUR, USD).
-- Țară: ISO 3166-1 alpha-2 (cod pe 2 litere).
-- Tip factură/document (BT-3): UN/CEFACT UNTDID 1001 (ex. 380, 381, 384, 389, 751) – indicat explicit în documentația ANAF.
-- Unitate de măsură: UN/ECE Recommendation No. 20 / 21 (coduri UN/CEFACT pentru unități de măsură).
-- Mijloc de plată: UN/CEFACT UNTDID 4461.
-- Categorie taxă/TVA: UN/CEFACT UNCL 5305.
-- Cod motiv scutire/exonerare TVA: VATEX (lista de coduri EN 16931/CEF), după caz.
-- Scheme de identificare (identificatori electronici/parteneri, schemeID): ISO/IEC 6523 (ICD) și lista EAS (Electronic Address Scheme), conform EN 16931/Peppol.
-- Clasificare bunuri/servicii (opțional): scheme standard precum CPV, UNSPSC etc., când sunt folosite în factură.
+- *Valută/monedă*(**BT-5**, **BT-6**): **ISO 4217**(cod alfabetic pe 3 litere, ex. **RON**, **EUR**, **USD**).
+- *Țară*: **ISO 3166-1 alpha-2**(cod pe 2 litere).
+- *Tip factură/document*(**BT-3**): **UN/CEFACT UNTDID 1001**(ex. **380**, **381**, **384**, **389**, **751**) – indicat explicit în **documentația ANAF**.
+- *Unitate de măsură*: **UN/ECE Recommendation No. 20 / 21**(coduri **UN/CEFACT** pentru **unități de măsură/U.M.**).
+- *Mijloc de plată*: **UN/CEFACT UNTDID 4461**.
+- *Categorie taxă/TVA*: **UN/CEFACT UNCL 5305**.
+- *Cod motiv scutire/exonerare TVA*: **VATEX**(lista de coduri **EN 16931/CEF**), după caz.
+- *Scheme de identificare*(identificatori electronici/parteneri, **schemeID**): **ISO/IEC 6523(ICD)** și lista **EAS(Electronic Address Scheme)**, conform **EN 16931/Peppol**.
+- *Clasificare bunuri/servicii*(opțional): scheme standard precum **CPV**, **UNSPSC** etc., când sunt folosite în **factură**.
 
-Surse oficiale:
-- Informații tehnice RO e-Factura (include liste de coduri/artefacte Schematron RO_CIUS): https://mfinante.gov.ro/web/efactura/informatii-tehnice
-- Ghid coduri facturi (confirmă UNTDID 1001 pentru BT-3): https://static.anaf.ro/static/10/Anaf/Informatii_R/Ghid%20cod%20facturi_final%20v2.9.pdf
+***Surse oficiale***:
+- *Informații tehnice* **RO e-Factura**(include ***liste de coduri/artefacte*** **Schematron RO_CIUS**): **https://mfinante.gov.ro/web/efactura/informatii-tehnice**
+- *Ghid coduri facturi*(confirmă **UNTDID 1001** pentru **BT-3**): [**Ghid cod facturi_final%20v2.9.pdf**](https://static.anaf.ro/static/10/Anaf/Informatii_R/Ghid%20cod%20facturi_final%20v2.9.pdf)
   <hr/>
 
