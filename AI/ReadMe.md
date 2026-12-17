@@ -388,9 +388,14 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
    <hr/>
    <hr/>
 
-   <h5>Capitolul II. Crearea de skills-uri(<i>skill.md</i>) pentru un shell/CLI/bash(<i>.sh</i>) local(un <i>cURL</i> care verifica, daca... o companie/firma identificata prin <i>CUI</i>/ID-fiscal... este inregistrata la <i>ANAF</i>/MFP/<a href="https://data.gov.ro/pages/developers">Gov.RO</a>, in <i>registrul de TVA/VAT</i>),  realizat cu si pt agentul-AI <i>OpenCode(OC)</i>(folosind <i>OC</i>'s ready-made <i>Big Pickle</i> ca si <i>LLM</i>)</h5>
+   <h5>Capitolul II. Crearea de skills-uri(<i>skill.md</i>) pentru un shell/CLI/bash(<i>.sh</i>) local(un <i>cURL</i> care verifica, daca... o companie/firma identificata prin <i>CUI</i>/ID-fiscal... este inregistrata la <i>ANAF</i>/MFP/<a href="https://data.gov.ro/pages/developers">Gov.RO</a>, in <i>registrul de TVA/VAT</i>),  realizat cu si pt agentul-AI <i>OpenCode(OC)</i>(folosind <i>OC</i>'s ready-made <i>Big Pickle</i> ca si <i>LLM</i>)</h5
+                                                                                                                                                                                         Acest skill a fost expus in mod gratuit pe marketplace-ul de skills-uri  <b>agensi.io</b>, sub denumirea [**interpret_curl**](https://www.agensi.io/skills/interpret-curl).
 
-   Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
+Acest **skill.md**(**interpret_curl**) este bazat pe serviciul **ANAF** pe care il accesez de la distanta prin shell folosind **cURL** de sub **Ubuntu 24.04 LTS** mu este nevoie sa utilizati  un **Agent**(**OpenCode instalat local este indeajus de bun) si/sau un **LLM**(LLM-ul **Big Pickle** al **Opencode**,... la fel este... extrem de puternic pt aceasta sarcina/caracteristica) *sofisticat* ori *scump*. 
+
+<br/>Pentru generarea si pt lucrul cu el eu folosesc in mod gratuit...**OpenCode** ca agent instalat local pe **PC**-ul meu si ca model(**LLM**) folosesc deocamdata Big Pickle(tot deocamdata... un model ce ruleaza in cloud-ul **OpenCode**) 
+
+Daca aveti instalat un **Agent-AI** precum [**OpenCode**](https://opencode.ai/)...ceva de genul...
 
 - Ctrl+Alt+T - deschideti o fereastra terminal noua : ....si instalati **OpenCode**...
 
