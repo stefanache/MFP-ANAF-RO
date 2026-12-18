@@ -1,4 +1,4 @@
-Extractie date din URL-ul ANAF-ului: [completarea online a eFacturii](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)
+Extractie date din URL-ul **ANAF**-ului: [completarea online a eFacturii](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)
 
 Extractia a fost facuta initial in fisierul [anaf_e-factura_tabel.md](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data//anaf_e-factura_tabel.md)
 si apoi au fost scoase in afara acestuia toate nomenclatoarele.
@@ -27,11 +27,11 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
 
   Asadar eu nu as constru o BD cu date stabile si sigure si mai degraba as construi un intrument AI(bazat pe agenti-AI sau orice alt instrument AI) in loc sa import o singura datele si sa cred ca treaba s-a incheiat.
 
-  Aceste nomenclatoare si eFactura in sine este supusa modificarilor continue si atunci cand se modifica ceva urmariti buletinele ANAF(eventual automatizat) pt ca acestea urmaresc baza legala.
+  Aceste nomenclatoare si **eFactura** in sine este supusa modificarilor continue si atunci cand se modifica ceva urmariti buletinele ANAF(eventual automatizat) pt ca acestea urmaresc baza legala.
 
-  Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un snapshot(o copie "efemera" sau o imagine de moment) a a acestor date modificabile sau cvasi-modificabile.
+  Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un "snapshot"(o copie "efemera" sau o imagine/fotografie "de moment"/momentana) a a acestor date modificabile sau cvasi-modificabile.
 
-  Spre exemplu chiar si datele geografice ale **UAT**-urilor, pe care ne-am fi asteptat sa fie stabile "for ever.pt totdeauna", astazi prin reorganizarea teritorial-administrativa care este pe buzele tuturor sunt amenintate sa fie "reOrganizate/modificate" si ele!
+  Spre exemplu chiar si [datele geografice ale **UAT**-urilor](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ANCPI-INS), pe care ne-am fi asteptat sa fie stabile "for ever.pt totdeauna", astazi prin reorganizarea teritorial-administrativa care este pe buzele tuturor sunt amenintate sa fie "reOrganizate/modificate" si ele!
 
   In aceiasi masura te astepti ca Leul **moneda/valuta** noastra oficiala sa nu sufere modificari si deja aceasta a suferit o "denominalizare" cnd am trecut de la simbolul ROL la RON.
   <br/>Modificari sunt asteptate cand si daca trecem ofial a "EURO Digital" si la EURO sau cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto..
