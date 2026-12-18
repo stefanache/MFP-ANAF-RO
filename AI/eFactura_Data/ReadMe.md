@@ -21,7 +21,7 @@ Aceasta noua coloana denumita [**Nomenclator**](https://github.com/stefanache/MF
   <br/>daca doriti sa utilizati asemenea date, **VA RECOMAND CU TARIE, SA LE LUATI DIN SURSE OFICIALE(ANAF,MFP, GOV.RO,...)** !!!
 - aceste date au doar un caracter ***EXEMPLIFICATIV*** si sunt **NEOFICIALE**... deci/si... nimic mai mult!!!
 
-Am aratat aici, ca se pot obtine date cu **OpenCode** si ca acestea, trebuiesc sa fie luate si puse pe masa de lucru, nu ca date sigure, ci mai degraba... ca un bun-inceput de sapare/cautare/mirerit/mining de date pentru **eFactura**.
+Am aratat aici, ca se pot obtine date cu [**OpenCode**](https://www.google.com/search?sca_esv=f2d47ec3b61d857a&sxsrf=AKL5yDj4Ec93YMDQHGbDWbx6gI1ChqX4pA:1797609223478&udm=2&fbs=ACAhTvyrw_GCB48gji1KbyaDhwlBLY1mRWeynLXPvpLRw7MRyS8MXQaVqjG9dRZE9DmQGN4KEa-kbrBV6hpplotday_7jO8ln52ykDe3XuZBlIgA_VWNZ1TK1H406m2JLmYnH5Rqp6tQeQIlgOS8mOxm-4q792_tNlBWuC83Zc_kBi_HdVx6WXGRQc31hk0TJo_JDDRDDu--TXNBJEVvIofHHn1Qj8mP5w&q=OpenCode&sa=X&ved=2ahUKEwiD99aZqN2YAxW9QfEDHQ7bJygQtKgLegQIFxAB&biw=1797&bih=967&dpr=1) si ca acestea, trebuiesc sa fie luate si puse pe masa de lucru, nu ca date sigure, ci mai degraba... ca un bun-inceput de sapare/cautare/mirerit/mining de date pentru **eFactura**.
 
 Ideea ar fi... de a constitui o cale directa catre(de fapt, mai corect spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala, folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul, ca mai apoi sa... le puteti importa in **SGBD**-ul/**API**-ul/**Aplicatia**/**skill**-ul,... dumneavoastra preferat[a]/impus[a].
 
