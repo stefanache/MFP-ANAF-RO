@@ -23,7 +23,7 @@ Aceasta noua coloana denumita [**Nomenclator**](https://github.com/stefanache/MF
 
 Am aratat aici, ca se pot obtine date cu **OpenCode** si ca acestea, trebuiesc sa fie luate si puse pe masa de lucru, nu ca date sigure, ci mai degraba... ca un bun-inceput de sapare/cautare/mirerit/mining de date pentru **eFactura**.
 
-Ideea ar fi de a constitui o cale directa catre(de fapt, mai corect spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul ca mai apoi sa... le puteti importa in **SGBD**-ul dumneavoastra preferat/impus.
+Ideea ar fi... de a constitui o cale directa catre(de fapt, mai corect spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala, folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul, ca mai apoi sa... le puteti importa in **SGBD**-ul/**API**-ul/**Aplicatia**/**skill**-ul,... dumneavoastra preferat[a]/impus[a].
 
 Motivul pt care astfel de instrumente sunt necesare este pt ca aceste date sunt supuse unor modificari legale pe care autoritatile fiscale le pun in aplicare.
 
