@@ -37,7 +37,7 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
   <br/>Modificari sunt asteptate cand si daca trecem ofial a "EURO Digital" si la EURO sau cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto..
 
   <pre>
-În lumea [crypto și financiar-bancară](https://github.com/stefanache/MFP-ANAF-RO/tree/main/BlockChain_vs_Bursa) , monedele tradiționale emise de guverne (precum RON, EUR sau USD) 
+În lumea [crypto, financiar-bancară](https://github.com/stefanache/MFP-ANAF-RO/tree/main/BlockChain_vs_Bursa) si financiar-[contabila](https://github.com/stefanache/MFP-ANAF-RO/tree/main/contabilitate_RO) , monedele tradiționale emise de guverne (precum RON, EUR sau USD) 
 se numesc monede fiat(sau valute fiat / fiat currency).
     
 • Ce înseamnă: Termenul provine din latină (fiat = „să se facă”) și desemnează banii a căror valoare 
