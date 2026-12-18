@@ -13,4 +13,4 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
 <br/>care este referinta catre fisierul-nomenclator asociat randului respectiv
 <br/>(si pe care il gasiti daca este cazul...in subdirectorul nomenclatoare).
 
-***ATENTIE*** aceste date nu sunt definitive si nemodificabile(**ANAF**-ul poate modifica atat structura **eFactura** cat si **nomenclatoarele** sale/aferente***!!!***)
+***ATENTIE*** aceste date nu sunt definitive si nemodificabile(**ANAF**-ul poate modifica atat structura **eFactura** cat si **nomenclatoarele** sale/aferente ***!!!***)
