@@ -11,7 +11,7 @@ Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate)
 
 Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita sugestiv **Nomenclator**,
 <br/>care este referinta catre fisierul-nomenclator asociat randului respectiv
-<br/>(si pe care il gasiti daca este cazul...in subdirectorul nomenclatoare).
+<br/>(si pe care il gasiti daca exista referinta catre un nomenclator/deci daca este cazul...in subdirectorul nomenclatoare).
 
 ***ATENTIE*** 
 - ***aceste date NU sunt definitive si NICI nemodificabile***(**ANAF**-ul poate modifica atat structura **eFactura** cat si **nomenclatoarele** sale/aferente ***!!!***)
