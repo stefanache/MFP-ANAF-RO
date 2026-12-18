@@ -17,8 +17,8 @@ Aceasta noua coloana denumita [**Nomenclator**](https://github.com/stefanache/MF
 
 ***ATENTIE*** 
 - ***aceste date NU sunt definitive si NICI nemodificabile***(**ANAF**-ul poate modifica atat structura **eFactura** cat si **nomenclatoarele** sale/aferente ***!!!***)
-- de asemenea va recomand sa luati aceste date **NEVERIFICATE** cu titlu de/mare **CIRCUMSPECTIE** nefiind nici pe departe sigure/corecte/complete,... .
-  <br/>daca doriti sa utilizati asemenea date **VA RECOMAND CU TARIE SA LE LUATI DIN SURSE OFICIALE(ANAF,MFP, GOV.RO,...)** !!!
+- de asemenea, va recomand sa... luati aceste date **NEVERIFICATE**, cu titlu de/mare **CIRCUMSPECTIE**, nefiind nici pe departe sigure/corecte/complete,... .
+  <br/>daca doriti sa utilizati asemenea date, **VA RECOMAND CU TARIE, SA LE LUATI DIN SURSE OFICIALE(ANAF,MFP, GOV.RO,...)** !!!
 - aceste date au doar un caracter ***EXEMPLIFICATIV*** si sunt **NEOFICIALE**... deci nimic mai mult!!!
 
   Am aratat aici ca se pot obtine date cu **OpenCode** si ca acestea trebuiesc luate ca si masa de lucru nu ca date sigure.
