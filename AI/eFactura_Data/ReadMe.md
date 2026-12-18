@@ -27,7 +27,7 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
 
   Asadar eu nu as constru o BD cu date stabile si sigure si mai degraba as construi un intrument AI(bazat pe agenti-AI sau orice alt instrument AI) in loc sa import o singura datele si sa cred ca treaba s-a incheiat.
 
-  Aceste nomenclatoare si **eFactura** in sine este supusa modificarilor continue si atunci cand se modifica ceva urmariti buletinele ANAF(eventual automatizat) pt ca acestea urmaresc baza legala.
+  Acest domeniu al nomenclatoare cat si domeniul [**eFactura**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/eFactura) de sine-statator... este supus modificarilor continue si pt a stii daca si mai ales cand se modifica ceva anume( in aceste domenii), trebuie sa urmariti buletinele ANAF(eventual automatizat) pt ca acestea urmaresc baza legala.
 
   Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un "snapshot"(o copie "efemera" sau o imagine/fotografie "de moment"/momentana) a a acestor date modificabile sau cvasi-modificabile.
 
