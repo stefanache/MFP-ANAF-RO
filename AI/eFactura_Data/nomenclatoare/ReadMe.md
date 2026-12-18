@@ -1,4 +1,4 @@
-Aici sunt Nomenclatoarele extrase direct din selectoarele HTML.
+Aici sunt Nomenclatoarele extrase direct din [*selectoarele HTML*](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml).
 
 ***Atentie*** 
 Pentru teste aceste **Nomenclatoare** sint in regula dar.... va reamintesc ca ...
