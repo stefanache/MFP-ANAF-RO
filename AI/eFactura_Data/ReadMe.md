@@ -29,7 +29,7 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
 
   Aceste nomenclatoare si eFactura in sine este supusa modificarilor continue si atunci cand se modifica ceva urmariti buletinele ANAF(eventual automatizat) pt ca acestea urmaresc baza legala.
 
-  Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un snapshot(o copie efemera) a a acestor date modificabile sau cvasi-modificabile.
+  Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un snapshot(o copie "efemera" sau o imagine de moment) a a acestor date modificabile sau cvasi-modificabile.
 
   Spre exemplu chiar si datele geografice ale UAT-urilor, pe care ne-am fi asteptat sa fie stabile "for ever.pt totdeauna", astazi prin reorganizarea teritorial-administrativa care este pe buzele tuturor sunt amenintate sa fie "reOrganizate/modificate" si ele!
 
