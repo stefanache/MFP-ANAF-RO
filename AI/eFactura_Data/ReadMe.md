@@ -51,11 +51,15 @@ se numesc monede fiat(sau valute fiat / fiat currency).
 
   Pana si *tarile*,*regiunile*, teritoriile geografice se pot redefini/modifica atat geografic(comasari prin absortie sau prin fuzionare,separari) cat si ca denumire/nomenclatura!!!
 
-  Aceste **liste de coduri**/**standarde**,  nu trebuiesc considerate ***stabile*** si nici macar ***meta-stabile/pseudo-stabile*** si de aceea va invit sa parcurgeti si directorul **ASRO**(dedicat **Asociatiei de Standardizare ROmane** - care se ocupa in general de toate aceste codificari/standarde).
+  Aceste **liste de coduri**/**standarde**,  nu trebuiesc considerate ***stabile*** si nici macar ***meta-stabile/pseudo-stabile*** si de aceea va invit sa parcurgeti si directorul [**ASRO**](https://github.com/stefanache/MFP-ANAF-RO/tree/main#:~:text=7%20months%20ago-,ASRO,-Update%20readme.md)(dedicat **Asociatiei de Standardizare ROmane** - care se ocupa in general de toate aceste codificari/standarde).
 
   Trebuie sa retineti ca Standardele ca si Proitocoalele in general izvorasc din buna practica siznica si au o viata specifica(se nasc, se descolta,sufera modificari,adaugiri,inlocuiri ca in final sa moara pin abrogari...).
 
-  **ASRO** este cea care supravegheaza acesta activitate continua de managment al standardelor de **buna-practica**(cu *optionalitatea* initiala... aferenta... deci de posibilitate/nu de obligativitate/de reglemantare a utilizarii acestuia) dar oficializarea(reglementarea prin lege/legi, prin ordine de punere in aplicare,... deci practic **oficializarea** sau daca vreti reglementarea privind **obligativitatea** utilizarii de catre actorii/agentii statali si non-statali si a conditiilor contextuale/circumstante trebuie sa le indeplineasca pt a se instaura caracterul de obligativitate,non-obligativitate si cu toate aceste nuante izvorata din baza legala conderita de Parlament...) unui standard de buna-practica sau a altuia revine statului **RO**man(prin obiectul activitatii Parlamentului, Ministerelor,Agentiilor, ...si a  altor institutii sau Organisme/Entitati ale statului).
+  [**ASRO**](https://github.com/stefanache/MFP-ANAF-RO/tree/main#:~:text=7%20months%20ago-,ASRO,-Update%20readme.md) este cea care supravegheaza acesta activitate continua de managment al standardelor de **buna-practica**(cu *optionalitatea* initiala... aferenta... deci de posibilitate/nu de obligativitate/de reglemantare a utilizarii acestuia) dar oficializarea(reglementarea prin lege/legi, prin ordine de punere in aplicare,... deci practic **oficializarea** sau daca vreti reglementarea privind **obligativitatea** utilizarii de catre actorii/agentii statali si non-statali si a conditiilor contextuale/circumstante trebuie sa le indeplineasca pt a se instaura caracterul de obligativitate,non-obligativitate si cu toate aceste nuante izvorata din baza legala conderita de Parlament...) unui standard de buna-practica sau a altuia revine statului **RO**man(prin obiectul activitatii Parlamentului, Ministerelor,Agentiilor, ...si a  altor institutii sau Organisme/Entitati ale statului).
+
+Aceasta "buna-practica" este inceputul sau principala sursa de "sistematizare" in cazul activitatilor economice,sociale si numai(cel mai adesea repetitive...pt a ase asigura previzibilitate/predictibilitate si fluienta).
+
+Dar foarte multe din clasificari vin si din zona statisticii(de aceea va recomand sa urmariti si directorul )
   
 
   
