@@ -57,7 +57,7 @@ se numesc monede fiat(sau valute fiat / fiat currency).
 
   [**ASRO**](https://github.com/stefanache/MFP-ANAF-RO/tree/main#:~:text=7%20months%20ago-,ASRO,-Update%20readme.md) este cea care supravegheaza acesta activitate continua de managment al standardelor de **buna-practica**(cu *optionalitatea* initiala... aferenta... deci de posibilitate/nu de obligativitate/de reglemantare a utilizarii acestuia) dar oficializarea(reglementarea prin lege/legi, prin ordine de punere in aplicare,... deci practic **oficializarea** sau daca vreti reglementarea privind **obligativitatea** utilizarii de catre actorii/agentii statali si non-statali si a conditiilor contextuale/circumstante trebuie sa le indeplineasca pt a se instaura caracterul de obligativitate,non-obligativitate si cu toate aceste nuante izvorata din baza legala conderita de Parlament...) unui standard de buna-practica sau a altuia revine statului **RO**man(prin obiectul activitatii Parlamentului, Ministerelor,Agentiilor, ...si a  altor institutii sau Organisme/Entitati ale statului).
 
-Aceasta "buna-practica" este inceputul sau principala sursa de "sistematizare" in cazul activitatilor economice,sociale si numai(cel mai adesea repetitive...pt a ase asigura previzibilitate/predictibilitate si fluienta).
+Aceasta "buna-practica" este inceputul sau principala sursa de "sistematizare" in cazul activitatilor [economice](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ONRC),sociale si numai(cel mai adesea repetitive...pt a ase asigura previzibilitate/predictibilitate si fluienta).
 
 Dar foarte multe din clasificari vin si din zona statisticii(de aceea va recomand sa urmariti si directorul )
   
