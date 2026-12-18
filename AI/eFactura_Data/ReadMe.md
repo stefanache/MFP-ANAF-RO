@@ -52,7 +52,7 @@ se numesc monede fiat(sau valute fiat / fiat currency).
 
   </pre>
 
-Pana si *tarile*,*regiunile*, teritoriile geografice se pot redefini/modifica atat geografic(comasari prin absortie sau prin fuzionare,separari) cat si ca denumire/nomenclatura!!!
+Pana si *tarile*,*regiunile*, teritoriile geografice se pot redefini/modifica atat geografic(comasari/reuniri prin... absortie sau prin fuzionare/fuziune dar si separari/stargeri/dezmembrari/enclavizari) cat si ca denumire/nomenclatura!!!
 
 Aceste **liste de coduri**/**standarde**,  nu trebuiesc considerate ***stabile*** si nici macar ***meta-stabile/pseudo-stabile*** si de aceea va invit sa parcurgeti si directorul [**ASRO**](https://github.com/stefanache/MFP-ANAF-RO/tree/main#:~:text=7%20months%20ago-,ASRO,-Update%20readme.md)(dedicat **Asociatiei de Standardizare ROmane** - care se ocupa in general de toate aceste recomandari/codificari/standarde neoficiale).
 
