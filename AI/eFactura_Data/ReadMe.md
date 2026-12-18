@@ -19,9 +19,9 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
   <br/>daca doriti sa utilizati asemenea date **VA RECOMAND CU TARIE SA LE LUATI DIN SURSE OFICIALE(ANAF,MFP, GOV.RO,...)** !!!
 - aceste date au doar un caracter ***EXEMPLIFICATIV*** si sunt **NEOFICIALE**... deci nimic mai mult!!!
 
-  Am aratat aici ca se pot obtine date cu OpenCode si ca acestea trebuiesc luate ca si masa de lucru nu ca date sigure.
+  Am aratat aici ca se pot obtine date cu **OpenCode** si ca acestea trebuiesc luate ca si masa de lucru nu ca date sigure.
 
-  Ideea ar fi de a constitui o cale directa catre **sursa de date** originala folosind **AI**-ul ca mai apoi sa le puteti importa in SGBD-ul dumneavoastra preferat/impus.
+  Ideea ar fi de a constitui o cale directa catre(de fapt, mai corest spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul ca mai apoi sa... le puteti importa in **SGBD**-ul dumneavoastra preferat/impus.
 
   Motivul pt care astfel de instrumente sunt necesare este pt ca aceste date sunt supuse unor modificari legale pe care autoritatile fiscale le pun in aplicare.
 
