@@ -37,10 +37,15 @@ Folositi Github tab-ul *CODE* pt a vedea ca exista si o ultima coloana denumita 
   <br/>Modificari sunt asteptate cand si daca trecem ofial a "EURO Digital" si la EURO sau cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto..
 
   <pre>
-    În lumea crypto și financiară, monedele tradiționale emise de guverne (precum RON, EUR sau USD) se numesc monede fiat(sau valute fiat / fiat currency).
+    În lumea crypto și financiară, monedele tradiționale emise de guverne (precum RON, EUR sau USD) 
+    se numesc monede fiat(sau valute fiat / fiat currency).
     
-• Ce înseamnă: Termenul provine din latină (fiat = „să se facă”) și desemnează banii a căror valoare nu este acoperită de o marfă fizică (cum ar fi aurul sau argintul), ci este garantată exclusiv prin decret guvernamental și prin încrederea în banca centrală emitentă.
-• De ce se folosește în crypto: Comunitatea crypto utilizează acest termen pentru a face o distincție clară între banii tradiționali controlați de state (fiat) și criptomonedele descentralizate (precum Bitcoin) sau monedele digitale stabile (stablecoins, precum USDT sau USDC, care doar imită valoarea monedelor fiat).
+• Ce înseamnă: Termenul provine din latină (fiat = „să se facă”) și desemnează banii a căror valoare 
+  nu este acoperită de o marfă fizică (cum ar fi aurul sau argintul), ci este garantată exclusiv prin decret guvernamental și 
+  prin încrederea în banca centrală emitentă.
+• De ce se folosește în crypto: Comunitatea crypto utilizează acest termen pentru a face o distincție clară între banii tradiționali 
+  controlați de state (fiat) și criptomonedele descentralizate (precum Bitcoin) sau monedele digitale stabile(stablecoins, 
+  precum USDT sau USDC, care doar imită valoarea monedelor fiat).
 
   </pre>
   
