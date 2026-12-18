@@ -25,18 +25,19 @@ Am aratat aici, ca se pot obtine date cu **OpenCode** si ca acestea, trebuiesc s
 
 Ideea ar fi... de a constitui o cale directa catre(de fapt, mai corect spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala, folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul, ca mai apoi sa... le puteti importa in **SGBD**-ul/**API**-ul/**Aplicatia**/**skill**-ul,... dumneavoastra preferat[a]/impus[a].
 
-Motivul pt care astfel de instrumente sunt necesare este pt ca aceste date sunt supuse unor modificari legale pe care autoritatile fiscale le pun in aplicare.
+Motivul pt care... astfel de instrumente de extractie/mining/minerit de date, sunt necesare(in locul datelor)... este... pt ca aceste date... sunt supuse unor modificari legale(deci aceste date sunt instabile sau au un caracter volatil), pe care autoritatile fiscale le pun in aplicare, ori de cate ori este nevoie, pt a putea urmari in timp(cat mai real), complexul proces economic(in aceasta speta este vorba de "raportarea periodica eFactura", dar desigur sunt o "sumedenie" de alte cazuri de utilizare).
 
-Asadar eu nu as constru o BD cu date stabile si sigure si mai degraba as construi un intrument AI(bazat pe agenti-AI sau orice alt instrument AI) in loc sa import o singura datele si sa cred ca treaba s-a incheiat.
+Asadar, eu nu as construi o BD cu date stabile,asa-zis "sigure/infailibila/constanta/nevolatila" si mai degraba as construi o BD ce "mentine/intretine" sincronizarea datelor, folosind un intrument AI(bazat pe agenti-AI sau orice alt instrument AI), in loc sa import aceste date o singura data sau periodic(si sa consider/cred ca aceasta treaba s-a incheiat).
+<br/>De fapt in acest caz, ca in atatea alte cazuri, vorbim despre un proces CONTINUU de SINCRONIZARE a Datelor(ASA ZISE... "cvasi-" ori "meta-" ...stabile).
 
-Acest domeniu al nomenclatoare cat si domeniul [**eFactura**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/eFactura) de sine-statator... este supus modificarilor continue si pt a stii daca si mai ales cand se modifica ceva anume( in aceste domenii), trebuie sa urmariti buletinele ANAF(eventual in mod automat sau [automatizat](https://github.com/stefanache/MFP-ANAF-RO/tree/main/n8n)) pt ca acestea urmaresc baza legala.
+Acest domeniu al nomenclatoarelor, cat si domeniul [**eFactura**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/eFactura) luat ca atare/de sine-statator... este supus modificarilor continue si pt a stii daca si mai ales cand se modifica ceva anume( in aceste domenii), trebuie sa urmariti buletinele ANAF(eventual in mod automat sau [automatizat](https://github.com/stefanache/MFP-ANAF-RO/tree/main/n8n)) pt ca acestea urmaresc/pun in opera/aplica BAZA LEGALA(in acest caz **eFactura** dar... nu numai...).
 
-Cu alte cuvinte trebuie plecat de la baza legala si nu de la un site ca acesta ce poate contine doar un "snapshot"(o copie "efemera" sau o imagine/fotografie "de moment"/momentana) a a acestor date modificabile sau cvasi-modificabile.
+Cu alte cuvinte... trebuie plecat de la baza legala si nu de la un site(ca acesta... sau altul), ce poate contine doar un "snapshot"(o copie "efemera" sau o imagine/fotografie "de moment"/momentana) a a acestor date(modificabile sau cvasi-modificabile).
 
-Spre exemplu chiar si [datele geografice ale **UAT**-urilor](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ANCPI-INS), pe care ne-am fi asteptat sa fie stabile "for ever"/pt totdeauna", astazi prin reOrganizarea teritorial-administrativa(care zilele astea este pe buzele tuturor) sunt amenintate sa fie "reOrganizate/modificate" si ele!
+Spre exemplu, chiar si [datele geografice ale **UAT**-urilor](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ANCPI-INS), pe care ne-am fi asteptat sa fie stabile "for-ever"/pt totdeauna", astazi prin reOrganizarea teritorial-administrativa(care zilele astea este pe buzele tuturor) sunt amenintate sa fie "reOrganizate/modificate"(printre altele si ele)!
 
-In aceiasi masura te astepti ca Leul **moneda/valuta** noastra oficiala sa nu sufere modificari si deja aceasta a suferit o "**deNominalizare-BNR**" cand am trecut de la simbolul ROL la RON.
-  <br/>Modificari sunt asteptate cand si daca trecem ofial a "EURO Digital" si la EURO sau cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto..
+In aceiasi masura, te-ai fi asteptat(probabil) ca... **Leul** **moneda/valuta** noastra oficiala sa nu sufere modificari si deja aceasta a suferit o "**deNominalizare-BNR**"(cand am trecut de la simbolul ROL la RON). Ce sa mai spunem... nici macar... **data calendaristica**, nu a fost scutita de "probleme"(a se vedea problema anului **2000**)
+  <br/>Modificari sunt asteptate cand(si daca...) trecem ofiial a "**EURO Digital**" sau cand(si daca...) o sa trecem  la EURO(ca moneda/valuta/fiat oficial[a] in locul sau concomitent cu **RON**-ul[ui] fizic) sau.... cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto, vom mai adopta in viitor...
 
   <pre>
 În lumea [crypto, financiar-bancară](https://github.com/stefanache/MFP-ANAF-RO/tree/main/BlockChain_vs_Bursa) si financiar-[contabila](https://github.com/stefanache/MFP-ANAF-RO/tree/main/contabilitate_RO) , monedele tradiționale emise de guverne (precum RON, EUR sau USD) 
