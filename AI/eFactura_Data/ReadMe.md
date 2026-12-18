@@ -59,7 +59,7 @@ se numesc monede fiat(sau valute fiat / fiat currency).
 
 Aceasta "buna-practica" este inceputul sau principala sursa de "sistematizare" in cazul activitatilor [stiintifice, tehnologice, informatice](https://github.com/stefanache/MFP-ANAF-RO/tree/main/STEM), [afaceri/BI/BP,economice](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ONRC), sociale si numai(cel mai adesea repetitive...pt a ase asigura previzibilitate/predictibilitate si fluienta).
 
-Dar foarte multe din clasificari vin si din zona statisticii(de aceea va recomand sa urmariti si directorul )
+Dar foarte multe din clasificari vin si din zona statisticii(de aceea va recomand sa urmariti si directorul [INS](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ANCPI-INS))
   
 
   
