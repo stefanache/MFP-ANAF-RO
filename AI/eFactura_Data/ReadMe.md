@@ -37,7 +37,7 @@ Cu alte cuvinte... trebuie plecat de la baza legala si nu de la un site(ca acest
 Spre exemplu, chiar si [datele geografice ale **UAT**-urilor](https://github.com/stefanache/MFP-ANAF-RO/tree/main/ANCPI-INS), pe care ne-am fi asteptat sa fie stabile "for-ever"/pt totdeauna", astazi prin reOrganizarea teritorial-administrativa(care zilele astea este pe buzele tuturor) sunt amenintate sa fie "reOrganizate/modificate"(printre altele si ele)!
 
 In aceiasi masura, te-ai fi asteptat(probabil) ca... **Leul** **moneda/valuta** noastra oficiala sa nu sufere modificari si deja aceasta a suferit o "**deNominalizare-BNR**"(cand am trecut de la simbolul ROL la RON). Ce sa mai spunem... nici macar... **data calendaristica**, nu a fost scutita de "probleme"(a se vedea problema anului **2000**)
-  <br/>Modificari sunt asteptate cand(si daca...) trecem ofiial a "**EURO Digital**" sau cand(si daca...) o sa trecem  la EURO(ca moneda/valuta/fiat oficial[a] in locul sau concomitent cu **RON**-ul[ui] fizic) sau.... cine stie ce la alta moneda/valuta oficiala: "fiat", digitala sau crypto, vom mai adopta in viitor...
+  <br/>Modificari sunt asteptate cand(si daca...) trecem ofiial a "**EURO Digital**" sau cand(si daca...) o sa trecem  la **EURO**(ca moneda/valuta/fiat oficial[a] in locul sau concomitent cu **RON**-ul[ui] fizic) sau.... cine stie ce la alta moneda/valuta oficiala, cu /pe suport "fiat/fizic", digital sau crypto,... vom mai adopta in viitor...
 
   <pre>
 În lumea [crypto, financiar-bancară](https://github.com/stefanache/MFP-ANAF-RO/tree/main/BlockChain_vs_Bursa) si financiar-[contabila](https://github.com/stefanache/MFP-ANAF-RO/tree/main/contabilitate_RO) , monedele tradiționale emise de guverne (precum RON, EUR sau USD) 
