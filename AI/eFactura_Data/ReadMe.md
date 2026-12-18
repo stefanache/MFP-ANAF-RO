@@ -21,7 +21,7 @@ Aceasta noua coloana denumita [**Nomenclator**](https://github.com/stefanache/MF
   <br/>daca doriti sa utilizati asemenea date, **VA RECOMAND CU TARIE, SA LE LUATI DIN SURSE OFICIALE(ANAF,MFP, GOV.RO,...)** !!!
 - aceste date au doar un caracter ***EXEMPLIFICATIV*** si sunt **NEOFICIALE**... deci/si... nimic mai mult!!!
 
-Am aratat aici ca se pot obtine date cu **OpenCode** si ca acestea. trebuiesc sa fie luate si puse pe masa de lucru, nu ca date sigure ci ca un bun-inceput de sapare/cautare/mirerit/mining de date **eFactura**.
+Am aratat aici ca se pot obtine date cu **OpenCode** si ca acestea. trebuiesc sa fie luate si puse pe masa de lucru, nu ca date sigure, ci mai degraba... ca un bun-inceput de sapare/cautare/mirerit/mining de date pentru **eFactura**.
 
 Ideea ar fi de a constitui o cale directa catre(de fapt, mai corest spus,... intre sursa si SGBD/aplicatie/API) **sursa de date** originala folosind [**AI**](https://github.com/stefanache/MFP-ANAF-RO/tree/main/AI)-ul ca mai apoi sa... le puteti importa in **SGBD**-ul dumneavoastra preferat/impus.
 
