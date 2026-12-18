@@ -1,0 +1,2163 @@
+cod,denumire
+10,10 - Grup
+11,11 - Ţinută
+13,13 - Ratia
+14,14 - Doză
+15,"15 - Stick, militar"
+20,20 - Container (20ft)
+21,21 - Container (40ft)
+22,22 - Decilitru pe gram
+23,23 - Gram pe centimetru cub
+24,24 - Livră teoretică
+25,25 - Gram pe centimetru pătrat
+27,27 - Tonă teoretică
+28,28 - Kilogram pe metru pătrat
+33,33 - Kilopascal pătrat metru pe gram
+34,34 - Kilopascal pe milimetru
+35,35 - Mililitru pe centimetru pătrat secundă
+37,37 - Uncie pe metru pătrat
+38,"38 - Uncie pe metru pătrat la 0,01 inci"
+40,40 - Mililitru pe secundă
+41,41 - Mililitru pe minut
+56,56 - Sitas
+57,57 - Plasă
+58,58 - Kilogram net
+59,59 - Parte la milion
+60,60 - Greutate procentuală
+61,61 - Parte pe miliard (SUA)
+74,74 - Milipascal
+77,77 - Milli-inch
+80,80 - Kilogram pe centimetru pătrat absolut
+81,81 - Henry
+85,85 - Livră picior (lucru mecanic)
+87,87 - Livră pe picior cub (densitate)
+89,89 - Vâscozitate dinamică (pascal/sec)
+91,91 - Stokes
+1I,1I - Rată fixă
+2A,2A - Radian pe secundă
+2B,2B - Radian pe secundă la pătrat
+2C,2C - Roentgen
+2G,2G - Volt AC
+2H,2H - Volt DC
+2I,2I - BTU (tabel internațional) pe oră
+2J,2J - Centimetru cub pe secundă
+2K,2K - Picior cubic pe oră
+2L,2L - Picior cubic pe minut
+2M,2M - Centimetru pe secundă
+2N,2N - Decibel
+2P,2P - Kilobyte
+2Q,2Q - Kilobecquerel
+2R,2R - Kilocurie
+2U,2U - Megagram
+2X,2X - Metru pe minut
+2Y,2Y - Miliroentgen
+2Z,2Z - Milivolt
+3B,3B - Megajoule
+3C,3C - Lună om
+4C,4C - Centistokes
+4G,4G - Microlitru
+4H,4H - Micrometru (micron)
+4K,4K - Milliamper
+4L,4L - Megabyte
+4M,4M - Miligram pe oră
+4N,4N - Megabecquerel
+4O,4O - Microfarad
+4P,4P - Newton pe metru
+4Q,4Q - Uncie pe inch
+4R,4R - Uncie pe picior
+4T,4T - Picofarad
+4U,4U - Livră pe oră
+4W,4W - Tonă (SUA) pe oră
+4X,4X - Kilolitru pe oră
+5A,5A - Baril (SUA) pe minut
+5B,5B - Lot
+5E,5E - MMSCF/zi
+5J,5J - Cal putere hidraulic
+A10,A10 - Amper pe metru pătrat pe joule secundă
+A11,A11 - Angstrom
+A12,A12 - Unitate astronomică
+A13,A13 - Joule atomic
+A14,A14 - Barn
+A15,A15 - Barn per electronvolt
+A16,A16 - Barn per electronvolt steradian
+A17,A17 - Barn pe steradian
+A18,A18 - Becquerel pe kilogram
+A19,A19 - Becquerel pe metru cub
+A2,A2 - Amperi pe centimetru
+A20,A20 - BTU pe secundă grad de metru pătrat Rankine
+A21,A21 - BTU pe grad de lira Rankine
+A22,A22 - BTU pe grad secund Rankine
+A23,A23 - BTU pe oră grad de metru pătrat Rankine
+A24,A24 - Candelă pe metru pătrat/Lux
+A26,A26 - Coulomb metru
+A27,A27 - Coulomb metru pătrat per volt
+A28,A28 - Coulomb pe centimetru cub
+A29,A29 - Coulomb pe metru cub
+A3,A3 - Amper pe milimetru
+A30,A30 - Coulomb pe milimetru cub
+A31,A31 - Coulomb pe kilogram pe secundă
+A32,A32 - Coulomb pe mol
+A33,A33 - Coulomb pe centimetru pătrat
+A34,A34 - Coulomb pe metru pătrat
+A35,A35 - Coulomb pe milimetru pătrat
+A36,A36 - Centimetru cub pe mol
+A37,A37 - Decimetru cub pe mol
+A38,A38 - Metru cub pe coulomb
+A39,A39 - Metru cub pe kilogram
+A4,A4 - Amper pe centimetru pătrat
+A40,A40 - Metru cub pe mol
+A41,A41 - Amperi pe metru pătrat
+A42,A42 - Curie pe kilogram
+A43,A43 - Tonă TWD
+A44,A44 - Decalitru
+A45,A45 - Decametru
+A47,A47 - Decitex
+A48,A48 - Grad Rankine
+A49,A49 - Denier
+A5,A5 - Amper metru pătrat
+A53,A53 - Electronvolt
+A54,A54 - Electronvolt pe metru
+A55,A55 - Metru pătrat de electronvolt
+A56,A56 - Electronvolt metru pătrat pe kilogram
+A59,A59 - Okta
+A6,A6 - Amper pe metru pătrat Kelvin pătrat
+A68,A68 - Exajoule
+A69,A69 - Farad pe metru
+A7,A7 - Amper pe milimetru pătrat
+A70,A70 - Femtojoule
+A71,A71 - Femtometri
+A73,A73 - Picior pe secundă la pătrat
+A74,A74 - Livră picior forță pe secundă
+A75,A75 - Tonă de marfă
+A76,A76 - Gal
+A8,A8 - Amper secundă
+A84,A84 - Gigacoulomb pe metru cub
+A85,A85 - Gigaelectronvolt
+A86,A86 - Gigahertz
+A87,A87 - Gigaohm
+A88,A88 - Gigaohm metru
+A89,A89 - Gigapascal
+A9,A9 - Rata
+A90,A90 - Gigawatt
+A91,A91 - Gon
+A93,A93 - Gram pe metru cub
+A94,A94 - Moleculă-gram
+A95,A95 - Gray
+A96,A96 - Gray pe secundă
+A97,A97 - Hectopascal
+A98,A98 - Henry pe metru
+A99,A99 - Bit
+AA,AA - Spera solida
+AB,AB - Ambalaj în vrac
+ACR,ACR - Ar
+ACT,ACT - Activitate
+AD,AD - Byte
+AE,AE - Amper pe metru
+AH,AH - Minut suplimentar
+AI,AI - Minut mediu pe apel
+AK,AK - stânjen
+AL,AL - Linie de acces
+AMH,AMH - Amper-oră
+AMP,AMP - Amper
+ANN,ANN - An
+APZ,APZ - Uncie troy sau uncie farmaceutică
+AQ,AQ - Unitate de factor antihemofilic (AHF)
+AS,AS - Sortiment
+ASM,ASM - Grad alcool (masic)
+ASU,ASU - Grad alcool (volumic)
+ATM,ATM - Atmosferă standard
+AWG,AWG - Ecartament cale ferată
+AY,AY - Mulțime
+AZ,AZ - BTU (tabel internațional) per kilogram
+B1,B1 - Baril (SUA) pe zi
+B10,B10 - Bit pe secundă
+B11,B11 - Joule pe kilogram de Kelvin
+B12,B12 - Joule pe metru
+B13,B13 - Joule pe metru pătrat
+B14,B14 - Joule pe metru la puterea a patra
+B15,B15 - Joule pe mol
+B16,B16 - Joule pe mol Kelvin
+B17,B17 - Credit
+B18,B18 - Joule pe secundă
+B19,B19 - Cifră
+B20,B20 - Joule metru pătrat pe kilogram
+B21,B21 - Kelvin pe watt
+B22,B22 - Kiloamper
+B23,B23 - Kiloamper pe metru pătrat
+B24,B24 - Kiloamper pe metru
+B25,B25 - Kilobecquerel pe kilogram
+B26,B26 - Kilocoulomb
+B27,B27 - Kilocoulomb pe metru cub
+B28,B28 - Kilocoulomb pe metru pătrat
+B29,B29 - Kiloelectronvolt
+B3,B3 - Livra putere
+B30,B30 - Gibit
+B31,B31 - Kilogram metru pe secundă
+B32,B32 - Kilogram metru pătrat
+B33,B33 - Kilogram metru pătrat pe secundă
+B34,B34 - Kilogram pe decimetru cub
+B35,B35 - Kilogram pe litru
+B4,"B4 - Baril, imperial"
+B41,B41 - Kilojoul pe Kelvin
+B42,B42 - Kilojoul pe kilogram
+B43,B43 - Kilojoul pe kilogram Kelvin
+B44,B44 - Kilojoul pe mol
+B45,B45 - Kilomol
+B46,B46 - Kilomol pe metru cub
+B47,B47 - Kilonewton
+B48,B48 - Kilonewton pe metru
+B49,B49 - Kiloohm
+B50,B50 - Kiloohm pe metru
+B52,B52 - Kilosecunde
+B53,B53 - Kilosiemens
+B54,B54 - Kilosiemens pe metru
+B55,B55 - Kilovolt pe metru
+B56,B56 - Kiloweber pe metru
+B57,B57 - An-lumină
+B58,B58 - Litru per mol
+B59,B59 - Lumen pe oră
+B60,B60 - Lumen pe metru pătrat
+B61,B61 - Lumen pe watt
+B62,B62 - Lumen pe secundă
+B63,B63 - lux pe oră
+B64,B64 - lux pe secundă
+B66,B66 - Megaamper pe metru pătrat
+B67,B67 - Megabecquerel pe kilogram
+B68,B68 - Gigabit
+B69,B69 - Megacoulomb pe metru cub
+B7,B7 - Ciclu
+B70,B70 - Megacoulomb pe metru pătrat
+B71,B71 - Megaelectronvolt
+B72,B72 - Megagram pe metru cub
+B73,B73 - Meganewton
+B74,B74 - meganewton pe metru
+B75,B75 - Megaohm
+B76,B76 - Megaohm pe metru
+B77,B77 - Megasiemens pe metru
+B78,B78 - Megavolt
+B79,B79 - Megavolt pe metru
+B8,B8 - Joule pe metru cub
+B80,B80 - Gigabit pe secundă
+B81,B81 - Metru pătrat reciproc - reciproca secundară
+B82,B82 - inch pe metru liniar
+B83,B83 - Metru la puterea a patra
+B84,B84 - Microamper
+B85,B85 - Microbar
+B86,B86 - Microcoulomb
+B87,B87 - Microcoulomb pe metru cub
+B88,B88 - Microcoulomb pe metru pătrat
+B89,B89 - Microfarad pe metru
+B90,B90 - Microhenry
+B91,B91 - Microhenry pe metru
+B92,B92 - Micronewton
+B93,B93 - micronewton pe metru
+B94,B94 - Microohm
+B95,B95 - microohm pe metru
+B96,B96 - Micropascal
+B97,B97 - Microradian
+B98,B98 - Microsecundă
+B99,B99 - Microsiemens
+BAR,BAR - Bar [unitate de presiune]
+BB,BB - Casetă
+BFT,BFT - Picior cubic (cherestea)
+BHP,BHP - Cal putere la frânare
+BIL,BIL - Miliard (EUR)
+BLD,BLD - Baril uscat (SUA)
+BLL,BLL - Baril (SUA)
+BP,BP - Kilo pasi (cherestea)
+BPM,BPM - Bătăi pe minut
+BQL,BQL - Becquerel
+BTU,BTU - BTU (tabel internațional)
+BUA,BUA - Baniță (SUA)
+BUI,BUI - Baniță (UK)
+C0,C0 - Apel
+C10,C10 - Millifarad
+C11,C11 - Miligal
+C12,C12 - Miligram pe metru
+C13,C13 - Milligray
+C14,C14 - Milihenry
+C15,C15 - Milijoul
+C16,C16 - Milimetru pe secundă
+C17,C17 - Milimetru pătrat pe secundă
+C18,C18 - Millimol
+C19,C19 - Mol pe kilogram
+C20,C20 - Millinewton
+C21,C21 - Kibibit
+C22,C22 - Milinewton pe metru
+C23,C23 - Miliohm pe metru
+C24,C24 - Milipascal pe secundă
+C25,C25 - Milliradian
+C26,C26 - Milisecundă
+C27,C27 - Milisiemens
+C28,C28 - Milisievert
+C29,C29 - Millitesla
+C3,C3 - Microvolt pe metru
+C30,C30 - Milivolt pe metru
+C31,C31 - Miliwatt
+C32,C32 - Miliwatt pe metru pătrat
+C33,C33 - Miliweber
+C34,C34 - Mol
+C35,C35 - Mol pe decimetru cub
+C36,C36 - Mol pe metru cub
+C37,C37 - Kilobit
+C38,C38 - Mol pe litru
+C39,C39 - Nanoamper
+C40,C40 - Nanocoulomb
+C41,C41 - Nanofarad
+C42,C42 - Nanofarad pe metru
+C43,C43 - Nanohenry
+C44,C44 - Nanohenry pe metru
+C45,C45 - Nanometri
+C46,C46 - Nanoohm metru
+C47,C47 - Nanosecundă
+C48,C48 - Nanotesla
+C49,C49 - Nanowatt
+C50,C50 - Neper
+C51,C51 - Neper pe secundă
+C52,C52 - Picometru
+C53,C53 - Newton metru pe secundă
+C54,C54 - Newton metru pătrat pe kilogram la pătrat
+C55,C55 - Newton pe metru pătrat
+C56,C56 - Newton pe milimetru pătrat
+C57,C57 - Newton secundă
+C58,C58 - Newton secundă pe metru
+C59,C59 - Octavă
+C60,C60 - Ohm pe centimetru
+C61,C61 - Ohm metru
+C62,C62 - Unitate
+C63,C63 - Parsec
+C64,C64 - Pascal pe Kelvin
+C65,C65 - Pascal secundă
+C66,C66 - Pascal secundă pe metru cub
+C67,C67 - Pascal secundă pe metru
+C68,C68 - Petajoule
+C69,C69 - Fon
+C7,C7 - centipoise
+C70,C70 - Picoamper
+C71,C71 - Picocoulomb
+C72,C72 - Picofarad pe metru
+C73,C73 - Picohenry
+C74,C74 - Kilobit pe secundă
+C75,C75 - Picowatt
+C76,C76 - Picowatt pe metru pătrat
+C78,C78 - Livra-forță
+C79,C79 - Kilovolt amper oră
+C8,C8 - Miliicoulomb pe kilogram
+C80,C80 - Rad
+C81,C81 - Radian
+C82,C82 - Radian metru pătrat pe mol
+C83,C83 - Radian metru pătrat pe kilogram
+C84,C84 - Radian pe metru
+C85,C85 - Angstrom reciproc
+C86,C86 - Metru cub reciproc
+C87,C87 - Metru cub reciproc pe secundă
+C88,C88 - Electron volt reciproc per metru cub
+C89,C89 - Henry reciproc
+C9,C9 - Grup de bobine
+C90,C90 - Joule reciproce pe metru cub
+C91,C91 - Reciproc Kelvin sau Kelvin la puterea minus unu
+C92,C92 - Metru reciproc
+C93,C93 - Metru pătrat reciproc
+C94,C94 - Minut reciproc
+C95,C95 - Mol reciproc
+C96,C96 - Pascal reciproc sau pascal la puterea minus unu
+C97,C97 - Secundă la puterea minus unu
+C99,C99 - Secundă la puterea minus unu pe metru pătrat
+CCT,CCT - Capacitate de transport în tone metrice
+CDL,CDL - Candelă
+CEL,CEL - Grad Celsius
+CEN,CEN - Suta
+CG,CG - Card
+CGM,CGM - Centigram
+CKG,CKG - Coulomb pe kilogram
+CLF,CLF - Sac (ciment)
+CLT,CLT - Centilitru
+CMK,CMK - Centimetru pătrat
+CMQ,CMQ - Centimetru cub
+CMT,CMT - Centimetru
+CNP,CNP - Pachet de o suta
+CNT,CNT - Cental (UK)
+COU,COU - Coulomb
+CTG,CTG - Conținut gram
+CTM,CTM - Carat metric
+CTN,CTN - Tonă de conţinut (metric)
+CUR,CUR - Curie
+CWA,CWA - Sute de livre (cwt)/sute de kilograme (SUA)
+CWI,CWI - Chintal
+D03,D03 - Kilowatt oră pe oră
+D04,D04 - Lot [unitate de greutate]
+D1,D1 - Secundă la puterea minus unu per steradian
+D10,D10 - Siemens pe metru
+D11,D11 - Mebibit
+D12,D12 - Siemens metru pătrat per mol
+D13,D13 - Sievert
+D15,D15 - Son
+D16,D16 - Centimetru pătrat pe erg
+D17,D17 - Centimetru pătrat pe erg steradian
+D18,D18 - Metru Kelvin
+D19,D19 - Metru pătrat Kelvin pe watt
+D2,D2 - Secundă la puterea minus unu pe metru steradian pătrat
+D20,D20 - Metru pătrat pe joule
+D21,D21 - Metru pătrat pe kilogram
+D22,D22 - Metru pătrat pe mol
+D23,D23 - 10 cmc per gram
+D24,D24 - Metru pătrat pe steradian
+D25,D25 - Metru pătrat pe joule steradian
+D26,D26 - Metru pătrat pe secundă volt
+D27,D27 - Steradian
+D29,D29 - Terahertz
+D30,D30 - Terajoule
+D31,D31 - Terawatt
+D32,D32 - Terawatt oră
+D33,D33 - Tesla
+D34,D34 - Tex
+D36,D36 - Megabit
+D41,D41 - Tonă pe metru cub
+D42,D42 - An tropic
+D43,D43 - Unitate de masă atomică unificată
+D44,D44 - Var
+D45,D45 - Volt pătrat pe Kelvin pătrat
+D46,D46 - Volt-amper
+D47,D47 - Volt pe centimetru
+D48,D48 - Volt per Kelvin
+D49,D49 - Milivolt per Kelvin
+D5,D5 - Kilogram pe centimetru pătrat
+D50,D50 - Volt pe metru
+D51,D51 - Volt pe milimetru
+D52,D52 - Watt per Kelvin
+D53,D53 - Watt pe metru Kelvin
+D54,D54 - Watt pe metru pătrat
+D55,D55 - Watt pe metru pătrat Kelvin
+D56,D56 - Watt pe metru pătrat Kelvin la a patra putere
+D57,D57 - Watt per steradian
+D58,D58 - Watt per metru pătrat steradian
+D59,D59 - Weber pe metru
+D6,D6 - Roentgen pe secundă
+D60,D60 - Weber pe milimetru
+D61,D61 - Minut [unghi]
+D62,D62 - Secunda [unitate de unghi]
+D63,D63 - Carte
+D65,D65 - Buștean
+D68,D68 - Număr de cuvinte
+D69,D69 - Inch la puterea a patra
+D73,D73 - Joule metru pătrat
+D74,D74 - Kilogram pe mol
+D77,D77 - Megacoulomb
+D78,D78 - Megajoule pe secundă
+D80,D80 - Microwatt
+D81,D81 - Microtesla
+D82,D82 - Microvolt
+D83,D83 - Milinewton metru
+D85,D85 - Microwatt pe metru pătrat
+D86,D86 - Miliicoulomb
+D87,D87 - Millimol pe kilogram
+D88,D88 - Miliicoulomb pe metru cub
+D89,D89 - Miliicoulomb pe metru pătrat
+D91,D91 - REM
+D93,D93 - Secundă pe metru cub
+D94,D94 - Secundă pe metru cub radian
+D95,D95 - Joule pe gram
+DAA,DAA - Decare
+DAD,DAD - Decadă
+DAY,DAY - Zi
+DB,DB - Livra uscata
+DD,DD - Grad [unitate de unghi]
+DEC,DEC - Deceniu
+DG,DG - Decigramă
+DJ,DJ - Decagramă
+DLT,DLT - Decilitru
+DMA,DMA - Decametru cub
+DMK,DMK - Decimetru pătrat
+DMO,DMO - Kilolitru standard (la 15 grd C)
+DMQ,DMQ - Decimetru cub
+DMT,DMT - Decimetru
+DN,DN - Decinewton metru
+DPC,DPC - Duzină
+DPR,DPR - Duzină de perechi
+DPT,DPT - Deplasament metric (tone)
+DRA,DRA - DRAM (SUA)
+DRI,DRI - DRAM (UK)
+DRL,DRL - Duzina de rolă
+DT,DT - Tonă uscată
+DTN,DTN - Decitonă
+DWT,DWT - Pennyweight
+DZN,DZN - Duzină
+DZP,DZP - Duzină de pachete
+E01,E01 - Newton pe centimetru pătrat
+E07,E07 - Megawatt oră pe oră
+E08,E08 - Megawatt per hertz
+E09,E09 - Miliamper ora
+E10,E10 - Grad pe zi
+E12,E12 - Mille
+E14,E14 - Kilocalorie (tabel internațional)
+E15,E15 - Kilocalorie (termochimică) pe oră
+E16,E16 - Milioane Btu(IT) pe oră
+E17,E17 - Picior cubic pe secundă
+E18,E18 - Tonă pe oră
+E19,E19 - Ping
+E20,E20 - Megabit pe secundă
+E21,E21 - Acțiuni
+E22,E22 - TEU
+E23,E23 - Pneu
+E25,E25 - Unitate activa
+E27,E27 - Doză
+E28,E28 - Tonă uscată de aer
+E30,E30 - Componentă
+E31,E31 - Metru pătrat pe litru
+E32,E32 - Litru pe oră
+E33,E33 - Picior la mie
+E34,E34 - Gigabyte
+E35,E35 - Terabyte
+E36,E36 - Petabyte
+E37,E37 - Pixel
+E38,E38 - Megapixel
+E39,E39 - Puncte pe inch
+E4,E4 - Kilogram brut
+E40,E40 - Partea la o suta de mii
+E41,E41 - Kilogram-forță pe milimetru pătrat
+E42,E42 - Kilogram-forță pe centimetru pătrat
+E43,E43 - Joule pe centimetru pătrat
+E44,E44 - Kilogram-forță metru pe centimetru pătrat
+E45,E45 - Miliohm
+E46,E46 - Kilowatt oră pe metru cub
+E47,E47 - Kilowatt oră per Kelvin
+E48,E48 - Unitate de service
+E49,E49 - Zi lucrătoare
+E50,E50 - Unitate de contabilitate
+E51,E51 - Loc de muncă
+E52,E52 - Pasi deplasare
+E53,E53 - Test
+E54,E54 - Deplasare
+E55,E55 - Utilizare
+E56,E56 - Unitate de foraj
+E57,E57 - Zonă
+E58,E58 - Exabit pe secundă
+E59,E59 - Exbibyte
+E60,E60 - Pebibyte
+E61,E61 - Tebibyte
+E62,E62 - Gibibyte
+E63,E63 - Mebibyte
+E64,E64 - Kibibyte
+E65,E65 - Exbibit pe metru
+E66,E66 - Exbibit pe metru pătrat
+E67,E67 - Exbibit pe metru cub
+E68,E68 - Gigabyte pe secundă
+E69,E69 - Gibibit pe metru
+E70,E70 - Gibibit pe metru pătrat
+E71,E71 - Gibibit pe metru cub
+E72,E72 - Kibibit pe metru
+E73,E73 - Kibibit pe metru pătrat
+E74,E74 - Kibibit pe metru cub
+E75,E75 - Mebibit pe metru
+E76,E76 - Mebibit pe metru pătrat
+E77,E77 - Mebibit pe metru cub
+E78,E78 - Petabit
+E79,E79 - Petabit pe secundă
+E80,E80 - Pebibit pe metru
+E81,E81 - Pebibit pe metru pătrat
+E82,E82 - Pebibit pe metru cub
+E83,E83 - Terabit
+E84,E84 - Terabit pe secundă
+E85,E85 - Tebibit pe metru
+E86,E86 - Tebibit pe metru cub
+E87,E87 - Tebibit pe metru pătrat
+E88,E88 - Bit pe metru
+E89,E89 - Bit pe metru pătrat
+E90,E90 - Centimetru la puterea minus unu
+E91,E91 - Zi la puterea minus unu
+E92,E92 - Decimetru cub pe oră
+E93,E93 - Kilogram pe oră
+E94,E94 - Kilomol pe secundă
+E95,E95 - Mol pe secundă
+E96,E96 - Grad pe secundă
+E97,E97 - Milimetri pe grad celcius metru
+E98,E98 - Grad Celsius pe Kelvin
+E99,E99 - Hectopascal per bar
+EA,EA - Unitate
+EB,EB - Căsută poștală electronică
+EQ,EQ - Galon echivalent
+F01,F01 - Bit pe metru cub
+F02,F02 - Kelvin per Kelvin
+F03,F03 - Kilopascal pe bar
+F04,F04 - Milibar pe bar
+F05,F05 - Megapascal pe bar
+F06,F06 - Poise pe bar
+F07,F07 - Pascal pe bar
+F08,F08 - Milliampere pe inch
+F10,F10 - Kelvin pe oră
+F11,F11 - Kelvin pe minut
+F12,F12 - Kelvin pe secundă
+F13,F13 - Slug
+F14,F14 - Gram pe Kelvin
+F15,F15 - Kilogram pe Kelvin
+F16,F16 - Miligram per Kelvin
+F17,F17 - Livră-forță pe picior
+F18,F18 - Kilogram de centimetru pătrat
+F19,F19 - Kilogram milimetru pătrat
+F20,F20 - Livra inch pătrat
+F21,F21 - Livra-forță inch
+F22,F22 - Livra-forță picior pe amperi
+F23,F23 - Gram pe decimetru cub
+F24,F24 - Kilogram pe kilomol
+F25,F25 - Gram per hertz
+F26,F26 - Gram pe zi
+F27,F27 - Gram pe oră
+F28,F28 - Gram pe minut
+F29,F29 - Gram pe secundă
+F30,F30 - Kilogram pe zi
+F31,F31 - Kilogram pe minut
+F32,F32 - Miligram pe zi
+F33,F33 - Miligram pe minut
+F34,F34 - Miligram pe secundă
+F35,F35 - Gram pe zi Kelvin
+F36,F36 - Gram pe oră Kelvin
+F37,F37 - Gram pe minut Kelvin
+F38,F38 - Gram pe secundă Kelvin
+F39,F39 - Kg pe zi Kelvin
+F40,F40 - Kilogram pe oră Kelvin
+F41,F41 - Kilogram pe minut Kelvin
+F42,F42 - Kilogram pe secundă Kelvin
+F43,F43 - Miligram pe zi Kelvin
+F44,F44 - Miligram pe oră Kelvin
+F45,F45 - Miligram pe minut Kelvin
+F46,F46 - Miligram pe secundă Kelvin
+F47,F47 - Newton pe milimetru
+F48,F48 - Livră-forță pe centimetru
+F49,F49 - Tijă [unitate de distanță]
+F50,F50 - Micrometru per Kelvin
+F51,F51 - Centimetru pe Kelvin
+F52,F52 - Metru pe Kelvin
+F53,F53 - Milimetru pe Kelvin
+F54,F54 - Miliohm pe metru
+F55,F55 - Ohm pe milă (statute mile)
+F56,F56 - Ohm pe kilometru
+F57,F57 - Miliamper per kilogram-forță pe centimetru pătrat
+F58,F58 - Bar la puterea minus unu
+F59,F59 - Milliamper pe bar
+F60,F60 - Grad Celsius pe bar
+F61,F61 - Kelvin pe bar
+F62,F62 - Gram pe zi bar
+F63,F63 - Gram pe oră bar
+F64,F64 - Gram pe bar pe minut
+F65,F65 - Gram pe secundă bar
+F66,F66 - Kilogram pe bar pe zi
+F67,F67 - Kilogram pe oră bar
+F68,F68 - Kilogram pe minut bar
+F69,F69 - Kilogram pe secundă bar
+F70,F70 - Miligram pe zi bar
+F71,F71 - Miligram pe oră bar
+F72,F72 - Miligram pe bar de minut
+F73,F73 - Miligram pe secundă bar
+F74,F74 - Gram pe bar
+F75,F75 - Miligram pe bar
+F76,F76 - Miliamper pe milimetru
+F77,F77 - Pascal pe secundă pe Kelvin
+F78,F78 - Inch coloană de apă
+F79,F79 - Centimetru coloană de mercur
+F80,F80 - Cal putere hidraulic
+F81,F81 - Bar pe Kelvin
+F82,F82 - Hectopascal per Kelvin
+F83,F83 - Kilopascal pe Kelvin
+F84,F84 - Milibar pe Kelvin
+F85,F85 - Megapascal pe Kelvin
+F86,F86 - Poise per Kelvin
+F87,F87 - Volt pe litru minut
+F88,F88 - Centimetru Newton
+F89,F89 - Newton metru pe grad
+F90,F90 - Newton metru pe amper
+F91,F91 - Bar litru pe secundă
+F92,F92 - Bar cub metru pe secundă
+F93,F93 - Hectopascal litru pe secundă
+F94,F94 - Metru cub hectopascal pe secundă
+F95,F95 - Milibar litru pe secundă
+F96,F96 - Milibar metru cub pe secundă
+F97,F97 - Megapascal litru pe secundă
+F98,F98 - Metru cub megapascal pe secundă
+F99,F99 - Litru Pascal pe secundă
+FAH,FAH - Grad Fahrenheit
+FAR,FAR - Farad
+FBM,FBM - Metru de fibră
+FC,FC - Kilo pași cub
+FF,FF - Sută metri cubi
+FH,FH - Micromol
+FIT,FIT - Defect în timp
+FL,FL - Tonă fulgi
+FOT,FOT - Pas
+FP,FP - Livră pe metru pătrat
+FR,FR - Picior pe minut
+FS,FS - Picior pe secundă
+FTK,FTK - Picior pătrat
+FTQ,FTQ - Picior cubic
+G01,G01 - Metru cub pascal pe secundă
+G04,G04 - Centimetru pe bar
+G05,G05 - Metru pe bar
+G06,G06 - Milimetri per bar
+G08,G08 - Pătrat inch pe secundă
+G09,G09 - Metru pătrat pe secundă Kelvin
+G10,G10 - Stokes per Kelvin
+G11,G11 - Gram pe bar centimetru cub
+G12,G12 - Gram pe bar de decimetru cub
+G13,G13 - Gram pe litru bar
+G14,G14 - Gram pe metru cub bar
+G15,G15 - Gram pe bar mililitru
+G16,G16 - Kilogram pe bar centimetru cub
+G17,G17 - Kilogram pe litru bar
+G18,G18 - Kilogram pe metru cub bar
+G19,G19 - Newton metru pe kilogram
+G2,G2 - Galon (SUA) pe minut
+G20,G20 - Livră-forță picior pe kilogram
+G21,G21 - Cupă [unitate de volum]
+G23,G23 - Peck
+G24,G24 - Lingură (SUA)
+G25,G25 - Linguriță (SUA)
+G26,G26 - Ster
+G27,G27 - Centimetru cub pe Kelvin
+G28,G28 - Litru pe Kelvin
+G29,G29 - Metru cub per Kelvin
+G3,G3 - Galon imperial pe minut
+G30,G30 - Mililitru pe Kelvin
+G31,G31 - Kilogram pe centimetru cub
+G32,G32 - Uncie (avoirdupois) per picior cubic
+G33,G33 - Gram pe centimetru cub Kelvin
+G34,G34 - Gram pe decimetru cub Kelvin
+G35,G35 - Gram pe litru Kelvin
+G36,G36 - Gram pe metru cub Kelvin
+G37,G37 - Gram pe mililitru Kelvin
+G38,G38 - Kilogram pe centimetru cub Kelvin
+G39,G39 - Kilogram pe litru Kelvin
+G40,G40 - Kilogram pe metru cub Kelvin
+G41,G41 - Metru pătrat pe bar secundă
+G42,G42 - Microsiemens pe centimetru
+G43,G43 - Microsiemens pe metru
+G44,G44 - Nanosiemens pe centimetru
+G45,G45 - Nanosiemens pe metru
+G46,G46 - Stokes pe bar
+G47,G47 - Centimetru cub pe zi
+G48,G48 - Centimetru cub pe oră
+G49,G49 - Centimetru cub pe minut
+G50,G50 - Galon (SUA) pe oră
+G51,G51 - Litru pe secundă
+G52,G52 - Metru cub pe zi
+G53,G53 - Metru cub pe minut
+G54,G54 - Mililitru pe zi
+G55,G55 - Mililitru pe oră
+G56,G56 - Centimetru cub pe oră
+G57,G57 - Centimetru cub pe minut
+G58,G58 - Centimetru cub pe secundă
+G59,G59 - Miliamper pe litru minut
+G60,G60 - Volt pe bar
+G61,G61 - Centimetru cub pe zi Kelvin
+G62,G62 - Centimetru cub pe oră Kelvin
+G63,G63 - Centimetru cub pe minut Kelvin
+G64,G64 - Centimetru cub pe secundă Kelvin
+G65,G65 - Litru pe zi Kelvin
+G66,G66 - Litru pe oră Kelvin
+G67,G67 - Litru pe minut Kelvin
+G68,G68 - Litru pe secundă Kelvin
+G69,G69 - Metru cub pe zi Kelvin
+G70,G70 - Metru cub pe oră Kelvin
+G71,G71 - Metru cub pe minut Kelvin
+G72,G72 - Metru cub pe secundă Kelvin
+G73,G73 - Mililitru pe zi Kelvin
+G74,G74 - Mililitru pe oră Kelvin
+G75,G75 - Mililitru pe minut Kelvin
+G76,G76 - Mililitru pe secundă Kelvin
+G77,G77 - Milimetri la puterea a patra
+G78,G78 - Centimetru cub pe bar zi
+G79,G79 - Centimetru cub pe bar oră
+G80,G80 - Centimetru cub pe bar minut
+G81,G81 - Centimetru cub pe bar secundă
+G82,G82 - Litru pe zi bar
+G83,G83 - Litru pe oră bar
+G84,G84 - Litru pe minut bar
+G85,G85 - Litru pe secundă bar
+G86,G86 - Metru cub pe zi bar
+G87,G87 - Metru cub pe oră bar
+G88,G88 - Metru cub pe minut bar
+G89,G89 - Metru cub pe secundă bar
+G90,G90 - Mililitru pe zi bar
+G91,G91 - Mililitru pe oră bar
+G92,G92 - Mililitru pe minut bar
+G93,G93 - Mililitru pe secundă bar
+G94,G94 - Centimetru cub pe bar
+G95,G95 - Litru pe bar
+G96,G96 - Metru cub pe bar
+G97,G97 - Mililitru pe bar
+G98,G98 - Microhenry pe kiloohm
+G99,G99 - Microhenry pe ohm
+GB,GB - Galon (SUA) pe zi
+GBQ,GBQ - Gigabecquerel
+GDW,"GDW - Gram, greutate uscată"
+GE,GE - Livră pe galon (SUA)
+GF,GF - Gram pe metru
+GFI,GFI - Gram de izotop fisionabil
+GGR,GGR - Unitate brută
+GIA,GIA - Gill (SUA)
+GIC,"GIC - Gram, inclusiv recipientul"
+GII,GII - Gill (UK)
+GIP,"GIP - Gram, inclusiv ambalajul interior"
+GJ,GJ - Gram pe mililitru
+GL,GL - Gram pe litru
+GLD,GLD - Galon uscat (SUA)
+GLI,GLI - Galon (UK)
+GLL,GLL - Galon (SUA)
+GM,GM - Gram pe metru pătrat
+GO,GO - Miligram pe metru pătrat
+GP,GP - Miligram pe metru cub
+GQ,GQ - Microgram pe metru cub
+GRM,GRM - Gram
+GRN,GRN - Bob [unitate farmaceutică]
+GRO,GRO - Brut
+GV,GV - Gigajoule
+GWH,GWH - Gigawatt oră
+H03,H03 - Henry pe kiloohm
+H04,H04 - Henry pe ohm
+H05,H05 - Milihenry pe kiloohm
+H06,H06 - Milihenry per ohm
+H07,H07 - Pascal secundă pe bar
+H08,H08 - Microbecquerel
+H09,H09 - An la puterea minus unu
+H10,H10 - Oră la puterea minus unu
+H11,H11 - Lună la puterea minus unu
+H12,H12 - Grad Celsius pe oră
+H13,H13 - Grad Celsius pe minut
+H14,H14 - Grad Celsius pe secundă
+H15,H15 - Centimetru pătrat pe gram
+H16,H16 - Decametru pătrat
+H18,H18 - Hectometri pătrați
+H19,H19 - Hectometri cubi
+H20,H20 - Kilometru cub
+H21,H21 - Blanchetă
+H22,H22 - Volt pe inch pătrat pe kilogram-forță
+H23,H23 - Volt pe inch
+H24,H24 - Volt pe microsecundă
+H25,H25 - Procent per Kelvin
+H26,H26 - Ohm pe metru
+H27,H27 - Grad pe metru
+H28,H28 - Microfarad pe kilometru
+H29,H29 - Microgram per litru
+H30,H30 - Micrometru pătrat (micron pătrat)
+H31,H31 - Amper pe kilogram
+H32,H32 - Amper pătrat pe secundă
+H33,H33 - Farad pe kilometru
+H34,H34 - Hertz metru
+H35,H35 - Kelvin metru pe watt
+H36,H36 - Megaohm pe kilometru
+H37,H37 - Megaohm pe metru
+H38,H38 - Megaamper
+H39,H39 - Megahertz kilometru
+H40,H40 - Newton pe amper
+H41,"H41 - Newton metru watt la puterea minus 0,5"
+H42,H42 - Pascal pe metru
+H43,H43 - Siemens pe centimetru
+H44,H44 - Teraohm
+H45,H45 - Volt secundă pe metru
+H46,H46 - Volt pe secundă
+H47,H47 - Watt pe metru cub
+H48,H48 - Attofarad
+H49,H49 - Centimetru pe oră
+H50,H50 - Centimetru cub reciproc
+H51,H51 - Decibel pe kilometru
+H52,H52 - Decibel pe metru
+H53,H53 - Kilogram per bar
+H54,H54 - Kilogram pe decimetru cub Kelvin
+H55,H55 - Kilogram pe bara de decimetru cub
+H56,H56 - Kilogram pe metru pătrat secundă
+H57,H57 - Inch per doi pi radiant
+H58,H58 - Metru pe secundă volt
+H59,H59 - Metru pătrat pe newton
+H60,H60 - Metru cub pe metru cub
+H61,H61 - Milisiemens pe centimetru
+H62,H62 - Milivolt pe minut
+H63,H63 - Miligram pe centimetru pătrat
+H64,H64 - Miligram pe gram
+H65,H65 - Mililitru pe metru cub
+H66,H66 - Milimetri pe an
+H67,H67 - Milimetri pe oră
+H68,H68 - Millimol pe gram
+H69,H69 - Picopascal pe kilometru
+H70,H70 - Picosecundă
+H71,H71 - Procente pe lună
+H72,H72 - Procent pe hectobar
+H73,H73 - Procente pe decaKelvin
+H74,H74 - Watt pe metru
+H75,H75 - Decapascal
+H76,H76 - Gram pe milimetru
+H77,H77 - Lățime modulară
+H79,H79 - Ecartament francez
+H80,H80 - Unitate de rack
+H81,H81 - Milimetri pe minut
+H82,H82 - Punct tipografic
+H83,H83 - Litru pe kilogram
+H84,H84 - Gram milimetru
+H85,H85 - Săptămână la puterea minus unu
+H87,H87 - Bucată
+H88,H88 - Megaohm kilometru
+H89,H89 - Procent pe ohm
+H90,H90 - Procent pe grad
+H91,H91 - Procent la zece mii
+H92,H92 - Procent la suta de mii
+H93,H93 - Procent la sută
+H94,H94 - Procent la mie
+H95,H95 - Procent per volt
+H96,H96 - Procent per bar
+H98,H98 - Procent pe inch
+H99,H99 - Procent pe metru
+HA,HA - Hank
+HBA,HBA - Hectobar
+HBX,HBX - Sute de cutii
+HC,HC - Set de o suta
+HDW,"HDW - Chintal, greutate uscată"
+HEA,HEA - Capete
+HGM,HGM - Hectogram
+HH,HH - O sută de metri cubi
+HIU,HIU - O sută de unități internaționale
+HKM,"HKM - Chintal, masă netă"
+HLT,HLT - Hectolitru
+HM,HM - Milă pe oră (milometru statuat)
+HMQ,HMQ - Milioane de metri cubi
+HMT,HMT - Hectometri
+HPA,HPA - Hectolitru de alcool pur
+HTZ,HTZ - Hertz
+HUR,HUR - Oră
+IA,IA - Inch pe livră
+IE,IE - Persoană
+INH,INH - Inch
+INK,INK - Centimetru pătrat
+INQ,INQ - Inch cub
+ISD,ISD - Grad internațional de zahăr
+IU,IU - Inch pe secundă
+IUG,IUG - Unitate internațională pe gram
+IV,IV - Centimetru pe secundă la pătrat
+J10,J10 - Procent pe milimetru
+J12,J12 - Per mille pe psi
+J13,J13 - Grad API
+J14,J14 - Grad Baume (scară de origine)
+J15,"J15 - Grad Baume (SUA, mai dens decât apa)"
+J16,"J16 - Grad Baume (SUA, mai ușor decât apa)"
+J17,J17 - Grad Balling
+J18,J18 - Grad Brix
+J19,J19 - Grad Fahrenheit oră metru pătrat pe BTU (termochimic)
+J2,J2 - Joule pe kilogram
+J20,J20 - Grad Fahrenheit per Kelvin
+J21,J21 - Grad Fahrenheit per bar
+J22,J22 - Grad Fahrenheit oră pătrată pe BTU (masă internațională)
+J23,J23 - Grad Fahrenheit pe orp
+J24,J24 - Grad Fahrenheit pe minut
+J25,J25 - Grad Fahrenheit pe secundă
+J26,J26 - Grad reciproc Fahrenheit
+J27,J27 - Grad Oechsle
+J28,J28 - Grad Rankine pe oră
+J29,J29 - Grad Rankine pe minut
+J30,J30 - Grad Rankine pe secundă
+J31,J31 - Grad Twaddell
+J32,J32 - MicroPoise
+J33,J33 - Microgram per kilogram
+J34,J34 - Microgram pe metru cub Kelvin
+J35,J35 - Microgram pe metru cub bar
+J36,J36 - Microlitru pe litru
+J38,J38 - Baud
+J39,J39 - BTU (medie)
+J40,J40 - BTU (măsură internațională) picior pe oră picior pătrat grad Fahrenheit
+J41,J41 - BTU (măsură internațională) inch pe oră picior pătrat grad Fahrenheit
+J42,J42 - BTU (măsură internațională) inch pe secundă picior pătrat grad Fahrenheit
+J43,J43 - BTU (tabel internațional) pe grad pe livra Fahrenheit
+J44,J44 - BTU (tabel internațional) pe minut
+J45,J45 - BTU (tabel internațional) pe secundă
+J46,J46 - BTU (termochimică) picior pe oră picior pătrat grad Fahrenheit
+J47,J47 - BTU (termochimică) pe oră
+J48,J48 - BTU (termochimică) inch pe oră picior pătrat grad Fahrenheit
+J49,J49 - BTU (termochimică) inch pe secundă picior pătrat grad Fahrenheit
+J50,J50 - BTU (termochimică) pe grad de lira Fahrenheit
+J51,J51 - BTU (termochimică) pe minut
+J52,J52 - BTU (termochimică) pe secundă
+J53,J53 - Coulomb metru pătrat per kilogram
+J54,J54 - Megabaud
+J55,J55 - Watt pe secundă
+J56,J56 - Bar pe bar
+J57,J57 - Baril (UK petrol)
+J58,J58 - Baril (UK Oil) pe minut
+J59,J59 - Baril (UK Oil) pe zi
+J60,J60 - Baril (UK petrol) pe oră
+J61,J61 - Baril (UK Oil) pe secundă
+J62,J62 - Baril (U.A. petrol) pe oră
+J63,J63 - Baril (U.A. petrol) pe secundă
+J64,J64 - Baniță (UK) pe zi
+J65,J65 - Baniță (UK) pe oră
+J66,J66 - Baniță (UK) pe minut
+J67,J67 - Baniță (UK) pe secundă
+J68,J68 - Baniță (SUA uscată) pe zi
+J69,J69 - Baniță (SUA uscată) pe oră
+J70,J70 - Bushel (US uscat) pe minut
+J71,J71 - Bushel (US uscat) pe secundă
+J72,J72 - Centinewton metru
+J73,J73 - Centipoise pe Kelvin
+J74,J74 - Centipoise pe bar
+J75,J75 - Calorie (medie)
+J76,J76 - Calorie (tabel internațional) pe gram grad Celsius
+J78,J78 - Calorie (termochimic) pe centimetru secundă grad Celsius
+J79,J79 - Calorie (termochimic) pe gram grad Celsius
+J81,J81 - Calorii (termochimice) pe minut
+J82,J82 - Calorii (termochimice) pe secundă
+J83,J83 - Clo
+J84,J84 - Centimetru pe secundă Kelvin
+J85,J85 - Centimetru pe bar secundă
+J87,J87 - Centimetru cub pe metru cub
+J90,J90 - Decimetru cub pe zi
+J91,J91 - Decimetru cub pe metru cub
+J92,J92 - Decimetru cub pe minut
+J93,J93 - Decimetru cub pe secundă
+J95,J95 - Uncie (lichid Marea Britanie) pe zi
+J96,J96 - Uncie (lichid Marea Britanie) pe oră
+J97,J97 - Uncie (lichid Marea Britanie) pe minut
+J98,J98 - Uncie (lichid Marea Britanie) pe secundă
+J99,J99 - Uncie (lichid american) pe zi
+JE,JE - Joule per Kelvin
+JK,JK - Megajoul pe kilogram
+JM,JM - Megajoul pe metru cub
+JNT,JNT - Bucăți îmbinare conductă
+JOU,JOU - Joule
+JPS,JPS - O suta de metri
+JWL,JWL - Carat
+K1,K1 - Kilowatt oră - putere activă
+K10,K10 - Uncie (lichid american) pe oră
+K11,K11 - Uncie (lichid american) pe minut
+K12,K12 - Uncie (lichid american) pe secundă
+K13,K13 - Picior pe grad Fahrenheit
+K14,K14 - Picior pe oră
+K15,K15 - Livra pas-forță pe oră
+K16,K16 - Livra pas-forță pe minut
+K17,K17 - Picior pe psi
+K18,K18 - Picior pe secundă grad Fahrenheit
+K19,K19 - Picior pe secundă psi
+K2,K2 - Amper kilovolt - putere reactivă
+K20,K20 - Picior cubic la puterea minus unu
+K21,K21 - Picior cubic pe grad Fahrenheit
+K22,K22 - Picior cubic pe zi
+K23,K23 - Picior cubic pe psi
+K26,K26 - Galon (UK) pe zi
+K27,K27 - Galon (UK) pe oră
+K28,K28 - Galon (UK) pe secundă
+K3,K3 - Kilovolt ampere reactiv ora
+K30,K30 - Galon (lichid SUA) pe secundă
+K31,K31 - Gram-forță pe centimetru pătrat
+K32,K32 - Gill (UK) pe zi
+K33,K33 - Gill (UK) pe oră
+K34,K34 - Gill (UK) pe minut
+K35,K35 - Gill (UK) pe secundă
+K36,K36 - Gill (SUA) pe zi
+K37,K37 - Gill (SUA) pe oră
+K38,K38 - Gill (SUA) pe minut
+K39,K39 - Gill (SUA) pe secundă
+K40,K40 - Accelerația standard în cădere liberă (g)
+K41,K41 - Cereale pe galon (SUA)
+K42,K42 - Cal putere (boiler)
+K43,K43 - Cal putere (electric)
+K45,K45 - Inch pe grad Fahrenheit
+K46,K46 - Inch pe psi
+K47,K47 - Inch pe secundă grad Fahrenheit
+K48,K48 - Inch pe secundă psi
+K49,K49 - Centimetru cub reciproc
+K50,K50 - Kilobaud
+K51,K51 - Kilocalorie (medie)
+K52,K52 - Kilocalorie (tabel internațional) pe oră grad Celsius
+K53,K53 - Kilocalorie (termochimic)
+K54,K54 - Kilocalorie (termochimică) pe minut
+K55,K55 - Kilocalorie (termochimică) pe secundă
+K58,K58 - Kilomol pe oră
+K59,K59 - Kilomol pe metru cub Kelvin
+K6,K6 - Kilolitrul
+K60,K60 - Kilomol pe metru cub bar
+K61,K61 - Kilomol pe minut
+K62,K62 - Litru pe litru
+K63,K63 - Litru reciproc
+K64,K64 - Livra (avoirdupois) pe grad Fahrenheit
+K65,K65 - Livra (avoirdupois) picior pătrat
+K66,K66 - Livra (avoirdupois) pe zi
+K67,K67 - Livra pe metru ora
+K68,K68 - Livra pe secundă picior
+K69,K69 - Livra (avoirdupois) per grad de picior cubic Fahrenheit
+K70,K70 - Livra (avoirdupois) per psi picior cub
+K71,K71 - Livra (avoirdupois) pe galon (UK)
+K73,K73 - Livra (avoirdupois) pe oră grad Fahrenheit
+K74,K74 - Livra (avoirdupois) pe oră psi
+K75,K75 - Livra (avoirdupois) per grad cub inch Fahrenheit
+K76,K76 - Livra (avoirdupois) per centimetru cub psi
+K77,K77 - Livra (avoirdupois) per psi
+K78,K78 - Livra (avoirdupois) pe minut
+K79,K79 - Livra (avoirdupois) pe minut grad Fahrenheit
+K80,K80 - Livra (avoirdupois) pe minut psi
+K81,K81 - Livra (avoirdupois) pe secundă
+K82,K82 - Livră (avoirdupois) pe gradul doi Fahrenheit
+K83,K83 - Livra (avoirdupois) pe secundă psi
+K84,K84 - Livra pe curte cubica
+K85,K85 - Livra-forță pe metru pătrat
+K86,K86 - Livra-forță pe grad pătrat inch Fahrenheit
+K87,K87 - PSI cubic inch pe secundă
+K88,K88 - Litru PSI pe secundă
+K89,K89 - PSI metru cub pe secundă
+K90,K90 - Picior cubic psi pe secundă
+K91,K91 - Livra-forță a doua pe metru pătrat
+K92,K92 - Livra-forță secundă pe centimetru pătrat
+K93,K93 - Psi la puterea minus unu
+K94,K94 - Quart (lichid UK) pe zi
+K95,K95 - Quart (lichid UK) pe oră
+K96,K96 - Quart (lichid UK) pe minut
+K97,K97 - Quart (lichid UK) pe secundă
+K98,K98 - Quart (lichid US) pe zi
+K99,K99 - Quart (lichid US) pe oră
+KA,KA - Disc
+KAT,KAT - Katal
+KB,KB - Kilocaracter
+KBA,KBA - Kilobar
+KCC,KCC - Kilogram de clorură de colină
+KDW,KDW - Kg greutate netă scursă
+KEL,KEL - Kelvin
+KGM,KGM - Kilogram
+KGS,KGS - Kilogram pe secundă
+KHY,KHY - Kilogram de peroxid de hidrogen
+KHZ,KHZ - Kilohertz
+KI,KI - Kilogram pe milimetru lățime
+KIC,"KIC - Kilogram, inclusiv recipient"
+KIP,"KIP - Kilogram, inclusiv ambalajul interior"
+KJ,KJ - Kilosegment
+KJO,KJO - Kilojoule
+KL,KL - Kilogram pe metru
+KLK,KLK - Procentul de substanta uscata lactica
+KLX,KLX - Kilolux
+KMA,KMA - Kilogram de metilamină
+KMH,KMH - Kilometru pe oră
+KMK,KMK - Kilometru pătrat
+KMQ,KMQ - Kilogram pe metru cub
+KMT,KMT - Kilometru
+KNI,KNI - Kilogram de azot
+KNM,KNM - Kilonewton pe metru pătrat
+KNS,KNS - Kilogram de substanță numită
+KNT,KNT - Nod
+KO,KO - Potasa caustica de miliechivalenta per gram de produs
+KPA,KPA - Kilopascal
+KPH,KPH - Kilogram de hidroxid de potasiu (potasă caustică)
+KPO,KPO - Kilogram de oxid de potasiu
+KPP,KPP - Kilogram de pentoxid de fosfor (anhidridă fosforică)
+KR,KR - Kiloroentgen
+KSD,KSD - Kilogram de substanță 90 % uscată
+KSH,KSH - Kilogram de hidroxid de sodiu (sodă caustică)
+KT,KT - Kit
+KTN,KTN - Kilotonă
+KUR,KUR - Kilogram de uraniu
+KVA,KVA - Kilovolt-amper
+KVR,KVR - Kilovar
+KVT,KVT - Kilovolt
+KW,KW - Kilogram pe milimetru
+KWH,KWH - Kilowatt oră
+KWN,KWN - Kilowatt oră per metru cub normalizat
+KWO,KWO - Kilogram de trioxid de tungsten
+KWS,KWS - Kilowatt oră pe metru cub standard
+KWT,KWT - Kilowatt
+KX,KX - Mililitru pe kilogram
+L10,L10 - Litru (lichid american) pe minut
+L11,L11 - Litru (lichid american) pe secundă
+L12,L12 - Metru pe secundă Kelvin
+L13,L13 - Metru pe secundă bar
+L14,L14 - Metru pătrat grad Celsius pe kilocalorie (tabel internațional)
+L15,L15 - Milipascal secundă pe Kelvin
+L16,L16 - Milipascal secundă pe bar
+L17,L17 - Miligram pe metru cub Kelvin
+L18,L18 - Miligram pe metru cub bar
+L19,L19 - Mililitru pe litru
+L2,L2 - Litru pe minut
+L20,L20 - Milimetri cubi reciproci
+L21,L21 - Milimetri cubi pe metru cub
+L23,L23 - Mol pe oră
+L24,L24 - Mol pe kilogram Kelvin
+L25,L25 - Mol pe kilogram bar
+L26,L26 - Mol pe litru Kelvin
+L27,L27 - Mol pe litru bara
+L28,L28 - Mol pe metru cub Kelvin
+L29,L29 - Mol pe metru cub bara
+L30,L30 - Mol pe minut
+L31,L31 - Miliroentgen echivalent kilocorp
+L32,L32 - Nanograme per kilogram
+L33,L33 - Uncie (avoirdupois) pe zi
+L34,L34 - Uncie (avoirdupois) pe oră
+L35,L35 - Uncie (avoirdupois) pe minut
+L36,L36 - Uncie (avoirdupois) pe secundă
+L37,L37 - Uncie (avoirdupois) per galon (UK)
+L38,L38 - Uncie (avoirdupois) pe galon (SUA)
+L39,L39 - Uncie (avoirdupois) per centimetru cub
+L40,L40 - Uncie (avoirdupois)-forță
+L41,L41 - Uncie (avoirdupois)-forță inch
+L42,L42 - Picosiemens pe metru
+L43,L43 - Peck (UK)
+L44,L44 - Peck (UK) pe zi
+L45,L45 - Peck (UK) pe oră
+L46,L46 - Peck (UK) pe minut
+L47,L47 - Peck (UK) pe secundă
+L48,L48 - Peck (SUA uscat) pe zi
+L49,L49 - Peck (SUA uscat) pe oră
+L50,L50 - Peck (US uscat) pe minut
+L51,L51 - Peck (US uscat) pe secundă
+L52,L52 - PSI pe psi
+L53,L53 - Halba (UK) pe zi
+L54,L54 - Halba (UK) pe oră
+L55,L55 - Halba (UK) pe minut
+L56,L56 - Halba (UK) pe secundă
+L57,L57 - Halba lichidă (SUA) pe zi
+L58,L58 - Halba lichidă (SUA) pe orĂ
+L59,L59 - Halba lichidă (SUA) pe minut
+L60,L60 - Halba lichidă (SUA) pe secundă
+L63,L63 - Slug pe zi
+L64,L64 - Slug pe secundă picior
+L65,L65 - Slug pe picior cub
+L66,L66 - Slug pe oră
+L67,L67 - Slug pe minut
+L68,L68 - Slug pe secundă
+L69,L69 - Tonă per Kelvin
+L70,L70 - Tonă per bar
+L71,L71 - Tonă pe zi
+L72,L72 - Tonă pe zi Kelvin
+L73,L73 - Tonă pe zi bar
+L74,L74 - Tonă pe oră Kelvin
+L75,L75 - Tonă pe oră bar
+L76,L76 - Tonă pe metru cub Kelvin
+L77,L77 - Tonă pe metru cub bar
+L78,L78 - Tonă pe minut
+L79,L79 - Tonă pe minut Kelvin
+L80,L80 - Tonă pe minut bar
+L81,L81 - Tonă pe secundă
+L82,L82 - Tonă pe secundă Kelvin
+L83,L83 - Tonă pe secundă bar
+L84,L84 - Ton (transport maritim în Marea Britanie)
+L85,L85 - O tona lunga pe zi
+L86,L86 - Ton (transport maritim american)
+L87,L87 - Ton scurt pe grad Fahrenheit
+L88,L88 - O tona scurta pe zi
+L89,L89 - Ton scurt pe oră grad Fahrenheit
+L90,L90 - O tona scurta pe oră psi
+L91,L91 - O tona scurta per psi
+L92,L92 - Tonă (Marea Britanie lunga) per yard cubic
+L93,L93 - Tonă (SUA) pe yard cubic
+L94,L94 - Forta tona (Scurta în SUA)
+L95,L95 - An comun
+L96,L96 - An sideral
+L98,L98 - Yard pe grad Fahrenheit
+L99,L99 - Yard per psi
+LA,LA - Livră pe centimetru cub
+LAC,LAC - Procentajul excesului de lactoză
+LBR,LBR - Livră
+LBT,LBT - Troy pound (SUA)
+LD,LD - Litru pe zi
+LEF,LEF - Frunză
+LF,LF - Picior liniar
+LH,LH - Ora travaliului
+LK,LK - Link
+LM,LM - Metru liniar
+LN,LN - Lungime
+LO,LO - Lot [unitatea de achiziții]
+LP,LP - Livră lichidă
+LPA,LPA - Litru de alcool pur
+LR,LR - Strat
+LS,LS - Sumă forfetară
+LTN,LTN - Tonă (Marea Britanie) sau tonă lungă (SUA)
+LTR,LTR - Litru
+LUB,"LUB - Tonă metrică, ulei lubrifiant"
+LUM,LUM - Lumen
+LUX,LUX - Lux
+LY,LY - Yard liniar
+M1,M1 - Miligram pe litru
+M10,M10 - Yard cubic reciproc
+M11,M11 - Yard cubic pe grad Fahrenheit
+M12,M12 - Yard cubic pe zi
+M13,M13 - Yard cubic pe oră
+M14,M14 - Yard cubic per psi
+M15,M15 - Yard cubic pe minut
+M16,M16 - Yard cubic pe secundă
+M17,M17 - Kilohertz metru
+M18,M18 - Gigahertz metru
+M19,M19 - Beaufort
+M20,M20 - Reciproc megaKelvin sau megaKelvin la puterea minus unu
+M21,M21 - Kilovolt reciproc-amper oră reciprocă
+M22,M22 - Mililitru pe minut de centimetru pătrat
+M23,M23 - Newton pe centimetru
+M24,M24 - Ohm kilometru
+M25,M25 - Procent pe grad Celsius
+M26,M26 - Gigaohm pe metru
+M27,M27 - Metru megahertz
+M29,M29 - Kilogram pe kilogram
+M30,M30 - Volt reciproc secundă amper reciproc
+M31,M31 - Kilogram pe kilometru
+M32,M32 - Pascal secundă pe litru
+M33,M33 - Millimol per litru
+M34,M34 - Newton metru pe metru pătrat
+M35,M35 - Milivolt - amper
+M36,M36 - Lună de 30 zile
+M37,M37 - Actual/360
+M38,M38 - Kilometru pe secundă la pătrat
+M39,M39 - Centimetru pe secundă la pătrat
+M4,M4 - Valoare monetară
+M40,M40 - Yard pe secundă la pătrat
+M41,M41 - Milimetri pe secundă la pătrat
+M42,M42 - Milă (milometru statuat) pe secundă la pătrat
+M43,M43 - Mil
+M44,M44 - Rotație
+M45,M45 - Grad [unitate de unghi] pe secundă la pătrat
+M46,M46 - Rotație pe minut
+M47,M47 - Mil circulară
+M48,M48 - Milă pătrată (bazată pe piciorul studiului american)
+M49,M49 - Lanț (bazat pe picior releveu SUA)
+M5,M5 - Microcurie
+M50,M50 - Furlong
+M51,M51 - Picior (releveu SUA)
+M52,M52 - Mile (bazat pe piciorul de sondaj american)
+M53,M53 - Metru pe pascal
+M55,M55 - Metru pe radiant
+M56,M56 - Se agita
+M57,M57 - Milă pe minut
+M58,M58 - Milă pe secundă
+M59,M59 - Metru pe secundă pascal
+M60,M60 - Metru pe oră
+M61,M61 - Inch pe an
+M62,M62 - Kilometru pe secundă
+M63,M63 - Inch pe minut
+M64,M64 - Yard pe secundă
+M65,M65 - Yard pe minut
+M66,M66 - Yard pe oră
+M67,M67 - Acre-picior (bazat pe piciorul de sondaj american)
+M68,M68 - Cordonul (128 ft3)
+M69,M69 - Mile cub (statutul Marii Britanii)
+M7,M7 - Micro-inch
+M70,"M70 - Ton, înregistrare"
+M71,M71 - Metru cub per pascal
+M72,M72 - Bel
+M73,M73 - Kilogram pe metru cub pascal
+M74,M74 - Kilogram per pascal
+M75,M75 - Kilometru-forță
+M76,M76 - Poundal
+M77,M77 - Kilogram metru pe secundă la pătrat
+M78,M78 - Iaz
+M79,M79 - Picior pătrat pe oră
+M80,M80 - Stokes per pascal
+M81,M81 - Centimetru pătrat pe secundă
+M82,M82 - Metru pătrat pe secundă pascal
+M83,M83 - Denier
+M84,M84 - Livră pe metru
+M85,"M85 - Ton, test de"
+M86,M86 - Pfund
+M87,M87 - Kilogram pe secundă pascal
+M88,M88 - Tonă pe lună
+M89,M89 - Tonă pe an
+M9,M9 - Milioane Btu per 1000 picior cub
+M90,M90 - Kilometru pe oră
+M91,M91 - Livră pe kilogram
+M92,M92 - Livră-forță picior
+M93,M93 - Newton metru pe radian
+M94,M94 - Kilogram de metru
+M95,M95 - Piciorul poundal
+M96,M96 - Livră inch
+M97,M97 - Dyne metru
+M98,M98 - Kilogram centimetru pe secundă
+M99,M99 - Gram centimetru pe secundă
+MAH,MAH - Megavolt amper reactiv oră
+MAL,MAL - Megalitre
+MAM,MAM - Megametre
+MAR,MAR - Megavar
+MAW,MAW - Megawatt
+MBE,MBE - O mie echivalent caramida standard
+MBF,MBF - O mie de picioare la bord
+MBR,MBR - Milibar
+MC,MC - Microgram
+MCU,MCU - Milicurie
+MD,MD - Tonă metrică uscată de aer
+MGM,MGM - Miligram
+MHZ,MHZ - Megahertz
+MIK,MIK - Milă pătrată (milometru statuat)
+MIL,MIL - Mii de persoane
+MIN,MIN - Minut [timp]
+MIO,MIO - Un milion
+MIU,MIU - Milioane de unitati internaționale
+MLD,MLD - Biliard
+MLT,MLT - Mililitru
+MMK,MMK - Milimetru pătrat
+MMQ,MMQ - Milimetri cubi
+MMT,MMT - Milimetri
+MND,"MND - Kilogram, greutate uscată"
+MON,MON - Lună
+MPA,MPA - Megapascal
+MQH,MQH - Metru cub pe oră
+MQS,MQS - Metru cub pe secundă
+MSK,MSK - Metru pe secundă la pătrat
+MTK,MTK - Metru pătrat
+MTQ,MTQ - Metru cub
+MTR,MTR - Metru
+MTS,MTS - Metru pe secundă
+MVA,MVA - Megavolt amper
+MWH,MWH - Megawatt oră (1000 kW.h)
+N1,N1 - Caloria stiloului injector (pen)
+N10,N10 - Livră picior pe secundă
+N11,N11 - Livră inch pe secundă
+N12,N12 - Pferdestaerke
+N13,N13 - Centimetru de mercur (0 grd C)
+N14,N14 - Centimetru de apa (4 grd C)
+N15,"N15 - Picior de apa (39,2 ›F)"
+N16,N16 - Centimetru de mercur (32 grd F)
+N17,N17 - Centimetru de mercur (60 grd F)
+N18,"N18 - Inci de apă (39,2 ›F)"
+N19,N19 - Inci de apă (60 ›F)
+N20,N20 - Kip pe inch pătrat
+N21,N21 - Poundal pe metru pătrat
+N22,N22 - Uncie (avoirdupois) pe centimetru pătrat
+N23,N23 - Metru convențional de apă
+N24,N24 - Gram pe milimetru pătrat
+N25,N25 - Livră pe metru pătrat
+N26,N26 - Poundal pe centimetru pătrat
+N27,N27 - Picior la a patra putere
+N28,N28 - Decimetru cub per kilogram
+N29,N29 - Picior cub pe kilogram
+N3,N3 - Punct de imprimare
+N30,N30 - Centimetru cub per kilogram
+N31,N31 - Kilonewton pe metru
+N32,N32 - Poundal pe inch
+N33,N33 - Livră-forță pe metru
+N34,N34 - Poundal-sedundă pe picior pătrat
+N35,N35 - Poise per pascal
+N36,N36 - Newton secundă pe metru pătrat
+N37,N37 - Kilogram pe metru de secundă
+N38,N38 - Kilogram pe metru minut
+N39,N39 - Kilogram pe metru de zi
+N40,N40 - Kilogram pe metru oră
+N41,N41 - Gram pe centimetru secundă
+N42,N42 - Poundal-secundă pe țol pătrat
+N43,N43 - Livră pe minut picior
+N44,N44 - Livră pe zi picior
+N45,N45 - Metru cub pe secundă pascal
+N46,N46 - Livră picior
+N47,N47 - Inch poundal
+N48,N48 - Watt pe centimetru pătrat
+N49,N49 - Watt pe inch pătrat
+N50,N50 - BTU (masură internațională) pe metru pătrat ora
+N51,N51 - BTU (termochimică) pe metru pătrat ora
+N52,N52 - BTU (termochimică) pe minut de metru pătrat
+N53,N53 - BTU (masură internațională) pe secundă metru pătrat
+N54,N54 - BTU (termochimică) pe secundă metru pătrat
+N55,N55 - BTU (masa internaționala) pe secundă pătrată
+N56,N56 - Calorie (termochimic) pe centimetru pătrat minut
+N57,N57 - Calorie (termochimic) pe centimetru pătrat secundă
+N58,N58 - BTU (masură internațională) pe picior cub
+N59,N59 - BTU (termochimică) pe picior cub
+N60,N60 - BTU (tabel internațional) pe grad Fahrenheit
+N61,N61 - BTU (termochimică) pe grad Fahrenheit
+N62,N62 - BTU (tabel internațional) pe grad Rankine
+N63,N63 - BTU (termochimică) pe grad Rankine
+N64,N64 - BTU (termochimică) pe lira Rankine grad
+N65,N65 - Kilocalorie (tabel internațional) pe gram Kelvin
+N66,N66 - BTU (39 grd F)
+N67,N67 - BTU (59 grd F)
+N68,N68 - BTU (60 grd F)
+N69,N69 - Calorii (20 grdC)
+N70,N70 - Quad (1015 BtuIT)
+N71,N71 - Term (CE)
+N72,N72 - Therm (SUA)
+N73,N73 - BTU (termochimică) per kilogram
+N74,N74 - BTU (masură internațională) pe oră grad de metru pătrat Fahrenheit
+N75,N75 - BTU (termochimică) pe oră grad de picior pătrat Fahrenheit
+N76,N76 - BTU (masură internațională) pe secundă grad de picior pătrat Fahrenheit
+N77,N77 - BTU (termochimică) pe secundă grad de picior pătrat Fahrenheit
+N78,N78 - Kilowatt pe metru pătrat Kelvin
+N79,N79 - Kelvin per pascal
+N80,N80 - Watt pe metru grad Celsius
+N81,N81 - Kilowatt pe metru Kelvin
+N82,N82 - Kilowatt pe metru grad Celsius
+N83,N83 - Metru pe grad celcius metru
+N84,N84 - Grad Fahrenheit oră per unitate termică britanică (tabel internațional)
+N85,N85 - Grad Fahrenheit oră per unitate termică britanică (termochimic)
+N86,N86 - Grad Fahrenheit secundă pe unitate termică britanică (tabel internațional)
+N87,N87 - Grad Fahrenheit secundă pe unitate termică britanică (termochimic)
+N88,N88 - Grad Fahrenheit oră metru pătrat per unitate termică britanică (masa internaționala) inch
+N89,N89 - Grad Fahrenheit oră metru pătrat per unitate termică britanică (termochimic) inch
+N90,N90 - Kilofarad
+N91,N91 - Joule reciproce
+N92,N92 - Picosiemens
+N93,N93 - Amperi per pascal
+N94,N94 - Franklin
+N95,N95 - Amper minut
+N96,N96 - Biot
+N97,N97 - Gilbert
+N98,N98 - Volt per pascal
+N99,N99 - Picovolt
+NA,NA - Miligram pe kilogram
+NAR,NAR - Număr de articole
+NCL,NCL - Număr de celule
+NEW,NEW - Newton
+NF,NF - Mesaj
+NIL,NIL - Nul
+NIU,NIU - Număr de unități internaționale
+NL,NL - Sarcina
+NM3,NM3 - Metru cub normalizat
+NMI,NMI - Milă marină
+NMP,NMP - Număr de ambalaje
+NPT,NPT - Număr de părți
+NT,NT - Tonă netă
+NU,NU - Newton metru
+NX,NX - Parte la o mie
+OA,OA - Panou
+ODE,ODE - Echivalent ODS
+ODG,ODG - Gram ODS
+ODK,ODK - Kilogram ODS
+ODM,ODM - Miligram ODS
+OHM,OHM - Ohm
+ON,ON - Uncie pe metru pătrat
+ONZ,ONZ - Uncie (avoirdupois)
+OPM,OPM - Oscilatii pe minut
+OT,OT - Ore suplimentare ora
+OZA,OZA - Uncie de lichid (SUA)
+OZI,OZI - Uncie de lichid (UK)
+P1,P1 - Procent
+P10,P10 - Coulomb pe metru
+P11,P11 - Kiloweber
+P12,P12 - Gama
+P13,P13 - Kilotesla
+P14,P14 - Joule pe secundă
+P15,P15 - Joule pe minut
+P16,P16 - Joule pe oră
+P17,P17 - Joule pe zi
+P18,P18 - Kilojoul pe secundă
+P19,P19 - Kilojoul pe minut
+P2,P2 - Livră pe picior
+P20,P20 - Kilojoul pe oră
+P21,P21 - Kilojoul pe zi
+P22,P22 - Nanoohm
+P23,P23 - Ohm circular-mil pe picior
+P24,P24 - Kilohenry
+P25,P25 - Lumen pe metru pătrat
+P26,P26 - ?Phot? ? ?Phot?
+P27,P27 - Licoare pentru picioare
+P28,P28 - Candelă pe centimetru pătrat
+P29,P29 - Footlambert
+P30,P30 - Lambert
+P31,P31 - Stilb
+P32,P32 - Candelă pe metru pătrat
+P33,P33 - Kilocandela
+P34,P34 - Millicandela
+P35,P35 - Hefner-Kerze
+P36,P36 - Candelă internațională
+P37,P37 - BTU (masură internațională) pe metru pătrat
+P38,P38 - BTU (termochimică) pe metru pătrat
+P39,P39 - Calorii (termochimice) pe centimetru pătrat
+P40,P40 - Langley
+P41,P41 - Decadă (logaritmică)
+P42,P42 - Pascal la pătrat secundă
+P43,P43 - Bel pe metru
+P44,P44 - Livră mol
+P45,P45 - Livră mol pe secundă
+P46,P46 - Livră mol pe minut
+P47,P47 - Kilomol pe kilogram
+P48,P48 - Livră mol pe kilogram
+P49,P49 - Newton metru pătrat pe amperi
+P5,P5 - Cinci pachete
+P50,P50 - Weber metru
+P51,P51 - Mol pe kilogram pascal
+P52,P52 - Mol pe metru cub pascal
+P53,P53 - Pol unitate de unitate
+P54,P54 - Milligray pe secundă
+P55,P55 - Micrograie pe secundă
+P56,P56 - Nanogray pe secundă
+P57,P57 - Gri pe minut
+P58,P58 - Milligray pe minut
+P59,P59 - Micrograie pe minut
+P60,P60 - Nanogray pe minut
+P61,P61 - Gri pe oră
+P62,P62 - Milligray pe oră
+P63,P63 - Micrograie pe oră
+P64,P64 - Nanogray pe oră
+P65,P65 - Sievert pe secundă
+P66,P66 - Milisievert pe secundă
+P67,P67 - Microsievert pe secundă
+P68,P68 - Nanosievert pe secundă
+P69,P69 - REM pe secundă
+P70,P70 - Sievert pe oră
+P71,P71 - Milisievert pe oră
+P72,P72 - Microsievert pe oră
+P73,P73 - Nanosievert pe oră
+P74,P74 - Sievert pe minut
+P75,P75 - Milisievert pe minut
+P76,P76 - Microsievert pe minut
+P77,P77 - Nanosievert pe minut
+P78,P78 - Centimetru pătrat reciproc
+P79,P79 - Patrat Pascal metru per kilogram
+P80,P80 - Milipascal pe metru
+P81,P81 - Kilopascal pe metru
+P82,P82 - Hectopascal per metru
+P83,P83 - Atmosferă standard pe metru
+P84,P84 - Atmosferă tehnică pe metru
+P85,P85 - Torr pe metru
+P86,P86 - PSI pe inch
+P87,P87 - Metru cub pe secundă metru pătrat
+P88,P88 - Rhe
+P89,P89 - Livră-forță picior pe inch
+P90,P90 - Livră-forță inch pe inch
+P91,P91 - Perm (0 ›C)
+P92,P92 - Perm (23 ›C)
+P93,P93 - Byte pe secundă
+P94,P94 - Kilobyte pe secundă
+P95,P95 - Megabyte pe secundă
+P96,P96 - Volt reciproc
+P97,P97 - Radian reciproc
+P98,P98 - Pascal la suma de putere a numerelor stoichiometrice
+P99,P99 - Mol pe metru de cubiv la suma de putere a numerelor stoechiometrice
+PAL,PAL - Pascal
+PD,PD - Pad
+PFL,PFL - Litru de proba
+PGL,PGL - Galon de probă
+PI,PI - Pas
+PLA,PLA - Grad Plato
+PO,PO - Livră pe centimetru de lungime
+PQ,PQ - Pagina pe inch
+PR,PR - Pereche
+PS,PS - Livră-forță pe centimetru pătrat
+PTD,PTD - Halba uscată (SUA)
+PTI,PTI - Halba (UK)
+PTL,PTL - Halba lichidă (SUA)
+PTN,PTN - Porțiune
+Q10,Q10 - Joule per tesla
+Q11,Q11 - Erlang
+Q12,Q12 - Octet
+Q13,Q13 - Octet pe secundă
+Q14,Q14 - Shannon
+Q15,Q15 - Hartley
+Q16,Q16 - Unitate naturală de informații
+Q17,Q17 - Shannon pe secundă
+Q18,Q18 - Hartley pe secundă
+Q19,Q19 - Unitate naturala de informatii pe secundă
+Q20,Q20 - Secundă pe kilogram
+Q21,Q21 - Metru pătrat Watt
+Q22,Q22 - Secundă pe radian metru cub
+Q23,Q23 - Weber la puterea minus unu
+Q24,Q24 - Centimetru reciproc
+Q25,Q25 - Dioptru
+Q26,Q26 - Una pe una
+Q27,Q27 - Newton metru pe metru
+Q28,Q28 - Kilogram pe metru pătrat pascal secundă
+Q29,Q29 - Microgram per hectograma
+Q30,Q30 - PH (potential de hidrogen)
+Q31,Q31 - Kilojoul pe gram
+Q32,Q32 - Femtolitre
+Q33,Q33 - Picolitre
+Q34,Q34 - Nanolitrul
+Q35,Q35 - Megawati pe minut
+Q36,Q36 - Metru pătrat pe metru cub
+Q37,Q37 - Metru cub standard pe zi
+Q38,Q38 - Metru cub standard pe oră
+Q39,Q39 - Metru cub normalizat pe zi
+Q40,Q40 - Metru cub normalizat pe oră
+Q41,Q41 - Joule per metru cub normalizat
+Q42,Q42 - Joule pe metru cub standard
+Q3,Q3 - Masă
+QA,QA - Pagina-facsimil
+QAN,QAN - Trimestru (de un an)
+QB,QB - Pagina-copie pe suport de hârtie
+QR,QR - Quire
+QTD,QTD - Litru uscat (SUA)
+QTI,QTI - Quart (UK)
+QTL,QTL - Litru lichid (SUA)
+QTR,QTR - Trimestru (Regatul Unit)
+R1,R1 - Pica
+R9,R9 - Mii de metri cubi
+RH,RH - Ora de functionare sau de functionare
+RM,RM - Ream
+ROM,ROM - Cameră
+RP,RP - Livră pe ream
+RPM,RPM - Rotații pe minut
+RPS,RPS - Rotații pe secundă
+RT,RT - Venituri de o mila
+S3,S3 - Picior pătrat pe secundă
+S4,S4 - Metru pătrat pe secundă
+SAN,SAN - Jumatate de an (6 luni)
+SCO,SCO - Punctaj
+SCR,SCR - Scrupula
+SEC,SEC - Secundă [unitate de timp]
+SET,SET - Set
+SG,SG - Segment
+SIE,SIE - Siemens
+SM3,SM3 - Metru cub standard
+SMI,SMI - Mile (milometru statuat)
+SQ,SQ - Patrat
+SQR,"SQR - Patrat, acoperisuri"
+SR,SR - Benzi
+STC,STC - Stick
+STI,STI - Stone (UK)
+STK,"STK - Stick, tigara"
+STL,STL - Litru standard (la 15 grd C)
+STN,STN - Tonă (SUA) sau tona scurtă (UK/SUA)
+STW,STW - Paie
+SW,SW - Skein
+SX,SX - Transport
+SYR,SYR - Seringa
+T0,T0 - Linie de telecomunicații în exploatare
+T3,T3 - O mie de bucăți
+TAH,TAH - Kiloampere oră (mii de amper ora)
+TAN,TAN - Număr total de acid
+TI,TI - O mie de centimetri pătrați
+TIC,"TIC - Tonă metrică, inclusiv recipient"
+TIP,"TIP - Tonă metrică, inclusiv ambalajul interior"
+TKM,TKM - Tonă kilometru
+TMS,"TMS - Kilogram de carne importată, mai puțin organe comestibile"
+TNE,TNE - Tonă (metrică)
+TP,TP - Zece pachete
+TPI,TPI - Dinți pe centimetru
+TPR,TPR - Zece perechi
+TQD,TQD - Mii de metri cubi pe zi
+TRL,TRL - Trilion (EUR)
+TST,TST - Zece set
+TTS,TTS - Zece mii de bete
+U1,U1 - Tratament
+U2,U2 - Comprimat
+UB,UB - Media liniei de telecomunicații în exploatare
+UC,UC - Port de telecomunicații
+VA,VA - Volt ? amper pe kilogram
+VLT,VLT - Volt
+VP,VP - Volumul procentual
+W2,W2 - Kg umed
+WA,WA - Watt pe kilogram
+WB,WB - Livră umedă
+WCD,WCD - Cordonul
+WE,WE - Tonă umedă
+WEB,WEB - Weber
+WEE,WEE - Săptămână
+WG,WG - Galon de vin
+WHR,WHR - Ora Watt
+WM,WM - Lună de lucru
+WSD,WSD - Standard
+WTT,WTT - Watt
+X1,X1 - Lantul lui Gunter
+YDK,YDK - Yard pătrat
+YDQ,YDQ - Yard cubic
+YRD,YRD - Yard
+Z11,Z11 - Container suspendat
+ZP,ZP - Pagina
+ZZ,ZZ - Unitate definită de comun acord
+X1A,"X1A - Tambur, oțel"
+X1B,"X1B - Tambur, aluminiu"
+X1D,"X1D - Tambur, placaj"
+X1F,"X1F - Container, flexibil"
+X1G,"X1G - Tambur, fibre"
+X1W,"X1W - Tambur, din lemn"
+X2C,"X2C - Butoi, din lemn"
+X3A,"X3A - Jerrican, oțel"
+X3H,"X3H - Jerrican, plastic"
+X43,"X43 - Sac, super vrac"
+X44,"X44 - Pungă, pungă de poligam"
+X4A,"X4A - Cutie, oțel"
+X4B,"X4B - Cutie, aluminiu"
+X4C,"X4C - Cutie, lemn natural"
+X4D,"X4D - Cutie, placaj"
+X4F,"X4F - Cutie, lemn reconstituit"
+X4G,"X4G - Cutie, panouri fibrolemnoase"
+X4H,"X4H - Cutie, plastic"
+X5H,"X5H - Pungă, țesută din plastic"
+X5L,"X5L - Sac, textil"
+X5M,"X5M - Sac, hârtie"
+X6H,"X6H - Ambalaj compozit, recipient din plastic"
+X6P,"X6P - Ambalaj compozit, recipient din sticlă"
+X7A,"X7A - Case, masina"
+X7B,"X7B - Carcasă, din lemn"
+X8A,"X8A - Palet, din lemn"
+X8B,"X8B - Ladă, din lemn"
+X8C,"X8C - Pachet, din lemn"
+XAA,"XAA - Recipient mare pentru vrac, din plastic rigid"
+XAB,"XAB - Recipient, fibră"
+XAC,"XAC - Recipient, hârtie"
+XAD,XAD - Recipient din lemn
+XAE,XAE - Aerosoli
+XAF,"XAF - Palet, modular, manșon 80x60 cm"
+XAG,"XAG - Palet, înfășurat în vrac"
+XAH,"XAH - Palet, 100cm x 110cm"
+XAI,XAI - Scoica de scoica
+XAJ,XAJ - Con de con
+XAL,XAL - Bilă
+XAM,"XAM - Fiola, neprotejată"
+XAP,"XAP - Fiola, protejată"
+XAT,XAT - Atomizor
+XAV,XAV - Capsulă
+XB4,XB4 - Centură
+XBA,XBA - Baril
+XBB,XBB - Bobină
+XBC,XBC - Bottlecrate/bottlerack
+XBD,XBD - Board
+XBE,XBE - Pachet
+XBF,"XBF - Balon, neprotejat"
+XBG,XBG - Sac
+XBH,XBH - Buchet
+XBI,XBI - Coș de gunoi
+XBJ,XBJ - Găleată
+XBK,XBK - Coș
+XBL,"XBL - Balot, comprimat"
+XBM,XBM - Bazin
+XBN,"XBN - Balot, necomprimat"
+XBO,"XBO - Sticlă, neprotejată, cilindrică"
+XBP,"XBP - Balon, protejat"
+XBQ,"XBQ - Flacon, protejat cilindric"
+XBR,XBR - Bar
+XBS,"XBS - Sticlă, neprotejată, cu bulbi"
+XBT,XBT - Șurub
+XBU,XBU - Cap la cap
+XBV,"XBV - Sticlă, protejată, cu bulbi"
+XBW,"XBW - Cutie, pentru lichide"
+XBX,XBX - Cutie
+XBY,"XBY - Masă, în pachet/bucata/truss"
+XBZ,"XBZ - Bare, în pachet/bucată/truss"
+XCA,"XCA - Cutie, dreptunghiulară"
+XCB,"XCB - Ladă, bere"
+XCC,XCC - Churn
+XCD,"XCD - Poate, cu mâner și gura de scurgere"
+XCE,XCE - Creel
+XCF,XCF - Cufăr
+XCG,XCG - Cușcă
+XCH,XCH - Piept
+XCI,XCI - Canistră
+XCJ,XCJ - Coșciug
+XCK,XCK - Butoiaș
+XCL,XCL - Bobină
+XCM,XCM - Card
+XCN,"XCN - Container, nespecificat altfel ca echipament de transport"
+XCO,"XCO - Carboy, neprotejat"
+XCP,"XCP - Carboy, protejat"
+XCQ,XCQ - Cartuș
+XCR,XCR - Ladă
+XCS,XCS - Cutie (case)
+XCT,XCT - Cutie de carton
+XCU,XCU - Cupă
+XCV,XCV - Copertă
+XCW,"XCW - Cușcă, rolă"
+XCX,"XCX - Can, cilindric"
+XCY,XCY - Cilindru
+XCZ,XCZ - Canvas
+XDA,"XDA - Cutie, strat multiplu, plastic"
+XDB,"XDB - Ladă, strat multiplu, din lemn"
+XDC,"XDC - Cutie, strat multiplu, carton"
+XDG,XDG - Cușcă (CHEP)
+XDH,"XDH - Box, CHEP, Eurobox"
+XDI,"XDI - Tambur, fier"
+XDJ,"XDJ - Demijohn, neprotejat"
+XDK,"XDK - Cutie, vrac, carton"
+XDL,"XDL - Cutie, vrac, din plastic"
+XDM,"XDM - Ladă, vrac, din lemn"
+XDN,XDN - Seringa dozatoare
+XDP,"XDP - Demijohn, protejat"
+XDR,XDR - Tambur
+XDS,"XDS - Tavă, un strat fără capac, plastic"
+XDT,"XDT - Tavă, un strat fără capac, din lemn"
+XDU,"XDU - Tavă, un strat fără capac, polistiren"
+XDV,"XDV - Tavă, un strat fără capac, carton"
+XDW,"XDW - Tavă, două straturi fără capac, plastic"
+XDX,"XDX - Tavă, două straturi fără capac, din lemn"
+XDY,"XDY - Tavă, două straturi fără capac, carton"
+XEC,"XEC - Pungă, plastic"
+XED,"XED - Caz, cu baza de paleti"
+XEE,"XEE - Carcasă, cu suport palet, din lemn"
+XEF,"XEF - Carcasă, cu suport palet, carton"
+XEG,"XEG - Carcasă, cu suport palet, plastic"
+XEH,"XEH - Carcasă, cu suport palet, metal"
+XEI,"XEI - Caz, izotermie"
+XEN,XEN - Plic
+XFB,XFB - FlexiBag
+XFC,"XFC - Ladă, fructe"
+XFD,"XFD - Ladă, înrămată"
+XFE,XFE - Flexitank
+XFI,XFI - Bradkin
+XFL,XFL - Balon
+XFO,XFO - Cufăr de picior
+XFP,XFP - Pachet de filme
+XFR,XFR - Cadru
+XFT,XFT - Furnizor de alimente
+XFW,"XFW - Cărucior, cu platformă"
+XFX,"XFX - Sac, recipient flexibil"
+XGB,"XGB - Sticla, gaz"
+XGI,XGI - Grinzi
+XGL,"XGL - Recipient, galon"
+XGR,"XGR - Recipient, sticlă"
+XGU,"XGU - Tavă, cu elemente plane stivuite orizontal"
+XGY,"XGY - Sac, gunny"
+XGZ,"XGZ - Grinzi, în pachet/bucata/truss"
+XHA,"XHA - Coș, cu mâner, plastic"
+XHB,"XHB - Coș, cu mâner, din lemn"
+XHC,"XHC - Coș, cu mâner, carton"
+XHG,XHG - Butoi hogshead
+XHN,XHN - Umeraş
+XHR,XHR - Coș nuiele
+XIA,"XIA - Pachet, afisaj, lemn"
+XIB,"XIB - Pachet, afisaj, carton"
+XIC,"XIC - Pachet, afisaj, plastic"
+XID,"XID - Pachet, afisaj, metal"
+XIE,"XIE - Pachet, arata"
+XIF,"XIF - Pachet, flux"
+XIG,"XIG - Pachet, hârtie învelită"
+XIH,"XIH - Tambur, plastic"
+XIK,"XIK - Pachet, carton, cu capace de prindere"
+XIL,"XIL - Tavă rigidă, cu capac stivuit (CEN TS 14482:2002)"
+XIN,XIN - Lingou
+XIZ,"XIZ - Lingouri, în pachet/bucata/truss"
+XJB,"XJB - Sac, jumbo"
+XJC,"XJC - Jerrican, dreptunghiular"
+XJG,XJG - Ulcior
+XJR,XJR - Borcan
+XJT,XJT - Jutebag
+XJY,"XJY - Jerrican, cilindric"
+XKG,XKG - Butoi de bere
+XKI,XKI - Kit
+XLE,XLE - Bagaj
+XLG,XLG - Jurnal
+XLT,XLT - Lot
+XLU,XLU - Lug
+XLV,XLV - Liftvan
+XLZ,"XLZ - Bușteni, în pachet/truss"
+XMA,"XMA - Ladă, metal"
+XMB,"XMB - Sac, se înmulteste?"
+XMC,"XMC - Ladă, lapte"
+XME,"XME - Recipient, din metal"
+XMR,"XMR - Recipient, din metal"
+XMS,"XMS - Sack, cu mai multe pereti"
+XMT,XMT - Mat
+XMW,"XMW - Recipient, înfășurat din plastic"
+XMX,XMX - Cutie de chibrituri
+XNA,XNA - Nedisponibil
+XNE,XNE - Despachetat sau neambalat
+XNF,"XNF - Despachetat sau neambalat, o singură unitate"
+XNG,"XNG - Despachetate sau neambalate, mai multe unități"
+XNS,XNS - Cuib
+XNT,XNT - Plasă
+XNU,"XNU - Plasă, tub, plastic"
+XNV,"XNV - Net, tub, textile"
+XOA,"XOA - Palet, CHEP 40 cm x 60 cm"
+XOB,"XOB - Palet, CHEP 80 cm x 120 cm"
+XOC,"XOC - Palet, CHEP 100 cm x 120 cm"
+XOD,"XOD - Palet, AS 4068-1993"
+XOE,"XOE - Palet, ISO T11"
+XOF,"XOF - Platformă, greutate sau dimensiune nespecificată"
+XOK,XOK - Bloc
+XOT,XOT - Octabina
+XOU,"XOU - Recipient, exterior"
+XP2,XP2 - Pan
+XPA,XPA - Pachet
+XPB,"XPB - Palet, cutie combinată cu cutie deschisă și palet"
+XPC,XPC - Parcela
+XPD,"XPD - Palet, modular, manșon 80x100 cm"
+XPE,"XPE - Palet, modular, manșon 80x120 cm"
+XPF,XPF - Stilou injector (pen)
+XPG,XPG - Placă
+XPH,XPH - Ulcior
+XPI,XPI - Țeavă
+XPJ,XPJ - Punnet
+XPK,XPK - Pachet
+XPL,XPL - Găleată
+XPN,XPN - Scândură
+XPO,XPO - Husă
+XPR,"XPR - Recipient, din plastic"
+XPT,XPT - Oala
+XPU,XPU - Tavă
+XPV,"XPV - Țevi, în pachet/bucata/truss"
+XPX,XPX - Palet
+XPY,"XPY - Plăci, în pachet/bucata/truss"
+XPZ,"XPZ - Scânduri, în pachet/bucată/truss"
+XQA,"XQA - Tambur, otel, cap nedetașabil"
+XQB,"XQB - Tambur, oțel, cap detașabil"
+XQC,"XQC - Tambur, din aluminiu, cap nedetașabil"
+XQD,"XQD - Tambur, aluminiu, cap detașabil"
+XQF,"XQF - Tambur, din plastic, cap nedetașabil"
+XQG,"XQG - Tambur, plastic, cap detașabil"
+XQH,"XQH - Butoi lemn, tip cep"
+XQJ,"XQJ - Butoi lemn, cap detașabil"
+XQK,"XQK - Jerican, otel, cap nedetașabil"
+XQL,"XQL - Jerrican, otel, cap detasabil"
+XQM,"XQM - Cap de plastic, nedetașabil"
+XQN,"XQN - Jerrican, plastic, cap detasabil"
+XQP,"XQP - Cutie, lemn, lemn natural, obișnuit"
+XQQ,"XQQ - Cutie, lemn, lemn natural, cu pereți rezistenti la cernere"
+XQR,"XQR - Cutie, plastic, extins"
+XQS,"XQS - Cutie, plastic, solid"
+XRD,XRD - Tijă
+XRG,XRG - Inel
+XRJ,"XRJ - Rack, umeras de îmbrăcăminte"
+XRK,XRK - Rack
+XRL,XRL - Rolă
+XRO,XRO - Rolă
+XRT,XRT - ReDNet
+XRZ,"XRZ - Tije, în pachet/bucata/truss"
+XSA,XSA - Sack
+XSB,XSB - Lespede
+XSC,"XSC - Ladă, superficială"
+XSD,XSD - Ax
+XSE,XSE - Pieptul marii
+XSH,XSH - Plic
+XSI,XSI - Derapeaza
+XSK,"XSK - Carcasă, cutie, cadru"
+XSL,XSL - Foaia de alunecare
+XSM,XSM - Tablă de metal
+XSO,XSO - Bobină
+XSP,XSP - Folie de plastic
+XSS,"XSS - Caz, din otel"
+XST,XST - Foaia de hartie
+XSU,XSU - Valiză
+XSV,"XSV - Plic, otel"
+XSW,XSW - Infoliată
+XSY,XSY - Mânecă
+XSZ,"XSZ - Foi, în pachet/bucată/truss"
+XT1,XT1 - Comprimat
+XTB,XTB - Cadă
+XTC,XTC - Piept de ceai
+XTD,"XTD - Tub, pliabil"
+XTE,XTE - Pneu
+XTG,"XTG - Recipient pentru cisterna, generic"
+XTI,XTI - Cravata
+XTK,"XTK - Rezervor, dreptunghiular"
+XTL,"XTL - Cadă, cu capac"
+XTN,XTN - Staniu
+XTO,XTO - Tun
+XTR,XTR - Trunchi
+XTS,XTS - Truss
+XTT,"XTT - Sac, tote"
+XTU,XTU - Tub
+XTV,"XTV - Tub, cu duză"
+XTW,"XTW - Palet, triwall"
+XTY,"XTY - Cisternă, cilindrică"
+XTZ,"XTZ - Tuburi, în pachet/bucată/truss"
+XUC,XUC - Neascutita
+XUN,XUN - Unitate
+XVA,XVA - VAT
+XVG,"XVG - Vrac, gaz (la 1031 mbar și 15 grdC)"
+XVI,XVI - Flacon
+XVK,XVK - Vanpack
+XVL,"XVL - Vrac, lichid"
+XVO,"XVO - Vrac, solide, particule mari"
+XVP,XVP - Ambalaj vidat
+XVQ,"XVQ - Vrac, gaz lichefiat (la temp./presiune anormală)"
+XVN,XVN - Vehicul
+XVR,"XVR - Particule groase, solide, granulare"
+XVS,"XVS - Vrac, deșeuri metalice"
+XVY,"XVY - Vrac, solide, particule fine (pulberi)"
+XWA,XWA - Recipient vrac
+XWB,XWB - Biberonul de Wickerbottle
+XWC,"XWC - Recipient vrac, oțel"
+XWD,"XWD - Recipient vrac, aluminiu"
+XWF,"XWF - Recipient vrac, din metal"
+XWG,"XWG - Recipient vrac, din oțel, presurizat > 10 kpa"
+XWH,"XWH - Recipient vrac, din aluminiu, presurizat > 10 kpa"
+XWJ,"XWJ - Recipient vrac, metal, presurizat 10 kpa"
+XWK,"XWK - Recipient vrac, din oțel, lichide"
+XWL,"XWL - Recipient vrac, aluminiu, lichide"
+XWM,"XWM - Recipient vrac, metalic, lichide"
+XWN,"XWN - Recipient vrac, plastic țesut, fără acoperire/căptușeală"
+XWP,"XWP - Recipient vrac, plastic țesut, acoperit"
+XWQ,"XWQ - Recipient vrac, plastic țesut, căptușit"
+XWR,"XWR - Recipient vrac, plastic țesut, acoperit/căptușit"
+XWS,"XWS - Recipient vrac, pelicula din plastic"
+XWT,"XWT - Recipient vrac, textil, acoperit/căptușit"
+XWU,"XWU - Recipient vrac, din lemn natural, cu sigiliu interior"
+XWV,"XWV - Recipient vrac, textil, acoperit"
+XWW,"XWW - Recipient vrac, textil, căptușit"
+XWX,"XWX - Recipient vrac, textil, acoperite și căptușit"
+XWY,"XWY - Recipient vrac, placaj, căptușit"
+XWZ,"XWZ - Recipient vrac, lemn reconstituit, căptușit"
+XXA,"XXA - Pungă, plastic țesut, fără strat interior/căptușeală"
+XXB,"XXB - Sac, plastic țesut, dovada cernerii"
+XXC,"XXC - Pungă, plastic țesut, rezistentă la apă"
+XXD,"XXD - Pungă, folie de plastic"
+XXF,"XXF - Sac, textil, fără strat interior"
+XXG,"XXG - Sac, textil, probă de cernere"
+XXH,"XXH - Sac, textil, rezistent la apă"
+XXJ,"XXJ - Pungă, hârtie, multi-perete"
+XXK,"XXK - Pungă, hârtie, multi-perete, rezistente la apă"
+XYA,"XYA - Ambalaj compozit, recipient din plastic în tambur de oțel"
+XYB,"XYB - Ambalaj compozit, recipient din plastic în cutie de oțel"
+XYC,"XYC - Ambalaj compozit, recipient din plastic în tambur de aluminiu"
+XYD,"XYD - Ambalaj compozit, recipient din plastic în ladă de aluminiu"
+XYF,"XYF - Ambalaj compozit, recipient din plastic în cutie de lemn"
+XYG,"XYG - Ambalaj compozit, recipient din plastic în tambur din placaj"
+XYH,"XYH - Ambalaj compozit, recipient din plastic în cutie din placaj"
+XYJ,"XYJ - Ambalaj compozit, recipient din plastic în tambur din fibre"
+XYK,"XYK - Ambalaj compozit, recipient din plastic în cutie pentru panouri fibrolemn"
+XYL,"XYL - Ambalaj compozit, recipient din plastic în tambur de plastic"
+XYM,"XYM - Ambalaj compozit, recipient din plastic în cutie din plastic solid"
+XYN,"XYN - Ambalaj compozit, recipient din sticlă în tambur de oțel"
+XYP,"XYP - Ambalaj compozit, recipient din sticlă în cutie de otel"
+XYQ,"XYQ - Ambalaj compozit, recipient din sticlă în tambur de aluminiu"
+XYR,"XYR - Ambalaj compozit, recipient din sticlă în ladă de aluminiu"
+XYS,"XYS - Ambalaj compozit, recipient din sticlă în cutie de lemn"
+XYT,"XYT - Ambalaj compozit, recipient din sticlă în tambur din placaj"
+XYV,"XYV - Ambalaj compozit, recipient din sticlă în coș de răchită"
+XYW,"XYW - Ambalaj compozit, recipient din sticlă în tambur din fibră"
+XYX,"XYX - Ambalaj compozit, recipient din sticlă în cutie pentru panouri fibrolemn"
+XYY,"XYY - Ambalaj compozit, recipient din sticlă în ambalaj din plastic expandabil"
+XYZ,"XYZ - Ambalaj compozit, recipient din sticlă în ambalaj din plastic solid"
+XZA,"XZA - Recipient vrac, hârtie, multi-perete"
+XZB,XZB - Sac mare
+XZC,"XZC - Recipient vrac, hârtie, multi-perete, rezistent la apă"
+XZD,"XZD - Recipient vrac, plastic rigid, cu echipamente structurale, solide"
+XZF,"XZF - Recipient vrac, plastic rigid, de sine statator, solide"
+XZG,"XZG - Recipient vrac, plastic rigid, cu echipament structural, presurizat"
+XZH,"XZH - Recipient vrac, plastic rigid, de sine statator, presurizat"
+XZJ,"XZJ - Recipient vrac, plastic rigid, cu echipamente structurale, lichide"
+XZK,"XZK - Recipient vrac, plastic rigid, de sine statator, lichide"
+XZL,"XZL - Recipient vrac, compozit, plastic rigid, solide"
+XZM,"XZM - Recipient vrac, compozit, plastic flexibil, solide"
+XZN,"XZN - Recipient vrac, compozit, plastic rigid, presurizat"
+XZP,"XZP - Recipient vrac, compozit, plastic flexibil, presurizat"
+XZQ,"XZQ - Recipient vrac, compozit, plastic rigid, lichide"
+XZR,"XZR - Recipient vrac, compozit, plastic flexibil, lichide"
+XZS,"XZS - Recipient vrac, compozit"
+XZT,"XZT - Recipient vrac, panouri fibrolemnoase"
+XZU,"XZU - Recipient vrac, flexibil"
+XZV,"XZV - Recipient vrac, din metal, altele decât oțelul"
+XZW,"XZW - Recipient vrac, lemn natural"
+XZX,"XZX - Recipient vrac, placaj"
+XZY,"XZY - Recipient vrac, lemn reconstituit"
+XZZ,XZZ - Unitate definită de comun acord
+B30,B30 - Gibit
+DBM,DBM - Decibel-miliwați
+DBW,DBW - Decibel Watt
+FNU,FNU - Unitate nefelometrică de formazină
+HAD,HAD - Bucată zi
+HMO,HMO - Bucată lună
+HWE,HWE - Bucată săptămână
+KWY,KWY - kilowați an
+MKD,MKD - Zi metru pătrat
+MKM,MKM - Lună metru pătrat
+MKW,MKW - Săptămâna metru pătrat
+MNJ,MNJ - Mega Joule pe metru cub normalizat
+MQD,MQD - Zi metru cub
+MQM,MQM - Luna metru cub
+MQW,MQW - Săptămâna metru cub
+MRD,MRD - Zi metru
+MRM,MRM - Lună metru
+MRW,MRW - Săptămână metru
+MTZ,MTZ - milihertz
+NTU,NTU - Unitatea de turbiditate nefelometrică
+Z9,Z9 - nanomol
+XO1,XO1 - Cușcă pe două fețe pe roți cu curea de fixare
+XO2,XO2 - Cărucior
+XO3,XO3 - Palet unic ISO 0 - 1/2 EURO Palet
+XO4,XO4 - Palet unic ISO 1 - 1/1 EURO Palet
+XO5,XO5 - Palet unic ISO 2 - 2/1 EURO Palet
+XO6,XO6 - Palet cu dimensiuni exceptionale
+XO7,XO7 - Palet din lemn 40 cm x 80 cm
+XO8,XO8 - Palet plastic SRS 60 cm x 80 cm
+XO9,XO9 - Palet plastic SRS 80 cm x 120 cm
+XOG,XOG - Palet ISO 0 - 1/2 EURO Palet
+XOH,XOH - Palet ISO 1 - 1/1 EURO Palet
+XOI,XOI - Palet ISO 2 – 2/1 EURO Palet
+XOJ,XOJ - Palet 1/4 EURO
+XOL,XOL - Palet 1/8 EURO
+XOM,XOM - Palet sintetic ISO 1
+XON,XON - Palet sintetic ISO 2
+XOP,XOP - Palet angro
+XOQ,XOQ - Palet 80 X 100 cm
+XOR,XOR -
+XOS,XOS - Palet unic
+XOV,XOV - Palet returnabil
+XOW,"XOW - Geanta mare, dimensiunea paletului"
+XOX,XOX - Un palet pe roți cu margine ridicată (81 x 67 x 135)
+XOY,XOY - Palet pe roți cu margine ridicată (81 x 72 x 135)
+XOZ,XOZ - Palet cu roți cu jantă ridicată ( 81 x 60 x 16)
+XP1,XP1 - Palet CHEP 60 cm x 80 cm
+XP3,XP3 - Palet LPR 60 cm x 80 cm
+XP4,XP4 - Palet LPR 80 cm x 120 cm
+XSX,XSX - Set
