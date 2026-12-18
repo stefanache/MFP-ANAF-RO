@@ -1,7 +1,7 @@
 Extractie date din URL-ul **ANAF**-ului: [completarea online a eFacturii](https://www.anaf.ro/CompletareFactura/faces/factura/informatiigenerale.xhtml)
 
-Extractia a fost procesata/facuta/extrasa initial in fisierul [anaf_e-factura_tabel.md](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data//anaf_e-factura_tabel.md)
-si apoi au fost scoase in afara acestuia toate [nomenclatoarele](https://github.com/stefanache/MFP-ANAF-RO/tree/main/Nomenclatoare).
+Extractia a fost procesata/facuta/extrasa initial in fisierul [anaf_e-factura_tabel.md](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md)
+si ulterior/apoi au fost extrase/scoase in afara acestuia,... toate [nomenclatoarele](https://github.com/stefanache/MFP-ANAF-RO/tree/main/Nomenclatoare) utilizate/prezentate in ultime 2 coloane ale acestuia.
 
 Intreaga operatiune a fost posibila gratie **OpenCode** si a modelului sau **BIG Pickle**(mii de multumiri pt aceasta incercare/trial!!!)
 
