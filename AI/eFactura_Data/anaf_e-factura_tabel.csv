@@ -94,8 +94,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu,Fel-Camp,Denumire-Camp,Nomencla
 92,C,BG-26,PR,BG-26,BG-26,-,sectiune/grup,Perioada de facturare a liniei,
 93,C,BG-31,PR,BG-31,BG-31,-,sectiune/grup,Informații privind articolul,
 94,C,BG-32,PR,BG-32,BG-32,-,tabel,Atributele articolului,
-95,S,TVA,Detalierea TVA,-,-,-,tabel: Codul categoriei de TVA (BT-118)	Cota categoriei de TVA (BT-119)	Baza de calcul pentru categoria de TVA (BT-116)	Valoarea TVA pentru fiecare categorie de TVA (BT-117)	Motivul scutirii de TVA (BT-120)	Codul motivului scutirii de TVA (BT-121)
-,-,
+95,S,TVA,Detalierea TVA,-,-,-,tabel: Codul categoriei de TVA (BT-118)	Cota categoriei de TVA (BT-119)	Baza de calcul pentru categoria de TVA (BT-116)	Valoarea TVA pentru fiecare categorie de TVA (BT-117)	Motivul scutirii de TVA (BT-120)	Codul motivului scutirii de TVA (BT-121),-,
 96,C,,TVA,-,BT-118,-,input/text,Codul categoriei de TVA,
 97,C,,TVA,-,BT-119,-,input/text,Cota categoriei de TVA,
 98,C,,TVA,-,BT-116,-,input/text,Baza de calcul pentru categoria de TVA,
