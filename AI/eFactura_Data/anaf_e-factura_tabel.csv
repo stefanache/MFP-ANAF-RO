@@ -78,7 +78,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 76,C,,CP,BG-9,BT-56,-,input/text,Numele persoanei / Denumirea,
 77,C,,CP,BG-9,BT-57,-,input/text,Numărul de telefon,
 78,C,,CP,BG-9,BT-58,-,input/text,E-mail,
-79,S,PR,Produse,-,-,tabel:,<SECTIUNE>,-,
+79,S,PR,Produse,-,-,<***> tabel:,<SECTIUNE>,-,
 80,C,,PR,-,BT-153,***,input/text,Numele articolului,
 81,C,,PR,-,BT-129,***,input/text,Cantitatea facturată,
 82,C,,PR,-,BT-130,***,- select -,Unitatea de măsură,nomen_unitati_masura.csv
