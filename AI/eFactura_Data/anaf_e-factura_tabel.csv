@@ -130,9 +130,9 @@ nr.crt,Collapsable,TAB/Collapsable-Parent(sup): SECTIUNE#nr.ord> / nr.crt.,SECTI
 128,,#122,C,,TT,BG-21,BT-104,-,input/text,Motivul taxei suplimentare la nivelul documentului,
 129,,#122,C,,TT,BG-21,BT-105,-,- select -,Codul motivului taxei suplimentare la nivelul documentului,nomen_motive_taxe_suplimentare.csv
 130,Documente justificative suplimentare(BG-24),S#7,S#7,GN,Generare Factura,-,-,<->,<SECTIUNE>,-,
-131,,#130,G,BG-24,GN,BG-24,BG-24,(-),<Grup>,Documente justificative suplimentare,
+131,,#130,G,BG-24,GN,BG-24,BG-24,(-) / tabel,<Grup>,Documente justificative suplimentare,
 132,,#130,C,,GN,BG-24,BT-122,-,input/text,Referinţa documentului justificativ,
 133,,#130,C,,GN,BG-24,BT-123,-,input/text,Descrierea documentului justificativ,
 134,,#130,C,,GN,BG-24,BT-124,-,input/text,Localizarea documentului extern,
-135,,,C,BG-1,GN,BG-1,BG-1,(-),<Grup>,Comentarii în factură,
-136,,,C,,GN,BG-1,BT-22,-,input/text,Nr crt. element nou - nesalvat - se salveaza dupa completare Comentariu in factură (BT-22) Elimină comentariu Aveţi 0 comentarii in BG-1 + Adaug,
+135,Comentarii în factură(BG-1),S#7,C,BG-1,GN,BG-1,BG-1,(-) / tabel,<Grup>,Comentarii în factură,
+136,,#135,C,,GN,BG-1,BT-22,-,input/text,Nr crt. element nou - nesalvat - se salveaza dupa completare Comentariu in factură (BT-22) Elimină comentariu Aveţi 0 comentarii in BG-1 + Adaug,
