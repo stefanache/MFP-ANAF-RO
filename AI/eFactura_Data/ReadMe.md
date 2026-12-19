@@ -11,14 +11,14 @@ Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate)
 
 [***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) 
 
-a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***:
+a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
 
 - **S**=**SECTIUNE**(termen introdus de *mine* pt TAB-urile facturii),
 - **G**=**Grup** din ***SECTIUNE***
 - **C**=**camp** din ***SECTIUNE*** si eventual/optional din... ***Grup***
   <br/>(a se vedea spre exemplu *sectiunea* "Informatii Generale(**I-G**)" care nu opereaza cu notiunea de... *Grup* - neavand ***Grup***uri in componenta acesteia!).
 
-b) despre semnificatia coloanei denumite ***camp: Obligatoriu/OBS***:
+b) despre semnificatia coloanei denumite ***camp: Obligatoriu/OBS***
 
 - <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**)
 - ***OBS***: Avem urmatoarele **2** posibilitati/alternative de livrare a datelor(din cadrul sectiunilor/grupurilor sau campurilor) si de observabilitate a acestora...
