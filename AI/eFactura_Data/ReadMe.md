@@ -9,6 +9,8 @@ Nu in ultimul rand si in mod special ... Multumim de asemenea echipei **ANAF**, 
 
 Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate), fisierul care a fost genereta si care a devenit principal(care este si asociat acestor [**nomenclatoare**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/nomenclatoare)) este [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)
 
+***Legenda***: **S**=Sectiune(termen introdus de *mine* pt TAB-urile facturii),**C**=Camp in sectiune,<b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/MUST)
+
 Folositi acest [Github](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)-repository, tab-ul [*CODE*](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) pt a vedea ca exista si o ultima coloana denumita sugestiv **Nomenclator**,
 <br/>care este referinta catre fisierul-nomenclator asociat randului respectiv
 <br/>(si pe care il gasiti daca exista referinta catre un nomenclator/deci daca este cazul...in subdirectorul nomenclatoare).
