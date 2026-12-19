@@ -101,7 +101,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu/OBS:tabel,Fel-Camp,Denumire-Cam
 99,C,,TVA,-,BT-117,-,input/text,Valoarea TVA pentru fiecare categorie de TVA,
 100,C,,TVA,-,BT-120,-,input/text,Motivul scutirii de TVA,
 101,C,,TVA,-,BT-121,-,input/text,Codul motivului scutirii de TVA,
-102,S,TT,Totalurile Documentului,-,-,-SECTIUNE-,,-,
+102,S,TT,Totalurile Documentului,-,-,-,-SECTIUNE-,-,
 103,C,BG-22,TT,BG-22,BG-22,-,-Grup-,Totalurile documentului,
 104,C,,TT,-,BT-106,***,input/text,Suma valorilor nete ale liniilor facturii,
 105,C,,TT,-,BT-107,***,input/text,Suma deducerilor la nivelul documentului,
@@ -129,7 +129,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu/OBS:tabel,Fel-Camp,Denumire-Cam
 127,C,,TT,-,BT-103,-,input/text,Cota de TVA pentru taxe suplimentare la nivelul documentului,
 128,C,,TT,-,BT-104,-,input/text,Motivul taxei suplimentare la nivelul documentului,
 129,C,,TT,-,BT-105,-,- select -,Codul motivului taxei suplimentare la nivelul documentului,nomen_motive_taxe_suplimentare.csv
-130,S,GN,Generare Factura,-,-,-SECTIUNE-,,-,
+130,S,GN,Generare Factura,-,-,-,-SECTIUNE-,-,
 131,C,BG-24,GN,BG-24,BG-24,-,-Grup-,Documente justificative suplimentare,
 132,C,,GN,-,BT-122,-,input/text,Referinţa documentului justificativ,
 133,C,,GN,-,BT-123,-,input/text,Descrierea documentului justificativ,
