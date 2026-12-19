@@ -78,14 +78,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu,Fel-Camp,Denumire-Camp,Nomencla
 76,C,,CP,-,BT-56,-,input/text,Numele persoanei / Denumirea,
 77,C,,CP,-,BT-57,-,input/text,Numărul de telefon,
 78,C,,CP,-,BT-58,-,input/text,E-mail,
-79,S,PR,Produse,-,-,-,tabel: 
-Numele articolului (BT-153)	
-Cantitatea facturată (BT-129)	
-Unitatea de masură (BT-130)	
-Prețul net (BT-146)	
-Valoarea netă (BT-131)	
-Categoria de TVA (BT-151)	
-Cota TVA (BT-152),-,
+79,S,PR,Produse,-,-,-,tabel:Numele articolului (BT-153)|Cantitatea facturată (BT-129)|Unitatea de masură (BT-130)|Prețul net (BT-146)|Valoarea netă (BT-131)|Categoria de TVA (BT-151)|Cota TVA (BT-152),-,
 80,C,,PR,-,BT-153,***,input/text,Numele articolului,
 81,C,,PR,-,BT-129,***,input/text,Cantitatea facturată,
 82,C,,PR,-,BT-130,***,- select -,Unitatea de măsură,nomen_unitati_masura.csv
@@ -101,13 +94,7 @@ Cota TVA (BT-152),-,
 92,C,BG-26,PR,BG-26,BG-26,-,sectiune/grup,Perioada de facturare a liniei,
 93,C,BG-31,PR,BG-31,BG-31,-,sectiune/grup,Informații privind articolul,
 94,C,BG-32,PR,BG-32,BG-32,-,tabel,Atributele articolului,
-95,S,TVA,Detalierea TVA,-,-,-,tabel: 
-Codul categoriei de TVA (BT-118)	
-Cota categoriei de TVA (BT-119)	
-Baza de calcul pentru categoria de TVA (BT-116)	
-Valoarea TVA pentru fiecare categorie de TVA (BT-117)	
-Motivul scutirii de TVA (BT-120)	
-Codul motivului scutirii de TVA (BT-121),-,
+95,S,TVA,Detalierea TVA,-,-,-,tabel:Codul categoriei de TVA (BT-118)|Cota categoriei de TVA (BT-119)|Baza de calcul pentru categoria de TVA (BT-116)|Valoarea TVA pentru fiecare categorie de TVA (BT-117)|Motivul scutirii de TVA (BT-120)|Codul motivului scutirii de TVA (BT-121),-,
 96,C,,TVA,-,BT-118,-,input/text,Codul categoriei de TVA,
 97,C,,TVA,-,BT-119,-,input/text,Cota categoriei de TVA,
 98,C,,TVA,-,BT-116,-,input/text,Baza de calcul pentru categoria de TVA,
@@ -126,14 +113,7 @@ Codul motivului scutirii de TVA (BT-121),-,
 111,C,,TT,-,BT-114,***,input/text,Valoarea de rotunjire,
 112,C,,TT,-,BT-115,-,input/text,Suma de plată,
 113,C,,TT,-,BT-111,***,input/text,Valoarea TVA totală a facturii în moneda de contabilizare,
-114,C,BG-20,TT,BG-20,BG-20,tabel: 
-Valoarea deducerii la nivelul documentului (BT-92)	
-Valoarea de bază a deducerii la nivelul documentului (BT-93)	
-Procentajul deducerii la nivelul documentului (BT-94)	
-Codul categoriei de TVA pentru deduceri la nivelul documentului (BT-95)	
-Cota de TVA pentru deduceri la nivelul documentului (BT-96)	
-Motivul deducerii la nivelul documentului (BT-97)	
-Codul motivului deducerii la nivelul documentului (BT-98),Operații|sectiune/grup|Deduceri la nivelul documentului,
+114,C,BG-20,TT,BG-20,BG-20,tabel:Valoarea deducerii la nivelul documentului (BT-92)|Valoarea de bază a deducerii la nivelul documentului (BT-93)|Procentajul deducerii la nivelul documentului (BT-94)|Codul categoriei de TVA pentru deduceri la nivelul documentului (BT-95)|Cota de TVA pentru deduceri la nivelul documentului (BT-96)|Motivul deducerii la nivelul documentului (BT-97)|Codul motivului deducerii la nivelul documentului (BT-98),Operații-sectiune/grup-Deduceri la nivelul documentului,
 115,C,,TT,-,BT-92,-,input/text,Valoarea deducerilor la nivelul documentului,
 116,C,,TT,-,BT-93,-,input/text,Valoarea de bază a deducerii la nivelul documentului,
 117,C,,TT,-,BT-94,-,input/text,Procentajul deducerii la nivelul documentului,
@@ -141,14 +121,7 @@ Codul motivului deducerii la nivelul documentului (BT-98),Operații|sectiune/gru
 119,C,,TT,-,BT-96,***,input/text,Cota de TVA pentru deduceri la nivelul documentului,
 120,C,,TT,-,BT-97,-,input/text,Motivul deducerii la nivelul documentului,
 121,C,,TT,-,BT-98,-,- select -,Codul motivului deducerii la nivelul documentului,nomen_motive_deducere.csv
-122,C,BG-21,TT,BG-21,BG-21,tabel: 
-Valoarea taxelor suplimentare la nivelul documentului (BT-99)	
-Valoarea de bază a taxelor suplimentare la nivelul documentului (BT-100)	
-Procentajul taxelor suplimentare la nivelul documentului (BT-101)	
-Codul categoriei de TVA pentru taxe suplimentare la nivelul documentului (BT-102)	
-Cota de TVA pentru taxe suplimentare la nivelul documentului (BT-103)	
-Motivul taxei suplimentare la nivelul documentului (BT-104)	
-Codul motivului taxei suplimentare la nivelul documentului (BT-105),Operații|sectiune/grup|Taxe suplimentare la nivelul documentului,
+122,C,BG-21,TT,BG-21,BG-21,tabel: Valoarea taxelor suplimentare la nivelul documentului (BT-99)|Valoarea de bază a taxelor suplimentare la nivelul documentului (BT-100)|Procentajul taxelor suplimentare la nivelul documentului (BT-101)|Codul categoriei de TVA pentru taxe suplimentare la nivelul documentului (BT-102)|Cota de TVA pentru taxe suplimentare la nivelul documentului (BT-103)|Motivul taxei suplimentare la nivelul documentului (BT-104)|Codul motivului taxei suplimentare la nivelul documentului (BT-105),Operații-sectiune/grup-Taxe suplimentare la nivelul documentului,
 123,C,,TT,-,BT-99,-,input/text,Valoarea taxelor suplimentare la nivelul documentului,
 124,C,,TT,-,BT-100,-,input/text,Valoarea de bază a taxelor suplimentare la nivelul documentului,
 125,C,,TT,-,BT-101,-,input/text,Procentajul taxelor suplimentare la nivelul documentului,
