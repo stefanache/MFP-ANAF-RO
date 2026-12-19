@@ -121,7 +121,7 @@ nr.crt,Collapsable,TAB/Collapsable-Parent(sup): SECTIUNE#nr.ord> / nr.crt.,SECTI
 119,,#114,C,,TT,BG-20,BT-96,***,input/text,Cota de TVA pentru deduceri la nivelul documentului,
 120,,#114,C,,TT,BG-20,BT-97,-,input/text,Motivul deducerii la nivelul documentului,
 121,,#114,C,,TT,BG-20,BT-98,-,- select -,Codul motivului deducerii la nivelul documentului,nomen_motive_deducere.csv
-122,Taxe suplimentare la nivelul documentului(BG-21),S#6,G,BG-21,TT,BG-21,BG-21,(-)  tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
+122,Taxe suplimentare la nivelul documentului(BG-21),S#6,G,BG-21,TT,BG-21,BG-21,(-) / tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
 123,,#122,C,,TT,BG-21,BT-99,-,input/text,Valoarea taxelor suplimentare la nivelul documentului,
 124,,#122,C,,TT,BG-21,BT-100,-,input/text,Valoarea de bază a taxelor suplimentare la nivelul documentului,
 125,,#122,C,,TT,BG-21,BT-101,-,input/text,Procentajul taxelor suplimentare la nivelul documentului,
