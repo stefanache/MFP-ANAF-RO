@@ -121,7 +121,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 119,C,,TT,BG-20,BT-96,***,input/text,Cota de TVA pentru deduceri la nivelul documentului,
 120,C,,TT,BG-20,BT-97,-,input/text,Motivul deducerii la nivelul documentului,
 121,C,,TT,BG-20,BT-98,-,- select -,Codul motivului deducerii la nivelul documentului,nomen_motive_deducere.csv
-122,G,BG-21,TT,BG-21,BG-21,tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
+122,G,BG-21,TT,BG-21,BG-21,- tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
 123,C,,TT,BG-21,BT-99,-,input/text,Valoarea taxelor suplimentare la nivelul documentului,
 124,C,,TT,BG-21,BT-100,-,input/text,Valoarea de bază a taxelor suplimentare la nivelul documentului,
 125,C,,TT,BG-21,BT-101,-,input/text,Procentajul taxelor suplimentare la nivelul documentului,
