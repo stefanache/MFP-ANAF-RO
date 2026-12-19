@@ -1,19 +1,19 @@
-nr.crt,Collapsable,Collapsable-Parent(sup),SECTIUNE#nr.ord./Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
+nr.crt,Collapsable,Collapsable-Parent(sup): nr.crt.,SECTIUNE#nr.ord./Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
 0,Informatii Generale,-,S#1,I-G,Informatii Generale,-,-,<***>,<SECTIUNE>,-,
-1,,,C,,I-G,-,BT-1,***,input/text,Numarul facturii,
-2,,,C,,I-G,-,BT-2,***,zz.ll.aaaa,Data emiterii facturii,
-3,,,C,,I-G,-,BT-3,***,- select -,Codul tipului facturii,nomen_tip_factura.csv
-4,,,C,,I-G,-,BT-8,-,- select -,Codul datei de exigibilitate a taxei pe valoarea adăugată,nomen_data_exigibilitate_tva.csv
-5,,,C,,I-G,-,BT-5,***,- select -,Codul monedei,nomen_valute.csv
-6,,,C,,I-G,-,BT-6,-,- select -,Codul monedei de contabilizare a TVA,nomen_valute.csv
-7,,,C,,I-G,-,BT-7,-,zz.ll.aaaa,Data exigibilitate TVA,
-8,,,C,,I-G,-,BT-9,-,zz.ll.aaaa,Data scadentei,
-9,,,C,,I-G,-,BT-10,-,input/text,Referinţa Cumpărătorului,
-10,,,C,,I-G,-,BT-11,-,input/text,Referinţa proiectului,
-11,,,C,,I-G,-,BT-12,-,input/text,Referinta contractului,
-12,,,C,,I-G,-,BT-13,-,input/text,Referinta comenzii,
-13,,,C,,I-G,-,BT-14,-,input/text,Referinţa dispoziţiei de vânzare,
-14,,,C,,I-G,-,BT-15,-,input/text,Referinţa avizului de recepţie,
+1,,0,C,,I-G,-,BT-1,***,input/text,Numarul facturii,
+2,,0,C,,I-G,-,BT-2,***,zz.ll.aaaa,Data emiterii facturii,
+3,,0,C,,I-G,-,BT-3,***,- select -,Codul tipului facturii,nomen_tip_factura.csv
+4,,0,C,,I-G,-,BT-8,-,- select -,Codul datei de exigibilitate a taxei pe valoarea adăugată,nomen_data_exigibilitate_tva.csv
+5,,0,C,,I-G,-,BT-5,***,- select -,Codul monedei,nomen_valute.csv
+6,,0,C,,I-G,-,BT-6,-,- select -,Codul monedei de contabilizare a TVA,nomen_valute.csv
+7,,0,C,,I-G,-,BT-7,-,zz.ll.aaaa,Data exigibilitate TVA,
+8,,0,C,,I-G,-,BT-9,-,zz.ll.aaaa,Data scadentei,
+9,Referinte,0,C,,I-G,-,BT-10,-,input/text,Referinţa Cumpărătorului,
+10,,10,C,,I-G,-,BT-11,-,input/text,Referinţa proiectului,
+11,,10,C,,I-G,-,BT-12,-,input/text,Referinta contractului,
+12,,10,C,,I-G,-,BT-13,-,input/text,Referinta comenzii,
+13,,10,C,,I-G,-,BT-14,-,input/text,Referinţa dispoziţiei de vânzare,
+14,,10,C,,I-G,-,BT-15,-,input/text,Referinţa avizului de recepţie,
 15,,,C,,I-G,-,BT-16,-,input/text,Referinţa avizului de expediţie,
 16,,,C,,I-G,-,BT-17,-,input/text,Referinţa cererii de ofertă sau a lotului,
 17,,,C,,I-G,-,BT-18a,-,input/text,Identificatorul obiectului facturat,
