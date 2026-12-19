@@ -9,7 +9,9 @@ Nu in ultimul rand si in mod special ... Multumim de asemenea echipei **ANAF**, 
 
 Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate), fisierul care a fost genereta si care a devenit principal(care este si asociat acestor [**nomenclatoare**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/nomenclatoare)) este [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)
 
-[***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
+[***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) 
+
+a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
 
 - **S**=SECTIUNE(termen introdus de *mine* pt TAB-urile facturii),
 - **G**=Grup din SECTIUNE
