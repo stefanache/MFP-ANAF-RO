@@ -113,7 +113,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 111,C,,TT,BG-22,BT-114,***,input/text,Valoarea de rotunjire,
 112,C,,TT,BG-22,BT-115,-,input/text,Suma de plată,
 113,C,,TT,BG-22,BT-111,***,input/text,Valoarea TVA totală a facturii în moneda de contabilizare,
-114,G,BG-20,TT,BG-20,BG-20,tabel: Operații,<Grup>,Deduceri la nivelul documentului,
+114,G,BG-20,TT,BG-20,BG-20,*** tabel: Operații,<Grup>,Deduceri la nivelul documentului,
 115,C,,TT,BG-20,BT-92,-,input/text,Valoarea deducerilor la nivelul documentului,
 116,C,,TT,BG-20,BT-93,-,input/text,Valoarea de bază a deducerii la nivelul documentului,
 117,C,,TT,BG-20,BT-94,-,input/text,Procentajul deducerii la nivelul documentului,
