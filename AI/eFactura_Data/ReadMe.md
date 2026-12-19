@@ -9,7 +9,7 @@ Nu in ultimul rand si in mod special ... Multumim de asemenea echipei **ANAF**, 
 
 Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate), fisierul care a fost genereta si care a devenit principal(care este si asociat acestor [**nomenclatoare**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/nomenclatoare)) este [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)
 
-***Legenda***: 
+[***Legenda***](AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1)
 
 - **S**=Sectiune(termen introdus de *mine* pt TAB-urile facturii),
 - **C**=Camp in sectiune,
