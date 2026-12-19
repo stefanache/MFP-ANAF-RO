@@ -66,7 +66,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 64,C,,CP,BG-8,BT-52,***,input/text,Localitatea / Sectorul Cumpărătorului,
 65,C,,CP,BG-8,BT-50,***,input/text,Adresa Cumpărătorului,
 66,C,,CP,BG-8,BT-53,-,input/text,Codul poștal al Cumpărătorului,
-67,G,BG-15,CP,BG-15,BG-15,-,<Grup>,ADRESA DE LIVRARE,
+67,G,BG-15,CP,BG-15,BG-15,(-),<Grup>,ADRESA DE LIVRARE,
 68,C,,CP,BG-15,BT-80,-,- select -,Codul țării de livrare,nomen_tari.csv
 69,C,,CP,BG-15,BT-79,-,- select -,Subdiviziunea țării de livrare,nomen_subdiviziuni_ro.csv
 70,C,,CP,BG-15,BT-77,-,input/text,Localitatea / Sectorul de livrare,
@@ -74,7 +74,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 72,C,,CP,BG-15,BT-78,-,input/text,Codul poștal de livrare,
 73,C,,CP,BG-15,BT-72,-,zz.ll.aaaa,Data reală a livrării,
 74,C,,CP,BG-15,BT-70,-,input/text,Numele părții către care se face livrarea,
-75,G,BG-9,CP,BG-9,BG-9,-,<Grup>,CONTACTUL CUMPĂRĂTORULUI,
+75,G,BG-9,CP,BG-9,BG-9,(-),<Grup>,CONTACTUL CUMPĂRĂTORULUI,
 76,C,,CP,BG-9,BT-56,-,input/text,Numele persoanei / Denumirea,
 77,C,,CP,BG-9,BT-57,-,input/text,Numărul de telefon,
 78,C,,CP,BG-9,BT-58,-,input/text,E-mail,
