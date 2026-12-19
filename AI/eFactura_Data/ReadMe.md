@@ -20,7 +20,7 @@ a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
 
 b) despre semnificatia coloanei denumite ***SECTIUNE/Grup/camp: Obligatoriu/OBS***
 
-- <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**);
+- <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST** catre **ANAF**);
   <br/>Sectiunile sunt obligatorii daca au cel putin 1 Grup or camp obligatoriu;
   <br/>Grupurile sunt onbligatorii daca contin cel putin un camp obligatoriu
 - ***OBS***: Avem urmatoarele **2** posibilitati/alternative de livrare a datelor(din cadrul sectiunilor/grupurilor sau campurilor) si de observabilitate a acestora...
