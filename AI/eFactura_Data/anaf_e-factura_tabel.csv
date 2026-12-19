@@ -78,7 +78,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu,Fel-Camp,Denumire-Camp,Nomencla
 76,C,,CP,-,BT-56,-,input/text,Numele persoanei / Denumirea,
 77,C,,CP,-,BT-57,-,input/text,Numărul de telefon,
 78,C,,CP,-,BT-58,-,input/text,E-mail,
-79,S,PR,Produse,-,-,-,tabel:Numele articolului (BT-153)|Cantitatea facturată (BT-129)|Unitatea de masură (BT-130)|Prețul net (BT-146)|Valoarea netă (BT-131)|Categoria de TVA (BT-151)|Cota TVA (BT-152),-,
+79,S,PR,Produse,-,-,-,tabel:,-,
 80,C,,PR,-,BT-153,***,input/text,Numele articolului,
 81,C,,PR,-,BT-129,***,input/text,Cantitatea facturată,
 82,C,,PR,-,BT-130,***,- select -,Unitatea de măsură,nomen_unitati_masura.csv
@@ -94,7 +94,7 @@ nr.crt,tip,ID,sectiune,Grup,Cod-Camp,Obligatoriu,Fel-Camp,Denumire-Camp,Nomencla
 92,C,BG-26,PR,BG-26,BG-26,-,sectiune/grup,Perioada de facturare a liniei,
 93,C,BG-31,PR,BG-31,BG-31,-,sectiune/grup,Informații privind articolul,
 94,C,BG-32,PR,BG-32,BG-32,-,tabel,Atributele articolului,
-95,S,TVA,Detalierea TVA,-,-,-,tabel:Codul categoriei de TVA (BT-118)|Cota categoriei de TVA (BT-119)|Baza de calcul pentru categoria de TVA (BT-116)|Valoarea TVA pentru fiecare categorie de TVA (BT-117)|Motivul scutirii de TVA (BT-120)|Codul motivului scutirii de TVA (BT-121),-,
+95,S,TVA,Detalierea TVA,-,-,-,tabel:,-,
 96,C,,TVA,-,BT-118,-,input/text,Codul categoriei de TVA,
 97,C,,TVA,-,BT-119,-,input/text,Cota categoriei de TVA,
 98,C,,TVA,-,BT-116,-,input/text,Baza de calcul pentru categoria de TVA,
