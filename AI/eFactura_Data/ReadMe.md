@@ -11,9 +11,9 @@ Dupa extractia nomenclatoarelor(intr-un director special denumit [***nomenclatoa
 
 [***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) 
 
-a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
+a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE#nr.ord/Grup/camp: Cod-Tip***
 
-- **S**=**SECTIUNE**(termen introdus de *mine* pt TAB-urile facturii),
+- **S**=**SECTIUNE**(termen introdus de *mine* pt TAB-urile facturii), urmat de # si numarul de ordine al sectiunii
 - **G**=**Grup** din ***SECTIUNE***
 - **C**=**camp** din ***SECTIUNE*** si eventual/optional din... ***Grup***
   <br/>(a se vedea spre exemplu *sectiunea* "Informatii Generale(**I-G**)" care nu opereaza cu notiunea de... *Grup* - neavand ***Grup***uri in componenta acesteia!).
