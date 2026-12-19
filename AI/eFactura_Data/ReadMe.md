@@ -24,7 +24,7 @@ b) despre semnificatia coloanei denumite ***camp: Obligatoriu/OBS***
 - ***OBS***: Avem urmatoarele **2** posibilitati/alternative de livrare a datelor(din cadrul sectiunilor/grupurilor sau campurilor) si de observabilitate a acestora...
   - exista campuri simple de tip/gen **formular**(tabel cu doar un singur/**1** **rand**/**linie** de... tabel) si nesemnalate/neaccentuate/neobservate...
   - dar exista si campuri de tip/gen **tabel*****ate***(**multi** - **randuri**/**linii**) marcate.semnalate prin **OBS**ervatia: ***tabel:***
-  In ambele situatii se expun informatii despre **campurile**/**coloanele**, diferenta fiind/efectuandu-se(doar) la **nr** de ***randuri**/**linii**: ***1***(gen *formular*) respectiv ***multi***(gen *tabel*)!
+  In ambele situatii se expun informatii despre **campurile**/**coloanele**, diferenta fiind/efectuandu-se(doar) la **nr** de ***randuri**/**linii**: **1 *rand/linie***(gen *formular*) respectiv **multi-*rand/linie***(gen/de *tabel*)!
 
 Folositi acest [Github](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)-repository, tab-ul [*CODE*](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) pt a vedea ca exista si o ultima coloana denumita sugestiv **camp: Nomenclator**,
 <br/>care este referinta catre fisierul-nomenclator asociat randului respectiv
