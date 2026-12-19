@@ -11,15 +11,16 @@ Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate)
 
 [***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1)
 
-- **S**=Sectiune(termen introdus de *mine* pt TAB-urile facturii),
-- **C**=Camp in sectiune,
+- **S**=SECTIUNE(termen introdus de *mine* pt TAB-urile facturii),
+- **G**=Grup din SECTIUNE
+- **C**=camp din SECTIUNE si eventual din... Grup,
 - <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**)
 
-Folositi acest [Github](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)-repository, tab-ul [*CODE*](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) pt a vedea ca exista si o ultima coloana denumita sugestiv **Nomenclator**,
+Folositi acest [Github](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)-repository, tab-ul [*CODE*](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) pt a vedea ca exista si o ultima coloana denumita sugestiv **camp: Nomenclator**,
 <br/>care este referinta catre fisierul-nomenclator asociat randului respectiv
 <br/>(si pe care il gasiti daca exista referinta catre un nomenclator/deci daca este cazul...in subdirectorul nomenclatoare).
 
-Aceasta noua coloana denumita [**Nomenclator**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1), care apare in noul fisier([anaf_e-factura_tabel.csv](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)), cel care inlocuieste vechiul fisier([anaf_e-factura_tabel.md](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md)), de fapt inlocuieste ultimele 2 coloane(din/ale vechiul [fisier]([anaf_e-factura_tabel.csv](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1))), care inainte erau/au fost denumite ***| [Camp: Optiuni-Posibile](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1) | [Cod-Optiune](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1) |***.
+Aceasta noua coloana denumita [**camp: Nomenclator**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1), care apare in noul fisier([anaf_e-factura_tabel.csv](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)), cel care inlocuieste vechiul fisier([anaf_e-factura_tabel.md](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md)), de fapt inlocuieste ultimele 2 coloane(din/ale vechiul [fisier]([anaf_e-factura_tabel.csv](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1))), care inainte erau/au fost denumite ***| [Camp: Optiuni-Posibile](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1) | [Cod-Optiune](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.md?plain=1) |***.
 
 ***ATENTIE*** 
 - ***aceste date NU sunt definitive si NICI nemodificabile***(**ANAF**-ul poate modifica atat structura **eFactura** cat si **nomenclatoarele** sale/aferente ***!!!***)
