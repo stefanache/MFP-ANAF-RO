@@ -1,4 +1,4 @@
-nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,SECTIUNE/Grup/camp: Obligatoriu/OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
+nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
 0,S,I-G,Informatii Generale,-,-,<***>,<SECTIUNE>,-,
 1,C,,I-G,-,BT-1,***,input/text,Numarul facturii,
 2,C,,I-G,-,BT-2,***,zz.ll.aaaa,Data emiterii facturii,
@@ -78,7 +78,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 76,C,,CP,BG-9,BT-56,-,input/text,Numele persoanei / Denumirea,
 77,C,,CP,BG-9,BT-57,-,input/text,Numărul de telefon,
 78,C,,CP,BG-9,BT-58,-,input/text,E-mail,
-79,S,PR,Produse,-,-,<***> tabel:,<SECTIUNE>,-,
+79,S,PR,Produse,-,-,<***> / tabel:,<SECTIUNE>,-,
 80,C,,PR,-,BT-153,***,input/text,Numele articolului,
 81,C,,PR,-,BT-129,***,input/text,Cantitatea facturată,
 82,C,,PR,-,BT-130,***,- select -,Unitatea de măsură,nomen_unitati_masura.csv
@@ -113,7 +113,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 111,C,,TT,BG-22,BT-114,***,input/text,Valoarea de rotunjire,
 112,C,,TT,BG-22,BT-115,-,input/text,Suma de plată,
 113,C,,TT,BG-22,BT-111,***,input/text,Valoarea TVA totală a facturii în moneda de contabilizare,
-114,G,BG-20,TT,BG-20,BG-20,(***) tabel: Operații,<Grup>,Deduceri la nivelul documentului,
+114,G,BG-20,TT,BG-20,BG-20,(***) / tabel: Operații,<Grup>,Deduceri la nivelul documentului,
 115,C,,TT,BG-20,BT-92,-,input/text,Valoarea deducerilor la nivelul documentului,
 116,C,,TT,BG-20,BT-93,-,input/text,Valoarea de bază a deducerii la nivelul documentului,
 117,C,,TT,BG-20,BT-94,-,input/text,Procentajul deducerii la nivelul documentului,
@@ -121,7 +121,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 119,C,,TT,BG-20,BT-96,***,input/text,Cota de TVA pentru deduceri la nivelul documentului,
 120,C,,TT,BG-20,BT-97,-,input/text,Motivul deducerii la nivelul documentului,
 121,C,,TT,BG-20,BT-98,-,- select -,Codul motivului deducerii la nivelul documentului,nomen_motive_deducere.csv
-122,G,BG-21,TT,BG-21,BG-21,(-) tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
+122,G,BG-21,TT,BG-21,BG-21,(-)  tabel: Operații,<Grup>,Taxe suplimentare la nivelul documentului,
 123,C,,TT,BG-21,BT-99,-,input/text,Valoarea taxelor suplimentare la nivelul documentului,
 124,C,,TT,BG-21,BT-100,-,input/text,Valoarea de bază a taxelor suplimentare la nivelul documentului,
 125,C,,TT,BG-21,BT-101,-,input/text,Procentajul taxelor suplimentare la nivelul documentului,
