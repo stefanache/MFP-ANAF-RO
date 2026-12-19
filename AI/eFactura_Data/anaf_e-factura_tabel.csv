@@ -1,4 +1,4 @@
-nr.crt,Collapsable,Collapsable-Parent(sup): nr.crt.,SECTIUNE#nr.ord./Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
+nr.crt,Collapsable,TAB/Collapsable-Parent(sup): SECTIUNE#nr.ord> / nr.crt.,SECTIUNE#nr.ord./Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire/ID-SECTIUNE,camp: Cod-Grup,camp/Grup: cod/Cod,<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS,<SECTIUNE>/<Grup>/camp: Denumire-Fel/Tip,Grup/camp: Denumire,camp: Nomenclator
 0,Informatii Generale,-,S#1,I-G,Informatii Generale,-,-,<***>,<SECTIUNE>,-,
 1,,0,C,,I-G,-,BT-1,***,input/text,Numarul facturii,
 2,,0,C,,I-G,-,BT-2,***,zz.ll.aaaa,Data emiterii facturii,
@@ -19,9 +19,9 @@ nr.crt,Collapsable,Collapsable-Parent(sup): nr.crt.,SECTIUNE#nr.ord./Grup/camp: 
 17,,9,C,,I-G,-,BT-18a,-,input/text,Identificatorul obiectului facturat,
 18,,9,C,,I-G,-,BT-19,-,input/text,Referinţa contabilă a cumpărătorului,
 19,,9,C,,I-G,-,BT-20,-,input/text,Termeni de plată,
-20,Referinte Factura Anterioara,-,C,,I-G,-,BT-25,- / table,input/text,Referinta factura precedenta(Precedenta Urmatoarea),
+20,Referinte Factura Anterioara,S#1,C,,I-G,-,BT-25,- / table,input/text,Referinta factura precedenta(Precedenta Urmatoarea),
 21,,20,C,,I-G,-,BT-26,-,zz.ll.aaaa,Data de emitere a facturii anterioare,
-22,,,S#2,VZ,Detalii Vanzator,-,-,<***>,<SECTIUNE>,-,
+22,VÂNZĂTOR(BG-4),S#2,S#2,VZ,Detalii Vanzator,-,-,<***>,<SECTIUNE>,-,
 23,,,G,BG-4,VZ,BG-4,BG-4,(***),<Grup>,VÂNZĂTOR,
 24,,,C,,VZ,BG-4,BT-27,***,input/text,Numele vânzătorului,
 25,,,C,,VZ,BG-4,BT-28,-,input/text,Denumirea comercială a vânzătorului,
