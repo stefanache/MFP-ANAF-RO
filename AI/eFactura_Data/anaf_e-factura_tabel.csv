@@ -54,13 +54,13 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 52,C,,VZ,BG-12,BT-66,-,input/text,Localitatea,
 53,C,,VZ,BG-12,BT-67,-,input/text,Codul poștal,
 54,C,,VZ,BG-12,BT-64,-,input/text,Adresa reprezentantului fiscal,
-55,S,CP,Detalii Cumparator,-,-,-,<SECTIUNE>,-,
-56,G,BG-7,CP,BG-7,BG-7,-,<Grup>,CUMPĂRĂTOR,
+55,S,CP,Detalii Cumparator,-,-,<***>,<SECTIUNE>,-,
+56,G,BG-7,CP,BG-7,BG-7,(***),<Grup>,CUMPĂRĂTOR,
 57,C,,CP,BG-7,BT-44,***,input/text,Numele cumpărătorului,
 58,C,,CP,BG-7,BT-45,-,input/text,Denumirea comercială a cumpărătorului,
 59,C,,CP,BG-7,BT-47,-,input/text,Identificatorul de înregistrare legală a cumpărătorului,
 60,C,,CP,BG-7,BT-48,-,input/text,Identificatorul de TVA a cumpărătorului,
-61,G,BG-8,CP,BG-8,BG-8,-,<Grup>,ADRESA POSTALĂ,
+61,G,BG-8,CP,BG-8,BG-8,(***),<Grup>,ADRESA POSTALĂ,
 62,C,,CP,BG-8,BT-55,***,- select -,Codul țării Cumpărătorului,nomen_tari.csv
 63,C,,CP,BG-8,BT-54,-,- select -,Subdiviziunea țării Cumpărătorului,nomen_subdiviziuni_ro.csv
 64,C,,CP,BG-8,BT-52,***,input/text,Localitatea / Sectorul Cumpărătorului,
