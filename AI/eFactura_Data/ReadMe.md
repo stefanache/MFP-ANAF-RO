@@ -18,7 +18,7 @@ a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
 - **C**=**camp** din ***SECTIUNE*** si eventual/optional din... ***Grup***
   <br/>(a se vedea spre exemplu *sectiunea* "Informatii Generale(**I-G**)" care nu opereaza cu notiunea de... *Grup* - neavand ***Grup***uri in componenta acesteia!).
 
-b) despre semnificatia coloanei denumite ***SECTIUNE/Grup/camp: Obligatoriu/OBS***
+b) despre semnificatia coloanei denumite ***<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS***
 
 - <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST** catre **ANAF**);
   <br/>Sectiunile sunt obligatorii daca au cel putin 1 Grup or camp obligatoriu;
