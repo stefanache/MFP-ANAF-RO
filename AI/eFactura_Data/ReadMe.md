@@ -7,7 +7,7 @@ Intreaga operatiune a fost posibila gratie **OpenCode** si a modelului sau **BIG
 
 Nu in ultimul rand si in mod special ... Multumim de asemenea echipei **ANAF**, care pune la dispozitie aceasta versiune ***gratuita***!!!
 
-Dupa extractia nomenclatoarelor(intr-un director special si in fisiere separate), fisierul care a fost genereta si care a devenit principal(care este si asociat acestor [**nomenclatoare**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/nomenclatoare)) este [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)
+Dupa extractia nomenclatoarelor(intr-un director special denumit ***nomenclatoare*** si in fisiere separate denumite ***nomen_***), fisierul care a fost generat si care a devenit principal(care este si asociat acestor [**nomenclatoare**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/nomenclatoare)) este [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv)
 
 [***Legenda***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv): [**anaf_e-factura_tabel.csv**](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/eFactura_Data/anaf_e-factura_tabel.csv?plain=1) 
 
