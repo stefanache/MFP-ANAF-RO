@@ -1,4 +1,4 @@
-nr.crt,tip,SECTIUNE: ID / Grup: Cod,SECTIUNE: Denumire / Camp: ID-SECTIUNE,Camp: Cod-Grup,Camp: cod / Grup: Cod,Camp: Obligatoriu/OBS,Camp: Fel,Camp: Denumire,Camp: Nomenclator
+nr.crt,tip,SECTIUNE: ID / Grup: Cod,SECTIUNE: Denumire / camp: ID-SECTIUNE,camp: Cod-Grup,camp: cod / Grup: Cod,camp: Obligatoriu/OBS,SECTIUNE,Grup,camp: Fel,camp: Denumire,camp: Nomenclator
 0,S,I-G,Informatii Generale,-,-,-,-SECTIUNE-,-,
 1,C,,I-G,-,BT-1,***,input/text,Numarul facturii,
 2,C,,I-G,-,BT-2,***,zz.ll.aaaa,Data emiterii facturii,
