@@ -16,7 +16,7 @@ a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***:
 - **S**=SECTIUNE(termen introdus de *mine* pt TAB-urile facturii),
 - **G**=Grup din SECTIUNE
 - **C**=camp din SECTIUNE si eventual din... Grup.
-- 
+
 b) despre semnificatia coloanei denumite ***camp: Obligatoriu/OBS***:
 
 - <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**)
