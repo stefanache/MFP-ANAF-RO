@@ -102,7 +102,7 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 100,C,,TVA,-,BT-120,-,input/text,Motivul scutirii de TVA,
 101,C,,TVA,-,BT-121,-,input/text,Codul motivului scutirii de TVA,
 102,S,TT,Totalurile Documentului,-,-,-,<SECTIUNE>,-,
-103,G,BG-22,TT,BG-22,BG-22,-,<Grup>,Totalurile documentului,
+103,G,BG-22,TT,BG-22,BG-22,***,<Grup>,Totalurile documentului,
 104,C,,TT,BG-22,BT-106,***,input/text,Suma valorilor nete ale liniilor facturii,
 105,C,,TT,BG-22,BT-107,***,input/text,Suma deducerilor la nivelul documentului,
 106,C,,TT,BG-22,BT-108,***,input/text,Suma taxelor suplimentare la nivelul documentului,
