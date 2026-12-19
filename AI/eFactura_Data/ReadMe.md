@@ -18,9 +18,11 @@ a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE/Grup/camp: Cod-Tip***
 - **C**=**camp** din ***SECTIUNE*** si eventual/optional din... ***Grup***
   <br/>(a se vedea spre exemplu *sectiunea* "Informatii Generale(**I-G**)" care nu opereaza cu notiunea de... *Grup* - neavand ***Grup***uri in componenta acesteia!).
 
-b) despre semnificatia coloanei denumite ***camp: Obligatoriu/OBS***
+b) despre semnificatia coloanei denumite ***SECTIUNE/Grup/camp: Obligatoriu/OBS***
 
-- <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**)
+- <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST**);
+  <br/>Sectiunile sunt obligatorii daca au cel putin 1 Grup or camp obligatoriu;
+  <br/>Grupurile sunt onbligatorii daca contin cel putin un camp obligatoriu
 - ***OBS***: Avem urmatoarele **2** posibilitati/alternative de livrare a datelor(din cadrul sectiunilor/grupurilor sau campurilor) si de observabilitate a acestora...
   - exista campuri simple de tip/gen **formular**(tabel cu doar un singur/**1** **rand**/**linie** de... tabel) si nesemnalate/neaccentuate/neobservate...
   - dar exista si campuri de tip/gen **tabel*****ate***(**multi** - **randuri**/**linii**) marcate.semnalate prin **OBS**ervatia: ***tabel:***
