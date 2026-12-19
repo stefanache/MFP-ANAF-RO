@@ -20,9 +20,9 @@ a) - despre semnificatia coloanei 2 denumita: ***SECTIUNE#nr.ord./Grup/camp: Cod
 
 b) despre semnificatia coloanei denumite ***<SECTIUNE>/(Grup)/camp: Obligatoriu / OBS***
 
-- <b>***</b> = Camp cu caracter obligatoriu(trebuie transmis in mod obligatoriu/**MUST** catre **ANAF**);
-  <br/>Sectiunile sunt obligatorii daca au cel putin 1 Grup or camp obligatoriu;
-  <br/>Grupurile sunt onbligatorii daca contin cel putin un camp obligatoriu
+- <b>***</b> = Camp cu caracter **obligatoriu*(trebuie transmis in mod obligatoriu/**MUST** catre **ANAF**);
+  <br/>Sectiunile sunt **obligatorii** daca au *cel putin ub/1 Grup or camp* obligatoriu;
+  <br/>Grupurile sunt **onbligatorii** daca contin *cel putin un/1 camp* obligatoriu
 - ***OBS***: Avem urmatoarele **2** posibilitati/alternative de livrare a datelor(din cadrul sectiunilor/grupurilor sau campurilor) si de observabilitate a acestora...
   - exista campuri simple de tip/gen **formular**(tabel cu doar un singur/**1** **rand**/**linie** de... tabel) si nesemnalate/neaccentuate/neobservate...
   - dar exista si campuri de tip/gen **tabel*****ate***(**multi** - **randuri**/**linii**) marcate.semnalate prin **OBS**ervatia: ***tabel:***
