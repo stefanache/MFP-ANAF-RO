@@ -134,5 +134,5 @@ nr.crt,SECTIUNE/Grup/camp: Cod-Tip,SECTIUNE/Grup: ID/Cod,SECTIUNE/camp: Denumire
 132,C,,GN,BG-24,BT-122,-,input/text,Referinţa documentului justificativ,
 133,C,,GN,BG-24,BT-123,-,input/text,Descrierea documentului justificativ,
 134,C,,GN,BG-24,BT-124,-,input/text,Localizarea documentului extern,
-135,C,BG-1,GN,BG-1,BG-1,-,<Grup>,Comentarii în factură,
+135,C,BG-1,GN,BG-1,BG-1,(-),<Grup>,Comentarii în factură,
 136,C,,GN,BG-1,BT-22,-,input/text,Nr crt. element nou - nesalvat - se salveaza dupa completare Comentariu in factură (BT-22) Elimină comentariu Aveţi 0 comentarii in BG-1 + Adaug,
