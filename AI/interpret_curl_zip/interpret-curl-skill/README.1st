@@ -1,0 +1,227 @@
+# interpret-curl — README.1st (RO/EN)
+
+## RO — Instalare (pentru OpenCode deja instalat) — ÎN PRIMUL RÂND
+
+### Ce face acest pachet / skill
+`interpret-curl` este un mic utilitar (CLI + skill) care ia output JSON de la comenzi `curl` / API-uri și îl afișează ca tabel lizibil în terminal.
+Este util în special pentru servicii ANAF (ex. verificare CUI / PlatitorTvaRest), dar poate fi folosit și cu alte răspunsuri JSON (cu adaptare minimă).
+
+Pachetul conține:
+- `bin/interpret-curl` — script Bash executabil (folosește `curl` + `jq`)
+- `SKILL.md` — definiția skill-ului (instrucțiuni pentru agent / OpenCode)
+- `install_interpret_curl_in_opencode.sh` — script de instalare
+
+### Cerințe
+- OpenCode deja instalat și funcțional (`opencode` în `PATH`)
+- Shell Linux cu `bash`
+- `curl`
+- `jq`
+- `unzip` (pentru extragerea arhivei)
+- (opțional) `git` nu este necesar
+- Acces la internet pentru interogările API (ex. ANAF)
+
+Pe Debian/Ubuntu:
+```bash
+sudo apt-get update
+sudo apt-get install -y curl jq unzip
+```
+
+### Instalare rapidă (recomandat)
+Din directorul extras din arhivă:
+```bash
+chmod +x ./install_interpret_curl_in_opencode.sh
+./install_interpret_curl_in_opencode.sh
+```
+
+Scriptul instalează:
+- CLI în: `~/.local/bin/interpret-curl` (implicit)
+- Skill în: `~/.config/opencode/skills/interpret-curl/SKILL.md` (implicit, pentru OpenCode)
+- Copie de compatibilitate în: `~/.claude/skills/interpret-curl/SKILL.md` (implicit)
+
+Dacă `~/.local/bin` nu este în `PATH`, adaugă în `~/.bashrc` sau `~/.zshrc`:
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+Apoi:
+```bash
+source ~/.bashrc
+```
+
+### Instalare manuală
+```bash
+mkdir -p ~/.local/bin
+cp ./bin/interpret-curl ~/.local/bin/interpret-curl
+chmod +x ~/.local/bin/interpret-curl
+
+# locația recomandată pentru OpenCode
+mkdir -p ~/.config/opencode/skills/interpret-curl
+cp ./SKILL.md ~/.config/opencode/skills/interpret-curl/SKILL.md
+
+# (opțional) copie de compatibilitate
+mkdir -p ~/.claude/skills/interpret-curl
+cp ./SKILL.md ~/.claude/skills/interpret-curl/SKILL.md
+```
+
+### Utilizare concretă (exemple)
+
+#### 1) Direct din CLI (fără agent)
+```bash
+interpret-curl --cui 14399840
+```
+
+Cu variabilă de mediu:
+```bash
+CUI=14399840
+interpret-curl --cui "$CUI"
+```
+
+Cu dată explicită:
+```bash
+interpret-curl --cui 14399840 --date 2026-12-15
+```
+
+Sau cu pipe:
+```bash
+curl -s "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+  -H "Content-Type: application/json" \
+  -d '[{"cui": 14399840, "data": "2026-12-13"}]' | interpret-curl
+```
+
+#### 2) În OpenCode (folosind automat modelul Big Pickle doar pe durata execuției)
+Dacă vrei ca această execuție să folosească automat modelul `Big Pickle` și, după finalizare, să revii automat la modelul anterior din sesiunea ta, rulează ca comandă separată `opencode run` cu modelul specificat. Această rulare este izolată (nu schimbă modelul sesiunii tale interactive), deci după finalizare rămâi în modelul anterior.
+
+Exemplu (CUI pus direct în comandă):
+```bash
+opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 14399840 și afișează rezultatul ca tabel."
+```
+
+Exemplu cu variabilă:
+```bash
+CUI=14399840
+opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI $CUI și afișează rezultatul ca tabel."
+```
+
+Alternativ (wrapper inclus în pachet, face același lucru):
+```bash
+CUI=14399840
+interpret-curl-bigpickle --cui "$CUI"
+```
+
+Notă: modelul `opencode/big-pickle` este folosit doar pentru acea execuție; după ce comanda se termină, continui în OpenCode cu modelul pe care îl aveai înainte.
+
+### Ce face `SKILL.md`
+`SKILL.md` descrie skill-ul `interpret-curl`: când se folosește, cum interpretează JSON-ul, ce comenzi rulează (`curl` + `jq`) și cum formatează rezultatul ca tabel. După instalare în directorul de skills, agentul/OpenCode poate folosi instrucțiunile din acest fișier când utilizatorul cere `/interpret-curl` sau `@interpret-curl`.
+
+---
+
+## EN — Installation (for an already installed OpenCode) — FIRST
+
+### What this package / skill does
+`interpret-curl` is a small utility (CLI + skill) that takes JSON output from `curl` / API calls and renders it as a readable terminal table.
+It is especially useful for ANAF services (e.g. Romanian company CUI / VAT lookup), but it can also be used for other JSON responses (with minor adaptation).
+
+This package contains:
+- `bin/interpret-curl` — executable Bash script (uses `curl` + `jq`)
+- `SKILL.md` — skill definition (instructions for the agent / OpenCode)
+- `install_interpret_curl_in_opencode.sh` — installer script
+
+### Requirements
+- OpenCode already installed and working (`opencode` available in `PATH`)
+- Linux shell with `bash`
+- `curl`
+- `jq`
+- `unzip` (to extract the archive)
+- (optional) `git` is not required
+- Internet access for API lookups (e.g. ANAF)
+
+On Debian/Ubuntu:
+```bash
+sudo apt-get update
+sudo apt-get install -y curl jq unzip
+```
+
+### Quick install (recommended)
+From the extracted package directory:
+```bash
+chmod +x ./install_interpret_curl_in_opencode.sh
+./install_interpret_curl_in_opencode.sh
+```
+
+The script installs:
+- CLI to: `~/.local/bin/interpret-curl` (default)
+- Skill to: `~/.config/opencode/skills/interpret-curl/SKILL.md` (default, for OpenCode)
+- Compatibility copy to: `~/.claude/skills/interpret-curl/SKILL.md` (default)
+
+If `~/.local/bin` is not in your `PATH`, add this to `~/.bashrc` or `~/.zshrc`:
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+Then reload:
+```bash
+source ~/.bashrc
+```
+
+### Manual install
+```bash
+mkdir -p ~/.local/bin
+cp ./bin/interpret-curl ~/.local/bin/interpret-curl
+chmod +x ~/.local/bin/interpret-curl
+
+# recommended OpenCode location
+mkdir -p ~/.config/opencode/skills/interpret-curl
+cp ./SKILL.md ~/.config/opencode/skills/interpret-curl/SKILL.md
+
+# (optional) compatibility copy
+mkdir -p ~/.claude/skills/interpret-curl
+cp ./SKILL.md ~/.claude/skills/interpret-curl/SKILL.md
+```
+
+### Concrete usage (examples)
+
+#### 1) Direct CLI (no agent)
+```bash
+interpret-curl --cui 14399840
+```
+
+With an environment variable:
+```bash
+CUI=14399840
+interpret-curl --cui "$CUI"
+```
+
+With an explicit date:
+```bash
+interpret-curl --cui 14399840 --date 2026-12-15
+```
+
+Or pipe from an existing curl command:
+```bash
+curl -s "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+  -H "Content-Type: application/json" \
+  -d '[{"cui": 14399840, "data": "2026-12-13"}]' | interpret-curl
+```
+
+#### 2) In OpenCode (automatically use Big Pickle only during execution)
+If you want this execution to automatically use the `Big Pickle` model and then automatically return to your previous model after it finishes, run it as a separate `opencode run` command with the model explicitly set. This run is isolated (it does not change your interactive session model), so you automatically remain on your previous model afterward.
+
+Example (CUI placed directly in the command):
+```bash
+opencode run --model opencode/big-pickle "Use @interpret-curl for CUI 14399840 and show the result as a table."
+```
+
+Example with variable:
+```bash
+CUI=14399840
+opencode run --model opencode/big-pickle "Use @interpret-curl for CUI $CUI and show the result as a table."
+```
+
+Alternative (wrapper included in this package; does the same thing):
+```bash
+CUI=14399840
+interpret-curl-bigpickle --cui "$CUI"
+```
+
+Note: `opencode/big-pickle` is used only for that execution; once the command finishes, you continue in OpenCode with the model you had before.
+
+### What `SKILL.md` does
+`SKILL.md` defines the `interpret-curl` skill: when to use it, how it parses JSON, which shell commands it relies on (`curl` + `jq`), and how it formats the result as a table. Once installed in the skills directory, the agent/OpenCode can follow these instructions when the user asks for `/interpret-curl` or `@interpret-curl`.

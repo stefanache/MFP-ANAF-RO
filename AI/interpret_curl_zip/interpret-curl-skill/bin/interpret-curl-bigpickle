@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Runs interpret-curl request through OpenCode using Big Pickle model only for this execution.
+# Because this is a separate `opencode run` invocation, your interactive session model remains unchanged.
+
+usage() {
+  cat <<'EOF'
+Usage:
+  interpret-curl-bigpickle --cui <CUI> [--date YYYY-MM-DD]
+  CUI=14399840 interpret-curl-bigpickle
+
+Options:
+  --cui <CUI>        Company CUI number
+  --date <YYYY-MM-DD> Optional date passed through in the prompt/context
+  -h, --help         Show help
+EOF
+}
+
+CUI="${CUI:-}"
+DATE=""
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --cui) CUI="$2"; shift 2 ;;
+    --date) DATE="$2"; shift 2 ;;
+    -h|--help) usage; exit 0 ;;
+    *)
+      # allow positional CUI
+      if [[ -z "$CUI" && "$1" =~ ^[0-9]+$ ]]; then
+        CUI="$1"; shift 1
+      else
+        echo "Unknown argument: $1" >&2
+        usage
+        exit 1
+      fi
+      ;;
+  esac
+done
+
+if [[ -z "$CUI" ]]; then
+  echo "Error: CUI is required." >&2
+  usage
+  exit 1
+fi
+
+if ! command -v opencode >/dev/null 2>&1; then
+  echo "Error: opencode is not installed or not in PATH." >&2
+  exit 1
+fi
+
+if [[ -n "$DATE" ]]; then
+  PROMPT="Use @interpret-curl for CUI $CUI with date $DATE. Run the lookup and show the formatted table result."
+else
+  PROMPT="Use @interpret-curl for CUI $CUI. Run the lookup and show the formatted table result."
+fi
+
+exec opencode run --model opencode/big-pickle "$PROMPT"

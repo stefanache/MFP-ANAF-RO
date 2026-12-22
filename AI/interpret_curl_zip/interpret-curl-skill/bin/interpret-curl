@@ -1,0 +1,129 @@
+#!/bin/bash
+# interpret-curl - Format curl/API JSON output as a table using shell + jq
+# Reproducible: saves raw JSON, then parses with jq to extract key fields
+
+# Default values
+CUI=""
+DATE=$(date +%Y-%m-%d)
+
+# Parse optional arguments
+while [[ $# -gt 0 ]]; do
+    case $1 in
+        --cui)
+            CUI="$2"
+            shift 2
+            ;;
+        --date)
+            DATE="$2"
+            shift 2
+            ;;
+        *)
+            echo "Unknown option: $1"
+            exit 1
+            ;;
+    esac
+done
+
+# Output file for raw JSON
+OUTPUT_FILE="/tmp/interpret-curl-raw.json"
+
+# Build the curl command - if CUI is provided, include it; otherwise read from stdin
+if [ -n "$CUI" ]; then
+    TODAY="$DATE"
+    curl -s -X POST "https://webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva" \
+        -H "Content-Type: application/json" \
+        -d "[{\"cui\": $CUI, \"data\": \"$TODAY\"}]" \
+        > "$OUTPUT_FILE"
+else
+    # Read from stdin if no CUI provided
+    cat > "$OUTPUT_FILE"
+fi
+
+# Check if jq is available
+if ! command -v jq &>/dev/null; then
+    echo "Error: jq is required but not installed." >&2
+    exit 1
+fi
+
+# Extract fields from JSON using jq into a temp file
+FIELDS_FILE="/tmp/interpret-curl-fields.txt"
+jq -r '
+  .found[0].date_generale.cui,
+  .found[0].date_generale.denumire,
+  .found[0].date_generale.stare_inregistrare,
+  .found[0].date_generale.data_inregistrare,
+  .found[0].date_generale.statusRO_e_Factura,
+  .found[0].date_generale.nrRegCom,
+  .found[0].date_generale.cod_CAEN,
+  .found[0].inregistrare_scop_Tva.scpTVA,
+  .found[0].inregistrare_scop_Tva.perioade_TVA[0].data_inceput_ScpTVA,
+  .found[0].inregistrare_scop_Tva.perioade_TVA[0].data_sfarsit_ScpTVA,
+  .found[0].adresa_sediu_social.sdenumire_Strada,
+  .found[0].adresa_sediu_social.snumar_Strada,
+  .found[0].adresa_sediu_social.sdenumire_Localitate,
+  .found[0].adresa_sediu_social.scod_Localitate,
+  .found[0].adresa_sediu_social.scod_Postal,
+  .found[0].adresa_domiciliu_fiscal.ddenumire_Strada,
+  .found[0].adresa_domiciliu_fiscal.dnumar_Strada,
+  .found[0].adresa_domiciliu_fiscal.ddenumire_Localitate,
+  .found[0].adresa_domiciliu_fiscal.dcod_Localitate,
+  .found[0].adresa_domiciliu_fiscal.dcod_Postal
+' "$OUTPUT_FILE" > "$FIELDS_FILE"
+
+# Read extracted fields by line number (1-based)
+# jq outputs one value per line, so we can use sed to get each line
+CUI=$(sed -n '1p' "$FIELDS_FILE")
+DENUMIRE=$(sed -n '2p' "$FIELDS_FILE")
+STARE_INC=$(sed -n '3p' "$FIELDS_FILE")
+DATA_INC=$(sed -n '4p' "$FIELDS_FILE")
+STATUS_FACTURA=$(sed -n '5p' "$FIELDS_FILE")
+NR_REG=$(sed -n '6p' "$FIELDS_FILE")
+COD_CAEEN=$(sed -n '7p' "$FIELDS_FILE")
+SCP_TVA=$(sed -n '8p' "$FIELDS_FILE")
+INCEP_TVA=$(sed -n '9p' "$FIELDS_FILE")
+SFARSIT_TVA=$(sed -n '10p' "$FIELDS_FILE")
+STRADA_SOCIAL=$(sed -n '11p' "$FIELDS_FILE")
+NUMAR_SOCIAL=$(sed -n '12p' "$FIELDS_FILE")
+LOC_SOCIAL=$(sed -n '13p' "$FIELDS_FILE")
+SECT_SOCIAL=$(sed -n '14p' "$FIELDS_FILE")
+POST_SOCIAL=$(sed -n '15p' "$FIELDS_FILE")
+STRADA_DOMICILIU=$(sed -n '16p' "$FIELDS_FILE")
+NUMAR_DOMICILIU=$(sed -n '17p' "$FIELDS_FILE")
+LOC_DOMICILIU=$(sed -n '18p' "$FIELDS_FILE")
+SECT_DOMICILIU=$(sed -n '19p' "$FIELDS_FILE")
+POST_DOMICILIU=$(sed -n '20p' "$FIELDS_FILE")
+
+# Format the table
+TODAY_DISPLAY=$(date +%Y-%m-%d)
+
+cat > /tmp/interpret-curl-output.txt << EOF
+============================================================
+API RESPONSE TABLE
+============================================================
+Data consultației: $TODAY_DISPLAY
+CUI: $CUI
+Denumire: $DENUMIRE
+Status înregistrare: $STARE_INC
+Data înregistrării: $DATA_INC
+Status RO-e-Factura: $STATUS_FACTURA
+Nr. înregistrare COM: $NR_REG
+Cod CAEN: $COD_CAEEN
+
+TVA Registration:
+  scpTVA: $SCP_TVA
+  Perioada TVA: de la $INCEP_TVA până la $SFARSIT_TVA
+
+Addresses:
+  Sediu social: $STRADA_SOCIAL, nr. $NUMAR_SOCIAL
+  Localitate: $LOC_SOCIAL, sector $SECT_SOCIAL
+  Cod postal: $POST_SOCIAL
+
+Domiciliu fiscal:
+  Strada: $STRADA_DOMICILIU, nr. $NUMAR_DOMICILIU
+  Localitate: $LOC_DOMICILIU, sector $SECT_DOMICILIU
+  Cod postal: $POST_DOMICILIU
+
+===========================================================
+EOF
+
+cat /tmp/interpret-curl-output.txt
