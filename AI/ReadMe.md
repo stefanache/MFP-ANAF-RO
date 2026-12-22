@@ -6,7 +6,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 
 [*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea între ***programarea tradițională*** și **sistemele agențice bazate pe LLM**.<br/> 
       
-      "*Maparea/asocierea este simplă*:
+"*Maparea/asocierea este simplă*:
 
  - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will***, 
  - **MCP-urile** sunt ***biblioteci de... functii(best-practice/good-will)***, iar 
