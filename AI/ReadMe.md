@@ -6,7 +6,7 @@ Apoi in cel de-al [2-lea capitol(practic mai mult decat teoretic)](https://githu
 
 <hr/><hr/>
 
-<h5>Capitolul I. Link-uri utile:</h5>
+<h5>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</h5>
 
  - [Jerry-Liu:  “document MCP server” for AI-agents](https://www.linkedin.com/posts/jerry-liu-64390071_ive-been-thinking-about-this-idea-of-a-activity-7326034385671983104-KU7l?utm_source=share&utm_medium=member_desktop&rcm=ACoAABLIPGMB6KpJrQjF9LX4I4WFQuRY84ckvhg)
    <br/>
