@@ -93,7 +93,7 @@ O sa postez aici un cocktail (citit cocteil, a.k.a amestec) de articole legate d
    <br/><a href="https://en.wikipedia.org/wiki/Uncertainty_principle"> <img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/dfad4605bd5cc074dba10330bd766f60b113fa1b"></img></a>
    <br/>unde  
    <br/><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/df05180652a87fe1af83af4bba3402117bd18466"></img>    este *contanta Planck(*h*) redusa* (sau constanta Planck împărțită la 2π) iar
-   <br/>**σ** este *abaterea standardprecizia* a pozitiei(σ<sub>x</sub>) si respectiv a impulsului(σ<sub>p</sub>).    
+   <br/>**σ** este *abaterea standard/precizia* a pozitiei(σ<sub>x</sub>) si respectiv a impulsului(σ<sub>p</sub>).    
    <br/>Astfel de variabile pereche(**x** = pozitie, **p** = impuls) sunt cunoscute ca *variabile complementare* sau *variabile conjugate canonic*.
  - [liveScience: Oamenii de știință descoperă o modalitate mai simplă de a realiza „acțiunea înfricoșătoare la distanță(QE)” a lui Einstein, datorită descoperirii AI – aducând internetul cuantic mai aproape de realitate](https://www.livescience.com/technology/computing/scientists-discover-simpler-way-to-achieve-einsteins-spooky-action-at-a-distance-thanks-to-ai-bringing-quantum-internet-closer-to-reality)
  - [Cum s-a rezolvat în 5 minute o problemă de matematică ce i-ar lua unui calculator mai mult timp decât istoria universului](https://stirileprotv.ro/stiri/stiinta/cum-s-a-rezolvat-in-5-minute-o-problema-de-matematica-ce-i-ar-lua-unui-calculator-mai-mult-timp-decat-istoria-universului.html)
