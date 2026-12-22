@@ -5,7 +5,10 @@ Aici,... in acest [prim capitol(teoretic mai mult decat practic)](https://github
 Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teoretic)](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/ReadMe.md#capitolul-ii-crearea-de-skills-uriskillmd-pentru-un-shellclibashsh-localun-curl-care-verifica-daca-o-companiefirma-identificata-prin-cuiid-fiscal-este-inregistrata-la-anafmfpgovro-in-registrul-de-tvavat--realizat-cu-si-pt-agentul-ai-opencodeocfolosind-ocs-ready-made-big-pickle-ca-si-llm) voi implementa/crea efectiv un [***skill***](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938) denumit [***interpret_curl***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/ReadMe.md#capitolul-ii-crearea-de-skills-uriskillmd-pentru-un-shellclibashsh-localun-curl-care-verifica-daca-o-companiefirma-identificata-prin-cuiid-fiscal-este-inregistrata-la-anafmfpgovro-in-registrul-de-tvavat--realizat-cu-si-pt-agentul-ai-opencodeocfolosind-ocs-ready-made-big-pickle-ca-si-llm), folosindu-ma de agentul meu local **OpenCode**(gratuit) si de LLM-ul din cloud-ul sau, **BIG Peackle**(care inca beneficiaza de o gratuitate-limitata).
 
 [*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea între ***programarea tradițională*** și **sistemele agențice bazate pe LLM**.<br/> 
-      "*Maparea/asocierea este simplă*: **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will***, **MCP-urile** sunt ***biblioteci de... functii(best-practice/good-will)***, iar **LLM-ul** este ***limbajul de programare***".
+      "*Maparea/asocierea este simplă*: 
+      - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will***, 
+      - **MCP-urile** sunt ***biblioteci de... functii(best-practice/good-will)***, iar 
+      - **LLM-ul** este ***limbajul de programare***".
 
 <hr/><hr/>
 
