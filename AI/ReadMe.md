@@ -9,7 +9,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 "*Maparea/asocierea este simplă*:
 
  - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will***, 
- - **MCP-urile** sunt ***biblioteci de... functii(best-practice/good-will)***, iar 
+ - **MCP-urile** sunt ***biblioteci de... tools-uri/functii(best-practice/good-will)***, iar 
  - **LLM-ul** este ***limbajul de programare***".
 
 <hr/><hr/>
