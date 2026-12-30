@@ -17,7 +17,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 !!! O [***ierarhizare***](https://www.google.com/search?q=am+cazut+ca+un+skill.md+contine+un+arbore+de+decizie+in+utilizarea+tool-urilor+si+atunci+ma+duce+cu+gandul+ca+ar+trebui+sa+am+in+gand+o+ierarhie+ceva+de+cenul+arbori+de+decizie%2C+BPMN%2CRetele+de+cunostinte+nu+neaparat+in+aceasta+ordine....de+fapt+aici+m-ar+interesa+ierarhizarea+conceptelor+din+zona+aceasta&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&udm=50&mtid=ggU1a7P1J5iHxc8PitXUwAI&mstk=AUtExfClzowD0Wgu2bQ__8cremmvFOWxMsZeHoPBoiE6lFeSfG8E_MsqNXrZ3Ua4_uRskFBMvQKXRCIVRXb-xfcP7e8rnhVJEJ5KPtH_d0uDdjrbmbIQK5q91V_8x4y2XezdyNLQIgt-HJ_wsQ17m03q-6TMhOgc7wUX69j7geMTPGVWH65LZ1iYRX4NrBvCQwXF1a7H9PP9DbtJ3NaMXsTG3ERzc2ye4UO2nIUDZjQzMC1hFo5GPSe-Hfo9998jKuB1-zjF4Yd0K_qaJQ&csuir=1) a acestor categorii de informatii/straturi(KG,DT,FSM,BPMN,HTN/GOAP) ar fi:
 
 În ordinea de la *fundal(reprezentarea lumii)* spre *execuție*(ce *face* **Agentul/Job-ul** *pas cu pas*), ***ierarhia*** arată așa/astfel:
-(!OBS!: vom analiza si raportul fiecai structuri in raport cu BMPN-ul ales ca referinta)
+(!OBS!: vom analiza si raportul fiecai structuri in raport cu **BMPN**-ul, folosit in aceasta sinteza/analiza... ca strat de referinta)
 
 - 1. **Rețele de cunoștințe(Knowledge Graphs = KG / Ontologii)** — *harta conceptelor și a relațiilor*. Spun ce *entități/concepte* există, cum se *leagă/relationeaza* între ele și ce *constrângeri/dependente/reguli* au (de exemplu: „o factură aparține unui client”, „anularea necesită aprobare-prealabila peste un anumit prag valoric”). *Nu execută/face/utilizeaza/alege/decide/actioneaza nimic singure(doar ele/KG-urile)*, dar dau *context* și împiedică *deciziile absurde/de neconceput/inadmisibile*.
 <br/>!OBS!: **KG**(Knowledge Graph) stă *lângă* **BPMN**, *nu* în *interiorul* acestuia(**BPMN**-ului). **BPMN** descrie cum curge *timpul* și *munca*(*secvență*, *paralelism*, *evenimente*), pe când **KG** descrie ce e adevărat în *domeniu*(*entități*, *relații*, *reguli structurale*). Dacă bagi **KG**-ul în diagrama **BPMN**, obții un **graf/retea** imposibil de întreținut; în practică, nodurile din **BPMN** și **Agentul** interoghează **KG**-ul la nevoie.
@@ -37,19 +37,20 @@ Cum se compară pe scurt - in **4 coloane** ->
 
 - **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem/proces(**Agent** / **Job**) cu **SKILL.md**?:
 
-- **Rețea de cunoștințe**    | *Ce există(ontos) și cum se leagă?*               | ***Entități, relații, dependențe***          | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
-- **Arbore de decizie**      | *Ce **aleg** chiar acum?*	                     | ***Condiții clare → tool=actiune / ramură*** | *Direct* în **SKILL.md** pentru ***rutare***
-- **Mașină de stări**	     | *În ce etapă sunt și ce urmează?*                 | ***Stări, tranziții, reluări***	            | *RunTime/RT*-ul **Agentului** sau al **jobului**
-- **BPMN / Workflow**	     | *Cum curge tot(este deci un agregator) procesul?* | ***Paralelism, evenimente, pași umani***     | *Orchestrator* extern(ex. **motor/engine/server de workflow**)
-- **Planificare / Politică** | *Cum ajung la SCOP din mers?*                     | ***Obiective, priorități, compromisuri***    | *Promptul* de sistem + bucla **Agentului**
+- **1.Rețea de cunoștințe(KG)**    | *Ce există(ontos) și cum se leagă?*               | ***Entități, relații, dependențe***          | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
+- **2.Arbore de decizie(DT/DMN)**  | *Ce **aleg** chiar acum?*	                     | ***Condiții clare → tool=actiune / ramură*** | *Direct* în **SKILL.md** pentru ***rutare***
+- **3.Mașină de stări(FSM)**	     | *În ce etapă sunt și ce urmează?*                 | ***Stări, tranziții, reluări***	        | *RunTime/RT*-ul **Agentului** sau al **jobului**
+- **4.BPMN / Workflow**	           | *Cum curge tot(este deci un agregator) procesul?* | ***Paralelism, evenimente, pași umani***     | *Orchestrator* extern(ex. **motor/engine/server de workflow**)
+- **5.Planificare / Politică**     | *Cum ajung la SCOP din mers?*                     | ***Obiective, priorități, compromisuri***    | *Promptul* de sistem + bucla **Agentului**
 
 
 *Nu ai nevoie de toate din prima zi*
 
-Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, toate cele 5 straturi la capacitate maximă sunt supradimensionate. Merită să le adaugi doar când apare problema pe care o rezolvă:
-• Agent simplu (1–5 tool-uri, fără așteptări lungi): îți ajung politici în prompt + arbore de decizie în SKILL.md.
-• Procese cu erori, reluări sau aprobare umană: adaugi FSM în runtime (și, dacă ai ramuri paralele sau mai multe servicii, un orchestrator tip BPMN).
-• Domeniu cu multe entități, excepții și relații care se schimbă des: abia atunci merită să întreții un KG separat; altfel, câteva fișiere structurate de referință sau o bază relațională simplă sunt mult mai ușor de ținut curate.
+Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, toate cele **5 straturi** la capacitate maximă sunt supradimensionate. 
+<br/>Merită să le adaugi doar când apare problema pe care o rezolvă:
+• ***Agent simplu(1–5 tool-uri, fără așteptări lungi)***: îți ajung **politici**(**5**)  în **prompt**+ **Arbore de decizie**(**2**) în **SKILL.md**.
+• ***Procese cu erori, reluări sau aprobare umană***: adaugi **FSM**(**3**) în **runtime/RT**(și, dacă ai *ramuri paralele* sau mai multe *servicii*, un **orchestrator** tip **BPMN**=**4**).
+• ***Domeniu cu multe entități, excepții și relații care se schimbă des***: abia atunci merită să întreții un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate.
 
 <hr/><hr/>
 
