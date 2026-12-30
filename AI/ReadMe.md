@@ -12,7 +12,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
  - **MCP-urile** sunt ***biblioteci de... tools-uri/functii(best-practice/good-will)***, iar 
  - **LLM-ul** este ***limbajul de programare(gen Python,nodeJS,rust,go,PhP,...)***".
 
-***Remarca***: Cum deja cred observa deja anumite **skills**-uri pot fi livrate(peste protocolul MCP) ca fiind tools-uri(de buna practica)!!!
+***Remarca***: Cum deja cred observa deja anumite **skills**-uri pot fi livrate(peste protocolul **MCP**) ca fiind **tools**-uri(de buna practica)!!!
 
 !!! O [***ierarhizare***](https://www.google.com/search?q=am+cazut+ca+un+skill.md+contine+un+arbore+de+decizie+in+utilizarea+tool-urilor+si+atunci+ma+duce+cu+gandul+ca+ar+trebui+sa+am+in+gand+o+ierarhie+ceva+de+cenul+arbori+de+decizie%2C+BPMN%2CRetele+de+cunostinte+nu+neaparat+in+aceasta+ordine....de+fapt+aici+m-ar+interesa+ierarhizarea+conceptelor+din+zona+aceasta&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&udm=50&mtid=ggU1a7P1J5iHxc8PitXUwAI&mstk=AUtExfClzowD0Wgu2bQ__8cremmvFOWxMsZeHoPBoiE6lFeSfG8E_MsqNXrZ3Ua4_uRskFBMvQKXRCIVRXb-xfcP7e8rnhVJEJ5KPtH_d0uDdjrbmbIQK5q91V_8x4y2XezdyNLQIgt-HJ_wsQ17m03q-6TMhOgc7wUX69j7geMTPGVWH65LZ1iYRX4NrBvCQwXF1a7H9PP9DbtJ3NaMXsTG3ERzc2ye4UO2nIUDZjQzMC1hFo5GPSe-Hfo9998jKuB1-zjF4Yd0K_qaJQ&csuir=1) a acestor categorii de informatii/straturi(KG,DT,FSM,BPMN,HTN/GOAP) ar fi:
 
