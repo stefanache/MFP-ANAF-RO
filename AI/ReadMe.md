@@ -25,7 +25,9 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 - 5. **Planificare și politici(HTN, GOAP, politici de Agent)** — *nivelul adaptiv*. Când pașii *nu* pot fi *desenați* dinainte/in prealabil pentru toate cazurile, **Agentul** primește un *obiectiv*, *constrângeri/dependente/reguli* și un *set de acțiuni posibile*, apoi își *compune singur secvența/precedenta* folosind *cunoștințele și regulile* de dedesubt.
 
      
-Cum se compară pe scurt - in **4 coloane** -> **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem(**Agent**) cu **SKILL.md**?:
+Cum se compară pe scurt - in **4 coloane** -> 
+
+- **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem(**Agent**) cu **SKILL.md**?:
 
 - **Rețea de cunoștințe**    | *Ce există(ontos) și cum se leagă?* | ***Entități, relații, dependențe***       | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
 - **Arbore de decizie**      | *Ce aleg chiar acum?*	             | ***Condiții clare → tool / ramură***      | *Direct* în **SKILL.md** pentru ***rutare***
