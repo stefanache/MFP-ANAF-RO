@@ -20,18 +20,23 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 (!OBS!: vom analiza si raportul fiecai structuri in raport cu **BMPN**-ul, folosit in aceasta sinteza/analiza... ca strat de referinta)
 
 - 1. **Rețele de cunoștințe(Knowledge Graphs = KG / Ontologii)** — *harta conceptelor și a relațiilor*. Spun ce *entități/concepte* există, cum se *leagă/relationeaza* între ele și ce *constrângeri/dependente/reguli* au (de exemplu: „o factură aparține unui client”, „anularea necesită aprobare-prealabila peste un anumit prag valoric”). *Nu execută/face/utilizeaza/alege/decide/actioneaza nimic singure(doar ele/KG-urile)*, dar dau *context* și împiedică *deciziile absurde/de neconceput/inadmisibile*.
-<br/>!OBS!: **KG**(Knowledge Graph) stă *lângă* **BPMN**, *nu* în *interiorul* acestuia(**BPMN**-ului). **BPMN** descrie cum curge *timpul* și *munca*(*secvență*, *paralelism*, *evenimente*), pe când **KG** descrie ce e adevărat în *domeniu*(*entități*, *relații*, *reguli structurale*). Dacă bagi **KG**-ul în diagrama **BPMN**, obții un **graf/retea** imposibil de întreținut; în practică, nodurile din **BPMN** și **Agentul** interoghează **KG**-ul la nevoie.
+<br/>!OBS!: **KG**(Knowledge Graph) stă *lângă* **BPMN**, *nu* în *interiorul* acestuia(**BPMN**-ului). **BPMN** descrie cum curge *timpul* și *munca*(*secvență*, *paralelism*, *evenimente*), pe când **KG** descrie ce e adevărat în *domeniu*(*entități*, *relații*, *reguli structurale*).
+<br/>Dacă bagi **KG**-ul în diagrama **BPMN**, obții un **graf/retea** imposibil de întreținut; în practică, nodurile din **BPMN** și **Agentul** interoghează **KG**-ul la nevoie.
 
 - 2. **Arbori de decizie/rutare(Decision Trees = DT) și tabele de reguli** — *logica locală de alegere*. Răspund la o întrebare punctuală: „*având aceste semnale, ce **tool/actiune/pas** apelez sau ce **ramură** aleg?*”. De asta apar des *direct* în **SKILL.md**: sunt ușor de citit atât de **om**(Human-in-Loop), cât și de un **LLM**, și reduc(prin alegere...) ambiguitatea(...din multitudinea de pasi/actiuni/tools=instrumente posibil[i/e]) la un singur/1 *pas*.
-<br/>!OBS!: Arborele de decizie(**DT** / **DMN**) chiar *intră*/face parte din/în **BPMN**. În standardul **BPMN** există exact locul pentru el: nodul de tip ***Business Rule Task***(de regulă cuplat cu **DMN** — tabele sau arbori de decizie). Aici(in (**DT** / **DMN**)) își are locul și arborele din **SKILL.md** când vrei să *alegi* un **tool** sau o **ramură**.
+<br/>!OBS!: Arborele de decizie(**DT** / **DMN**) chiar *intră*/face parte din/în **BPMN**.
+<br/>În standardul **BPMN** există exact locul pentru el: nodul de tip ***Business Rule Task***(de regulă cuplat cu **DMN** — tabele sau arbori de decizie).
+<br/>Aici(in (**DT** / **DMN**)) își are locul și arborele din **SKILL.md** când vrei să *alegi* un **tool** sau o **ramură**.
 
 - 3. **Mașini de stări(FSM / Statecharts)** — *controlul stării curente*. Când nu mai ajunge o singură/1 alegere, ai nevoie să știi în ce *fază* ești(draft → validat → trimis → eșuat), ce *tranziții* sunt permise și ce faci la *retry(reluare)* sau *timeout(expirare=depasirea duratei/cuantei de timp alocate...pt a primi un feed-back)*.
-<br/>!OBS!: **FSM** stă *dedesubtul* **BPMN**-ului, în runtime(**RT**). Când *motorul de workflow* sau bucla-**Agentului** rulează concret o instanță, **FSM**-ul ține *starea* reală(pending → running → waiting_approval → failed → compensated), validează *tranzițiile* permise și garantează că un *retry* nu execută de două ori aceeași *acțiune*.
+<br/>!OBS!: **FSM** stă *dedesubtul* **BPMN**-ului, în runtime(**RT**).
+<br/>Când *motorul de workflow* sau bucla-**Agentului** rulează concret o instanță, **FSM**-ul ține *starea* reală(pending → running → waiting_approval → failed → compensated), validează *tranzițiile* permise și garantează că un *retry* nu execută de două ori aceeași *acțiune*.
 
 - 4. **BPMN / Workflow-uri(orchestrare de procese)** — *fluxul cap-coadă*. Leagă(deci este si agregator!) mai multe *decizii*, *ramuri paralele*, *evenimente externe*, *așteptări*(inclusiv *aprobare umană*) și *compensări* când ceva *crapă* pe parcurs. Un nod de tip ***Business Rule Task*** dintr-un **BPMN** poate *ascunde* de fapt/exact un **arbore de decizie**.
      
 - 5. **Planificare și politici(HTN, GOAP, politici de Agent)** — *nivelul adaptiv*. Când pașii/actiunile *nu* pot fi *desenați* dinainte/in prealabil pentru toate cazurile, **Agentul** primește un *obiectiv*, *constrângeri/dependente/reguli* și un *set de acțiuni posibile*, apoi își *compune singur secvența/precedenta* folosind *cunoștințele și regulile* de dedesubt.
-<br/>!OBS!: **Politicile** stau *deasupra* **BPMN**-ului, ca *ghid* și *gard de protecție*. Ele(**Politicile**) *nu* desenează fiecare *pas*, ci fixează *obiectivele*, *prioritățile* și *limitele tari*(ex. ce nu are voie **Agentul** să facă fără *aprobare umană*, *buget maxim de pași/cost*, când *escaladează*/intra in detaliere/adancime).
+<br/>!OBS!: **Politicile** stau *deasupra* **BPMN**-ului, ca *ghid* și *gard de protecție*.
+<br/>Ele(**Politicile**) *nu* desenează fiecare *pas*, ci fixează *obiectivele*, *prioritățile* și *limitele tari*(ex. ce nu are voie **Agentul** să facă fără *aprobare umană*, *buget maxim de pași/cost*, când *escaladează*/intra in detaliere/adancime).
      
 Cum se compară pe scurt - in **4 coloane** -> 
 
