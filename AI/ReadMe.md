@@ -53,9 +53,9 @@ Cum se compară pe scurt - in **4 coloane** ->
 *!!Nu ai/avem nevoie de toate cele **5 straturi** din prima zi(de la bun inceput)!!*
 <br/>Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, *toate* cele **5 straturi**(la capacitate *maximă*) sunt *supra*dimensionate.
 <br/>Merită să le adaugi doar când apare problema pe care o rezolvă:
-<br/>• ***Agent simplu/de baza(1–5 tool-uri, fără așteptări lungi)***: îți ajung **politici**(**5**)  în **prompt** ***+*** **Arbore de decizie**(**2**) în **SKILL.md**.
-<br/>• ***Procese cu erori, reluări sau aprobare umană***: adaugi **FSM**(**3**) în **runtime/RT**(și, dacă ai *ramuri paralele* sau mai multe *servicii*, un **orchestrator** tip **BPMN**=**4**).
-<br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des***: abia atunci merită să întreții un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - unde se tine indexul(codificarea) fiecarui obiect/cunostinta/idee/concept si reteaua/graful de cunostinte.
+<br/>• ***Agent simplu/de baza(1–5 tool-uri, fără așteptări lungi)***: îți/ne ajung **politici**(**5**)  în **prompt** ***+*** **Arbore de decizie**(**2**) în **SKILL.md**.
+<br/>• ***Procese cu erori, reluări sau aprobare umană***: adaug[i/am] **FSM**(**3**) în **runtime/RT**(și, dacă ai *ramuri paralele* sau mai multe *servicii*, un **orchestrator** tip **BPMN**=**4**).
+<br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des***: abia atunci merită să întreți[i/nem] un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului va tine/memora indexul(codificarea) fiecarui obiect/cunostinta/idee/concept si reteaua/graful de cunostinte.
 
 <hr/><hr/>
 
