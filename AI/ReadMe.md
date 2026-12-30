@@ -63,7 +63,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
 <br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
-<br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil)", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
+<br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil si... unde precizia nu este critica)", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
 <hr/>
 <i><b>Nota/OBS:</b></i><br/>
 
