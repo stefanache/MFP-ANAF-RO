@@ -29,11 +29,11 @@ Cum se compară pe scurt - in **4 coloane** ->
 
 - **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem/proces(**Agent**) cu **SKILL.md**?:
 
-- **Rețea de cunoștințe**    | *Ce există(ontos) și cum se leagă?* | ***Entități, relații, dependențe***       | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
-- **Arbore de decizie**      | *Ce aleg chiar acum?*	             | ***Condiții clare → tool / ramură***      | *Direct* în **SKILL.md** pentru ***rutare***
-- **Mașină de stări**	     | *În ce etapă sunt și ce urmează?*   | ***Stări, tranziții, reluări***	         | *Runtime*-ul **Agentului** sau al **jobului**
-- **BPMN / Workflow**	     | *Cum curge tot procesul?*           | ***Paralelism, evenimente, pași umani***  | *Orchestrator* extern(ex. **motor/engine/server de workflow**)
-- **Planificare / Politică** | *Cum ajung la SCOP din mers?*       | ***Obiective, priorități, compromisuri*** | *Promptul* de sistem + bucla **Agentului**
+- **Rețea de cunoștințe**    | *Ce există(ontos) și cum se leagă?* | ***Entități, relații, dependențe***          | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
+- **Arbore de decizie**      | *Ce **aleg** chiar acum?*	       | ***Condiții clare → tool=actiune / ramură*** | *Direct* în **SKILL.md** pentru ***rutare***
+- **Mașină de stări**	     | *În ce etapă sunt și ce urmează?*   | ***Stări, tranziții, reluări***	            | *Runtime*-ul **Agentului** sau al **jobului**
+- **BPMN / Workflow**	     | *Cum curge tot procesul?*           | ***Paralelism, evenimente, pași umani***     | *Orchestrator* extern(ex. **motor/engine/server de workflow**)
+- **Planificare / Politică** | *Cum ajung la SCOP din mers?*       | ***Obiective, priorități, compromisuri***    | *Promptul* de sistem + bucla **Agentului**
 
 
 <hr/><hr/>
