@@ -27,7 +27,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
      
 Cum se compară pe scurt - in **4 coloane** -> 
 
-- **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem/proces(**Agent**) cu **SKILL.md**?:
+- **Nivel**| *Întrebarea la care răspunde*? | ***Ce exprimă cel mai bine***? | Unde stă natural într-un sistem/proces(**Agent** / **Job**) cu **SKILL.md**?:
 
 - **Rețea de cunoștințe**    | *Ce există(ontos) și cum se leagă?* | ***Entități, relații, dependențe***          | *Context* de **domeniu**, **schemă**, **RAG** ***structurat***
 - **Arbore de decizie**      | *Ce **aleg** chiar acum?*	       | ***Condiții clare → tool=actiune / ramură*** | *Direct* în **SKILL.md** pentru ***rutare***
