@@ -8,12 +8,20 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
       
 "*Maparea/asocierea este simplă*:
 
- - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will/cazuri de utilizare practica***(unde **precizia** executiei,analizei erorilor,depanarii,...cu toate etapele vietii/din viata proceselor,activitatilor,**task**-urilor,evenimentelor,... **BPMN**/Arborilor de Decizie/Retelelor de Cunostinte... este una ***CRITICA***), 
+ - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will/cazuri de utilizare practica***(unde **precizia** executiei,analizei erorilor,depanarii,...cu toate etapele vietii/din viata proceselor,activitatilor,**task**-urilor,evenimentelor,... **BPMN**/Arborilor de Decizie/Retelelor de Cunostinte... este una ***CRITICA*** - a se vedea si ***ierarhizarea*** de mai jos!!!), 
  - **MCP-urile** sunt ***biblioteci de... tools-uri/functii(best-practice/good-will)***, iar 
  - **LLM-ul** este ***limbajul de programare(gen Python,nodeJS,rust,go,PhP,...)***".
 
 ***Remarca***: Cum deja cred observa deja anumite **skills**-uri pot fi livrate(peste protocolul MCP) ca fiind tools-uri(de buna practica)!!!
 
+!!! O ***ierarhizare*** a acestor categorii de informatii(KG,DT,FSM,BPMN,HTN) ar fi:
+În ordinea de la fundal (reprezentarea lumii) spre execuție (ce face agentul pas cu pas), ierarhia arată așa:
+- 1. Rețele de cunoștințe (Knowledge Graphs / Ontologii) — harta conceptelor și a relațiilor. Spun ce entități există, cum se leagă între ele și ce constrângeri au (de exemplu: „o factură aparține unui client”, „anularea necesită aprobare peste un prag”). Nu execută nimic singure, dar dau context și împiedică deciziile absurde.
+- 2. Arbori de decizie (Decision Trees) și tabele de reguli — logica locală de alegere. Răspund la o întrebare punctuală: „având aceste semnale, ce tool apelez sau ce ramură aleg?”. De asta apar des direct în SKILL.md: sunt ușor de citit atât de om, cât și de un LLM, și reduc ambiguitatea la un singur pas.
+- 3. Mașini de stări (FSM / Statecharts) — controlul stării curente. Când nu mai ajunge o singură alegere, ai nevoie să știi în ce fază ești (draft → validat → trimis → eșuat), ce tranziții sunt permise și ce faci la retry sau timeout.
+- 4. BPMN / Workflow-uri (orchestrare de procese) — fluxul cap-coadă. Leagă mai multe decizii, ramuri paralele, evenimente externe, așteptări (inclusiv aprobare umană) și compensări când ceva crapă pe parcurs. Un nod de tip Business Rule Task dintr-un BPMN poate ascunde exact un arbore de decizie.
+- 5. Planificare și politici (HTN, GOAP, politici de agent) — nivelul adaptiv. Când pașii nu pot fi desenați dinainte pentru toate cazurile, agentul primește un obiectiv, constrângeri și un set de acțiuni posibile, apoi își compune singur secvența folosind cunoștințele și regulile de dedesubt.
+     
 <hr/><hr/>
 
 <h5>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</h5>
