@@ -8,7 +8,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
       
 "*Maparea/asocierea este simplă*:
 
- - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will/cazuri de utilizare practica***, 
+ - **abilitățile/skills-urile** sunt ***programe de...buna-practica/good-will/cazuri de utilizare practica***(unde **precizia** executiei,analizei erorilor,depanarii,...cu toate etapele vietii/din viata **task**-urilor... este una ***CRITICA***), 
  - **MCP-urile** sunt ***biblioteci de... tools-uri/functii(best-practice/good-will)***, iar 
  - **LLM-ul** este ***limbajul de programare(gen Python,nodeJS,rust,go,PhP,...)***".
 
