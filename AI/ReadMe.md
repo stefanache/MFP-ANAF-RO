@@ -25,7 +25,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 <br/>Dacă bagi **KG**-ul în diagrama **BPMN**, obții un **graf/retea** imposibil de întreținut; în practică, nodurile din **BPMN** și **Agentul** interoghează **KG**-ul la nevoie.
 
 - 2. **Arbori de decizie/rutare(Decision Trees = DT) și tabele de reguli** — *logica locală de alegere*. Răspund la o întrebare punctuală: „*având aceste semnale, ce **tool/actiune/pas** apelez sau ce **ramură** aleg?*”. De asta apar des *direct* în **SKILL.md**: sunt ușor de citit atât de **om**(Human-in-Loop), cât și de un **LLM**, și reduc(prin alegere...) ambiguitatea(...din multitudinea de pasi/actiuni/tools=instrumente posibil[i/e]) la un singur/1 *pas*.
-<br/>!*OBS*!: Arborele de decizie(**DT** / **DMN**) chiar *intră*/face parte din/în **BPMN**.
+<br/>!*OBS*!: Arborele de decizie([**DT**](https://ai.sulat.com/anatomy-of-an-excellent-opencode-skill-lessons-from-cloudflare-skill-0f853babc471) / **DMN**) chiar *intră*/face parte din/în **BPMN**.
 <br/>În standardul **BPMN** există exact locul pentru el: nodul de tip ***Business Rule Task***(de regulă cuplat cu **DMN** — tabele sau arbori de decizie).
 <br/>Aici(in (**DT** / **DMN**)) își are locul și arborele din **SKILL.md** când vrei să *alegi* un **tool** sau o **ramură**.
 
