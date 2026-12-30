@@ -31,7 +31,7 @@ Cum se compară pe scurt - in 4 coloane -> **Nivel**| *Întrebarea la care răsp
 - **Arbore de decizie**      | *Ce aleg chiar acum?*	             | ***Condiții clare → tool / ramură***      | *Direct* în **SKILL.md** pentru ***rutare***
 - **Mașină de stări**	     | *În ce etapă sunt și ce urmează?*   | ***Stări, tranziții, reluări***	         | *Runtime*-ul **Agentului** sau al **jobului**
 - **BPMN / Workflow**	     | *Cum curge tot procesul?*           | ***Paralelism, evenimente, pași umani***  | *Orchestrator* extern(ex. **motor/engine/server de workflow**)
-- **Planificare / Politică** | 8Cum ajung la scop din mers?*       | ***Obiective, priorități, compromisuri*** | *Promptul* de sistem + bucla **Agentului**
+- **Planificare / Politică** | *Cum ajung la scop din mers?*       | ***Obiective, priorități, compromisuri*** | *Promptul* de sistem + bucla **Agentului**
 
 
 <hr/><hr/>
