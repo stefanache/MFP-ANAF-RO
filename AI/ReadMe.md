@@ -44,9 +44,10 @@ Cum se compară pe scurt - in **4 coloane** ->
 - **5.Planificare / Politică**     | *Cum ajung la SCOP din mers?*                     | ***Obiective, priorități, compromisuri***    | *Promptul* de sistem + bucla **Agentului**
 
 
-*Nu ai nevoie de toate din prima zi*
+*!!Nu ai nevoie de toate din prima zi(de la bun inceput)!!*
 
-Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, toate cele **5 straturi** la capacitate maximă sunt supradimensionate. 
+Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, toate cele **5 straturi** la capacitate maximă sunt supradimensionate.
+
 <br/>Merită să le adaugi doar când apare problema pe care o rezolvă:
 <br/>• ***Agent simplu(1–5 tool-uri, fără așteptări lungi)***: îți ajung **politici**(**5**)  în **prompt**+ **Arbore de decizie**(**2**) în **SKILL.md**.
 <br/>• ***Procese cu erori, reluări sau aprobare umană***: adaugi **FSM**(**3**) în **runtime/RT**(și, dacă ai *ramuri paralele* sau mai multe *servicii*, un **orchestrator** tip **BPMN**=**4**).
