@@ -54,7 +54,8 @@ Cum se compară pe scurt - in **4 coloane** ->
 <br/>Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, *toate* cele **5 straturi**(la capacitate *maximă*) sunt *supra*dimensionate.
 <br/>Merită să le adaugi doar când apare problema pe care o rezolvă:
 <br/>• ***Agent simplu/de baza(1–5 tool-uri, fără așteptări lungi)***: îți/ne ajung **politici**(**5**)  în **prompt** ***+*** **Arbore de decizie/[DT](https://ai.sulat.com/anatomy-of-an-excellent-opencode-skill-lessons-from-cloudflare-skill-0f853babc471)**(**2**) în **SKILL.md**.
-<br/>• ***Procese cu erori, reluări sau aprobare umană***: adaug[i/am] **FSM**(**3**) în **runtime/RT**<br/>(și, dacă ai *ramuri paralele* sau mai multe *servicii*, un **orchestrator** tip **BPMN**=**4**).
+<br/>• ***Procese cu erori, reluări sau aprobare umană***: adaug[i/am] **FSM**(**3**) în **runtime/RT**
+<br/>(și, dacă ai ***ramuri paralele*** sau mai **multe *servicii***, de abia atunci adaugam la/in final si un **orchestrator** tip **BPMN**=**4**).
 <br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des***: abia atunci merită să întreți[i/nem] un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului vor/va pastra/tine/memora indexul(codificarea) fiecarui resursele/obiect/cunostinta/idee/concept/nodurile/muchiile si reteaua/graful de cunostinte(noduri si arce/muchii).
 
 <hr/><hr/>
