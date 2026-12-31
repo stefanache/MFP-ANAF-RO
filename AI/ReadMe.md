@@ -42,8 +42,8 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 In final avem urmatoarea stiva:
 <br/><pre><b>5.</b>Politici
 <b>4.</b>BPMN(inclusiv           |
-                ...              | <b>1.</b>KG
-              <b>2.</b>  DT/DMN) |
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...              | <b>1.</b>KG
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>  DT/DMN) |
 <b>3.</b>FSM</pre>
      
 Cum se compară pe scurt - in **4 coloane** -> 
