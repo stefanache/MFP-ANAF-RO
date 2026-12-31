@@ -48,8 +48,8 @@ In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonar
       
                                                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>5.Politici</b>(SCOP: Obiective, Prioritati, Compromisuri)
 
-                                                  <b>4.BPMN</b>: Paralelism, Evenimente, Pași-Umani    |   <b>1.</b>KG
-                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(<i>inclusiv</i>/<i>⊃</i> <i><b>2.DT/DMN</i></b>): Condiții clare → Tool / Ramură      |
+                                                  <b>4.BPMN</b>: Paralelism, Evenimente, Pași-Umani    |   <b>1.KG</b>:
+                                                  (<i>inclusiv</i>/<i>⊃</i> <i><b>2.DT/DMN</i></b>): Condiții clare → Tool / Ramură      |  Entitati, Relatii, Dependente
 
 - faza II. EXECUTIE/RunTime(<b>RT</b>):
 
