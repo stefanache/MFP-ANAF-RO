@@ -43,7 +43,7 @@ In final avem urmatoarea stiva:
 <br/><pre><b>5.</b>Politici
 <b>4.</b>BPMN(inclusiv |
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...   | <b>1.</b>KG
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>  DT/DMN) |
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>DT/DMN)   |
 <b>3.</b>FSM</pre>
      
 Cum se compară pe scurt - in **4 coloane** -> 
