@@ -41,15 +41,15 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 
 In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonare-ierarhica(<b>stiva</b> din stanga) dar si cu relatia de colaborare/coordonare(la nivelul/statul/layer-ul 2/cel din mijloc, dintre componentele <b>4.BPMN</b> si <b>1.KG</b>):
 
-<br/><pre>-----------------------------
+<br/><pre>
 <b>5.</b>Politici
------------------------------
+
 <b>4.</b>BPMN(inclusiv  |   <b>1.</b>KG
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...    |
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>DT/DMN) |
------------------------------
+
 <b>3.</b>FSM
------------------------------</pre>
+</pre>
 
      
 Cum se compară pe scurt - in **4 coloane** -> 
