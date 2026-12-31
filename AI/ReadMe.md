@@ -46,14 +46,14 @@ In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonar
 
 - faza I. PLANIFICARE/PROGRAMARE/PREVIZIONARE/PROIECTARE:
       
-                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>5.</b>Politici
+                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>5.Politici</b>(SCOP: Obiective, Prioritati, Compromisuri)
 
-                                                  <b>4.</b>BPMN(<i>inclusiv</i>/<i>⊃</i>     |   <b>1.</b>KG
-                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i><b>2.</b>DT/DMN</i>)      |
+                                                  <b>4.BPMN</b>: Paralelism, Evenimente, Pași-Umani    |   <b>1.</b>KG
+                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(<i>inclusiv</i>/<i>⊃</i> <i><b>2.DT/DMN</i></b>): Condiții clare → Tool / Ramură      |
 
 - faza II. EXECUTIE/RunTime(<b>RT</b>):
 
-                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>3.</b>FSM
+                                                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>3.FSM</b>: Stari, Tranzitii, Reluari)
 </pre>
 
      
