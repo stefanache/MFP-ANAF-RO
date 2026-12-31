@@ -39,7 +39,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 <br/>!*OBS*!: **Politicile** stau *deasupra*(se bazeaza pe sau au rol de conducere pt....) **BPMN**-ului, ca *ghid* și *gard de protecție*.
 <br/>Ele(**Politicile**) *nu* desenează fiecare *pas*, ci fixează *obiectivele*, *prioritățile* și *limitele tari*(ex. ce nu are voie **Agentul** să facă fără *aprobare umană*, *buget maxim de pași/cost*, când *escaladează*/intra in detaliere/adancime).
 
-In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonare-ierarhica(<b>stiva</b> din stanga: <b>5</b>, <b>4</b>⊃<b><i>2</i></b>,<b>3</b>) dar si cu relatia de colaborare/coordonare(la nivelul/statul/layer-ul 2/cel din mijloc, dintre componentele <b>4.BPMN</b> si <b>1.KG</b>):
+In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonare-ierarhica(<b>stiva</b> din stanga: <b>5</b>, <b>4</b>⊃<b><i>2</i></b>, <b>3</b>) dar si cu relatia de colaborare/coordonare(la nivelul/statul/layer-ul 2/cel din mijloc, dintre componentele <b>4.BPMN</b> si <b>1.KG</b>):
 
 <pre>
 <h5><u>PROCES</u>(ex.<i>Agent</i>,<i>JOB</i>)</h5>
