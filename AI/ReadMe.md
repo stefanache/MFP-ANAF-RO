@@ -48,7 +48,7 @@ In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonar
       
                                                   <b>5.</b>Politici
 
-                                                  <b>4.</b>BPMN(inclusiv   |   <b>1.</b>KG
+                                                  <b>4.</b>BPMN(inclusiv/⊃ |   <b>1.</b>KG
                                                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...     |
                                                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>DT/DMN)  |
 
