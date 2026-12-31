@@ -45,12 +45,15 @@ In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonar
 <h5><u>PROCES</u>(ex.<i>Agent</i>,<i>JOB</i>)</h5>
 
 - faza I. PLANIFICARE/PROGRAMARE/PREVIZIONARE/PROIECTARE:
+      
                                                   <b>5.</b>Politici
 
                                                   <b>4.</b>BPMN(inclusiv   |   <b>1.</b>KG
                                                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...     |
                                                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>2.</b>DT/DMN)  |
+
 - faza II. EXECUTIE/RunTime(<b>RT</b>):
+
                                                   <b>3.</b>FSM
 </pre>
 
