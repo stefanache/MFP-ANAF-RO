@@ -42,7 +42,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonare-ierarhica(<b>stiva</b> din stanga: <b>5</b>, <b>4</b>⊃<b><i>2</i></b>, <b>3</b>) dar si cu relatia de colaborare/coordonare(la nivelul/statul/layer-ul 2/cel din mijloc, dintre componentele <b>4.BPMN</b> si <b>1.KG</b>):
 
 <pre>
-<h5><u>PROCES</u>(ex.<i>Agent</i>,<i>JOB</i>)</h5>:
+<h5><u>PROCES</u>(ex.<i>Agent</i>,<i>JOB</i>)</h5>
 - faza I. PLANIFICARE/PROGRAMARE/PREVIZIONARE/PROIECTARE/CONCEPTIE:
       
                                     <b>5.Politici</b>(SCOP: Obiective, Prioritati, Compromisuri) |
