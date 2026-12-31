@@ -31,7 +31,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 
 - 3. **Mașini de stări(FSM / Statecharts)** — *controlul stării curente*. Când nu mai ajunge o singură/1 alegere, ai nevoie să știi în ce *fază* ești(draft → validat → trimis → eșuat), ce *tranziții* sunt permise și ce faci la *retry(reluare)* sau *timeout(expirare=depasirea duratei/cuantei de timp alocate...pt a primi un feed-back)*.
 <br/>!*OBS*!: **FSM** stă *dedesubtul* **BPMN**-ului, în runtime(**RT**).
-<br/>Când *motorul de workflow* sau bucla-**Agentului** rulează concret o instanță, **FSM**-ul ține *starea* reală(pending → running → waiting_approval → failed → compensated), validează *tranzițiile* permise și garantează că un *retry* nu execută de două ori aceeași *acțiune*.
+<br/>Când *motorul de workflow* sau bucla/loop-ul/procesul/fluxul-**Agentului** rulează concret o instanță(s procesului), **FSM**-ul ține *starea* reală(pending → running → waiting_approval → failed → compensated) a procesului/fluxului de lucru/workFlow, validează *tranzițiile* permise și garantează că un *retry* nu execută de două ori aceeași *acțiune*.
 
 - 4. **BPMN / Workflow-uri(orchestrare de procese)** — *fluxul cap-coadă*. Leagă(deci este si agregator!) mai multe *decizii*, *ramuri paralele*, *evenimente externe*, *așteptări*(inclusiv *aprobare umană*) și *compensări* când ceva *crapă* pe parcurs. Un nod de tip ***Business Rule Task*** dintr-un **BPMN** poate *ascunde* de fapt/exact un **arbore de decizie**.
      
@@ -72,7 +72,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 <br/>Pentru majoritatea sistemelor cu **Agenți** și **SKILL.md**, *toate* cele **5 straturi**(la capacitate *maximă*) sunt *supra*dimensionate.
 <br/>Merită să le adaugi doar când apare problema pe care o rezolvă:
 <br/>• ***Agent simplu/de baza(1–5 tool-uri, fără așteptări lungi)***: îți/ne ajung **politici**(**5**)  în **prompt** ***+*** **Arbore de decizie/[DT](https://ai.sulat.com/anatomy-of-an-excellent-opencode-skill-lessons-from-cloudflare-skill-0f853babc471)**(**2**) în **SKILL.md**.
-<br/>• ***Procese cu erori, reluări sau aprobare umană***: adaug[i/am] **FSM**(**3**) în **runtime/RT**
+<br/>• ***Procese cu erori, reluări sau aprobare umană(Human-in-Loop)***: adaug[i/am] **FSM**(**3**) în **runtime/RT**
 <br/>(și, dacă ai ***ramuri paralele*** sau mai **multe *servicii***(care cresc complexitatea), atunci mai adaugam si un **orchestrator** tip **BPMN**=**4**).
 <br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des(in timp si spatiu)***: abia atunci merită in/la final să întreți[i/nem] un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului vor/va pastra/tine/memora indexul(codificarea) fiecar[u/e]i resurse/obiect/cunostinta/idee/concept/nod/muchie si reteaua/graful de cunostinte(noduri si/+ arce/muchii/relatii).
 
