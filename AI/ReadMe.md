@@ -39,7 +39,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 <br/>!*OBS*!: **Politicile** stau *deasupra*(se bazeaza pe sau au rol de conducere pt....) **BPMN**-ului, ca *ghid* și *gard de protecție*.
 <br/>Ele(**Politicile**) *nu* desenează fiecare *pas*, ci fixează *obiectivele*, *prioritățile* și *limitele tari*(ex. ce nu are voie **Agentul** să facă fără *aprobare umană*, *buget maxim de pași/cost*, când *escaladează*/intra in detaliere/adancime).
 
-In final avem urmatoarea stiva:
+In final avem urmatoarea configuratie:
 <br/><pre><b>5.</b>Politici
 <b>4.</b>BPMN(inclusiv  |   <b>1.</b>KG
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...    |
