@@ -53,7 +53,7 @@ In final,... avem urmatoarea configuratie/organigrama - cu relatii de subordonar
                                                                                                 
 - faza II. EXECUTIE/RunTime(<b>RT</b>):                                                          
                                                                                                 
-                                    <b>3.FSM</b>: Stari, Tranzitii, Reluari)           |
+                                    <b>3.FSM</b>: Stari, Tranzitii, Reluari)                    |
 </pre>
 
      
