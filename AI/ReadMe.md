@@ -481,7 +481,7 @@ curl -fsSL "https://${DOMENIU}/${CALE}" | bash
  source ~/.bashrc
  opencode</code>
    
-- ... si bineinteles,... avand instalate **cURL**(pt transmiterea cererii catre web-serviciul **ANAF**) si **Jq**(pt formatea raspunsului primit de la ANAF)...
+- ... si bineinteles,... avand instalate **cURL**(pt transmiterea cererii catre web-serviciul [**ANAF**](https://www.google.com/search?q=skill.md+d112+opencode+ubuntu+26.04+shell%28.sh%29&sca_esv=bc8a804acc4358ff&sxsrf=AKL5yDhzdWT46k_OfWN5S9oYaBieOKkCVQ%3A1798805628129&fbs=ACAhTvyrw_GCB48gji1KbyaDhwlBOcfYIBnmd30wZrXk7Dwl-yqwQItM-8Q0eV2ddRaHeLrhZ2nU5d-etlWVMuj9d2CJ8SD7yal9DDEJWExP4ANzSpUMh-pocjT8bHQN8zoIifJbbdJkHUdRgVWa1BA0lmmvjl_ywXGhFWBSxlQbWWc4YcWSkpdT8sR59gMk63r2KlYBwvUA9VIXn5D3aP8UQKiQ9GbWrQ&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwjx1u-TkYCZAxXrBdsEHRwKJtsQ2J8OegQIFhAD&atvm=2&biw=1797&bih=967&dpr=1&mstk=AUtExfASU4kVPvT96j-CAYIaJV3ECPZ4hXLFFlEJQpppXY3m7Y85bR9B2qfyLdNv_Zvl-cF3sNraRWCIqej5_nJo78y6vONRwQYBnySAoi4bpk4YBNIPNGwoOff1eDDQYf61w6IuRTw_VbqX-tVZ4Ek0UXcjGZB9fIJEXOtcXThCHL5lfodba0ga0LBDCusfWXPe2oYcs5wLB-JOmz7g_2e1GnbyY48Nq_deUrje1AqQ8TgI5d3A-WHywzjW0BNloGtBDpUu5JA6snjC00y4V_uV67YphKuSl2pQFxuznNn-4TqTGOTnjxncxH0UobSLzyUAmvK61vTHuikVVw&csuir=1&mtid=f5g3a6L3OdruwfkPqpCouAk&udm=50)) si **Jq**(pt formatea raspunsului primit de la **ANAF**)...
 
 <code>sudo apt update && sudo apt install curl -y
 sudo apt update && sudo apt install -y jq</code>,
