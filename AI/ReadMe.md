@@ -561,7 +561,7 @@ CUI: 14399840
 Denumire: DANTE INTERNATIONAL SA
 Status înregistrare: INREGISTRAT din data 29.08.2006
 Data înregistrării: 2002-01-23
-Status RO-e-Factura: false
+Status [RO-e-Factura](https://faintechsolutions.com/blog/integrare-api-anaf-efactura-ghid/): false
 Nr. înregistrare COM: J2002000372404
 Cod CAEN: 4754
 
