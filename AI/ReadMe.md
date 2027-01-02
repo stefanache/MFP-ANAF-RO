@@ -600,8 +600,10 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 
 <code><b>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</b></code>
 
-Iata ce a raspuns:
+<details>
+<summary>Iata ce a raspuns:</summary>
 
+<hr/>
 <code>
  
  <b>/skills</b> #afiseaza inclusiv <b>skill</b>-ul nou-generat/creat de catre AI-Agentul <b><u>OpenCode</u></b>: <b>interpret-curl</b>
@@ -735,6 +737,9 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
  <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
  Build · Big Pickle · 18.7s · 122.2 tok/s</pre></code>
+
+<hr/>
+</details>
 
  - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat(deci ***manual*** din terminal ci nu automat folosind **Opencode**!!!) cateva dintre comenzile-**shell** oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut crea/genera manual(chiar eu), dar... desigur mult mai greu!!!:):
 
