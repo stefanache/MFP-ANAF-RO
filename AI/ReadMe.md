@@ -16,7 +16,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(mai mult "practic" decat "t
  - **MCP-urile** sunt ***biblioteci de... tools-uri/functii ori proceduri(best-practice/good-will)***, iar 
  - **LLM-ul** este ***limbajul de programare**(gen **Python,NodeJS,Rust,GO,PhP,C#**,...)*".
 
-***Remarca***: Cum deja cred ca stiti... anumite **skills**-uri, pot fi livrate(uneori chiar via/peste protocolul **MCP**), ca fiind/continand **tools**-uri(de buna practica)!!!
+***Remarca***: Cum deja cred ca stiti... anumite **skills**-uri, pot fi livrate(uneori chiar via/peste protocolul [**MCP**](https://media.licdn.com/dms/image/v2/D4D22AQEcA8ZUMYR2tA/feedshare-shrink_800/B4DaLUObezKkAg-/0/1798856882721?e=1800489600&v=beta&t=ry0HzjbiHvuJFpfQPBm0umJrSzm2FaTTY4SnmmXD7Nk)), ca fiind/continand **tools**-uri(de buna practica)!!!
 
 <details>
 <summary><b>Ierarhizarea & Priotizarea</b> privind utilizarea <b>Politicilor</b>(precum ...<b>HTN</b>/<b>GOAP</b>...) si a <b>Straturilor</b>/<i>Termenilor</i> <b>BPMN</b>(incluzand aici si... <b>DT/DMN</b>), <b>FSM</b>, <b>KG</b></summary>
