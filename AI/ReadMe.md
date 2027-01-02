@@ -15,7 +15,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 ***Remarca***: Cum deja cred observa deja anumite **skills**-uri pot fi livrate(peste protocolul **MCP**) ca fiind **tools**-uri(de buna practica)!!!
 
 <details>
-<summary><b>Ierarhizarea</b> privind utilizarea <b>BPMN</b> si <b>DT/DMN</b>, <b>FSM</b>, <b>KG</b></summary>
+<summary><b>Ierarhizarea</b> privind utilizarea <b>straturilor</b>/<i>termenilor</i> <b>BPMN</b> si <b>DT/DMN</b>, <b>FSM</b>, <b>KG</b></summary>
 
 <hr/>
 
