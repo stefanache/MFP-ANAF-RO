@@ -8,7 +8,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(mai mult "practic" decat "t
 
 <hr/>
 
-[*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea/maparea [d/î]ntre ***Programarea(tradițională)*** și *sistemele* **Agentice**(*bazate pe* **LLM**).<br/> 
+[*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea/maparea [d/î]ntre ***Programarea(tradițională)*** și *sistemele* **Agentice**(*bazate pe* [**LLM**](https://media.licdn.com/dms/image/v2/D4D22AQHOG6_DvJRNXQ/feedshare-shrink_800/B4DaKjLO9SJIAg-/0/1798033963393?e=1800489600&v=beta&t=ZL7GJGFl01YZwspSrDxwd9ioradptSVhfQy2rtqMTUU)).<br/> 
       
 "*[Maparea](https://medium.com/@mathcube7/huffman-coding-ade8e64f31bf)/asocierea este simplă*:
 
