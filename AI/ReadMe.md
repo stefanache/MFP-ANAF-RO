@@ -77,6 +77,10 @@ Cum se compară pe scurt - in **4 coloane** ->
 
 <hr/><hr/>
 
+<details>
+<summary>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</summary>
+
+
 <h5>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</h5>
 
  - [Jerry-Liu:  “document MCP server” for AI-agents](https://www.linkedin.com/posts/jerry-liu-64390071_ive-been-thinking-about-this-idea-of-a-activity-7326034385671983104-KU7l?utm_source=share&utm_medium=member_desktop&rcm=ACoAABLIPGMB6KpJrQjF9LX4I4WFQuRY84ckvhg)
@@ -462,6 +466,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
 
    <hr/>
    <hr/>
+</details>
 
 <h5><a href="https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124">Capitolul II</a>: Crearea de <a href="https://github.com/stefanache/MFP-ANAF-RO/edit/main/AI/interpret__zip"><b>skills</b></a>-uri(<i>skill.md</i>) pentru un shell/CLI/bash(<i>.sh</i>) local(un <a href="https://www.profox.ro/forum/viewtopic.php?t=7&start=290"><i>cURL</i></a> care verifica, daca... o companie/firma identificata prin <a href="https://www.firmeapi.ro/blog/api-anaf-php-validare-cui-date-firma-curl"><i>CUI</i>/ID-fiscal</a>... este inregistrata la <i>ANAF</i>/MFP/<a href="https://data.gov.ro/pages/developers">Gov.RO</a>, in <i>registrul de TVA/VAT</i>),  realizat cu si pt agentul-AI <i>OpenCode(OC)</i>(folosind <i>OC</i>'s ready-made <i>Big Pickle</i> ca si <i>LLM</i>)</h5
                                                                                                                                                                                          Acest skill a fost expus in mod gratuit pe marketplace-ul de skills-uri  <b>agensi.io</b>, sub denumirea <a href="https://www.agensi.io/skills/interpret-curl"><b>interpret_curl</b>.
