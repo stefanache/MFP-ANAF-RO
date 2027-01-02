@@ -136,7 +136,7 @@ Cum se compară pe scurt - in **4 coloane** ->
  - [ro-pt: Ghid agenti AI oferit de echipa OpenAI ](https://www.pt.ro/openai-ghid-agenti/)
    <br/><br/><b>Q</b>: Ce este un <b>Agent</b>?
 <br/><br/><b>A</b>: Ghidul <b>OpenAI</b> defineşte <b>Agentul</b> ca ...<br/>
-<br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow) în numele/pt utilizator[ului]”,
+<br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow: cautare in fisiere,BD,pe internet ori generare de cod, ori ...) în numele/pt utilizator[ului]”,
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
 <br/> ci DOAR <b>explica/povesteste/"nareaza"</b>, fiind deci ...un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
