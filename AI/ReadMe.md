@@ -906,6 +906,8 @@ flowchart TD
 1 directory, 1 file
 
 <b>cat $HOME/bin/interpret-curl</b>
+
+<details><summary><b>interpret-curl</b></summary><hr/>
 <pre>
 #!/bin/bash
 # interpret-curl - Format curl/API JSON output as a table using shell + jq
@@ -1036,6 +1038,7 @@ Domiciliu fiscal:
 EOF
 
 ...nelu@master:~$</pre></code>
+<hr/></details>
 
 <u>Observatie -Importanta: </u>
 <pre>
