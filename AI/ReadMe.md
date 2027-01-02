@@ -5,6 +5,7 @@
 Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teoretic)](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/ReadMe.md#capitolul-ii-crearea-de-skills-uriskillmd-pentru-un-shellclibashsh-localun-curl-care-verifica-daca-o-companiefirma-identificata-prin-cuiid-fiscal-este-inregistrata-la-anafmfpgovro-in-registrul-de-tvavat--realizat-cu-si-pt-agentul-ai-opencodeocfolosind-ocs-ready-made-big-pickle-ca-si-llm) voi implementa/crea efectiv un [***skill***](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938) denumit [***interpret_curl***](https://github.com/stefanache/MFP-ANAF-RO/blob/main/AI/ReadMe.md#capitolul-ii-crearea-de-skills-uriskillmd-pentru-un-shellclibashsh-localun-curl-care-verifica-daca-o-companiefirma-identificata-prin-cuiid-fiscal-este-inregistrata-la-anafmfpgovro-in-registrul-de-tvavat--realizat-cu-si-pt-agentul-ai-opencodeocfolosind-ocs-ready-made-big-pickle-ca-si-llm), folosindu-ma de agentul meu local [**OpenCode**](https://medium.com/reading-sh/anatomy-of-an-excellent-opencode-skill-lessons-from-cloudflare-skill-0f853babc471)(gratuit) si de LLM-ul din cloud-ul sau, **BIG Peackle**(care inca beneficiaza de o gratuitate-limitata).
 
 <hr/>
+
 [*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea între ***programarea tradițională*** și **sistemele agențice bazate pe LLM**.<br/> 
       
 "*Maparea/asocierea este simplă*:
