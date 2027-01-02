@@ -14,6 +14,11 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(practic mai mult decat teor
 
 ***Remarca***: Cum deja cred observa deja anumite **skills**-uri pot fi livrate(peste protocolul **MCP**) ca fiind **tools**-uri(de buna practica)!!!
 
+<details>
+<summary><b>Ierarhizarea</b> privind utilizarea termenilor <b>BPMN</b> si <b>DT/DMN</b>, <b>FSM</b>, </b>KG</b></summary>
+
+<hr/>
+
 !!! O [***ierarhizare***](https://www.google.com/search?q=am+cazut+ca+un+skill.md+contine+un+arbore+de+decizie+in+utilizarea+tool-urilor+si+atunci+ma+duce+cu+gandul+ca+ar+trebui+sa+am+in+gand+o+ierarhie+ceva+de+cenul+arbori+de+decizie%2C+BPMN%2CRetele+de+cunostinte+nu+neaparat+in+aceasta+ordine....de+fapt+aici+m-ar+interesa+ierarhizarea+conceptelor+din+zona+aceasta&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&udm=50&mtid=ggU1a7P1J5iHxc8PitXUwAI&mstk=AUtExfClzowD0Wgu2bQ__8cremmvFOWxMsZeHoPBoiE6lFeSfG8E_MsqNXrZ3Ua4_uRskFBMvQKXRCIVRXb-xfcP7e8rnhVJEJ5KPtH_d0uDdjrbmbIQK5q91V_8x4y2XezdyNLQIgt-HJ_wsQ17m03q-6TMhOgc7wUX69j7geMTPGVWH65LZ1iYRX4NrBvCQwXF1a7H9PP9DbtJ3NaMXsTG3ERzc2ye4UO2nIUDZjQzMC1hFo5GPSe-Hfo9998jKuB1-zjF4Yd0K_qaJQ&csuir=1) a acestor categorii de informatii/straturi(**KG**,**DT/DMN**,**FSM**,**BPMN**,**HTN/GOAP**,...) ar fi:
 
 În ordinea de la *fundal(reprezentarea lumii)* spre *execuție*(ce *face* **Agentul/JOB-ul** *pas cu pas*), ***ierarhia*** arată așa/astfel:
@@ -74,6 +79,10 @@ Cum se compară pe scurt - in **4 coloane** ->
 <br/>• ***Procese cu erori, reluări sau aprobare umană(Human-in-Loop)***: adaug[i/am] **FSM**(**3**) în **runtime/RT**
 <br/>(și, dacă ai ***ramuri paralele*** sau mai **multe *servicii***(care cresc complexitatea), atunci mai adaugam si un **orchestrator** tip **BPMN**=**4**).
 <br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des(in timp si/sau spatiu)***: abia atunci merită in/la final să întreți[i/nem] un **KG**(**1**) separat([**KG** driven](https://medium.com/@vashusingh2004.jan/building-an-ontology-driven-knowledge-graph-from-messy-business-data-to-ai-powered-querying-d38df8de62b6)); altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului vor/va pastra/tine/memora indexul(codificarea) fiecar[u/e]i resurse/obiect/cunostinta/idee/concept/nod/muchie si reteaua/graful de cunostinte(noduri si/+ arce/muchii/relatii).
+
+<hr/>
+
+</details>
 
 <hr/><hr/>
 
