@@ -137,8 +137,8 @@ Cum se compară pe scurt - in **4 coloane** ->
 <br/>„un sistem care execută/<b>acţionează</b> în mod autonom un flux-de-lucru(workflow) în numele/pt utilizator[ului]”,
 <br/>recunoscând când sarcina e terminată, corectându‑se sau cedând controlul la nevoie(<b>decide</b> ).
 <br/>O simplă interfaţă de <b>chat</b> pe/folosind un <b>LLM</b>, NU este <b>agent</b> dacă(pt ca...) NU <b>decide</b> şi NU <b>acţionează</b>,
-<br/> ci DOAR <b>explica/povesteste/"nareaza"</b> fiind un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
-<br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil si... unde precizia nu este critica)", folosind o <b>retea neuronala</b>(<b>NN</b>) care eventual este una recurenta(<b>RNN</b>).
+<br/> ci DOAR <b>explica/povesteste/"nareaza"</b>, fiind deci ...un simplu "NARATOR/PROZATOR/CAUTATOR de INFORMATII in/din vasta sa 
+<br/> ECICLOPEDIE(pe care a Invatat-o/Insusit-o/Memorat-o pe perioada antrenamentului sau anterior/prealabil si... unde precizia <b><i>nu este chiar atat de critica</i></b>)", folosind o <b>retea neuronala</b>(<b>NN</b>), care... eventual,... este una recurenta(<b>RNN</b>).
 <hr/>
 
 <details>
