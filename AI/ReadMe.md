@@ -1168,7 +1168,14 @@ Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum s
 
 <hr/>
 
+<details>
+<summary>Instalare <i></i>skill.md</i> pt acest tool/skill particular creat anterior: <b>interpret-curl</b> </summary>
+
+<hr/>
+
 ***PS***: Am cerut in conversatia mea cu **opencode** sa-mi creze/faca o arhiva **zip** pt a putea plasa/instala acest exemplu(*skill.md*) direct(intr-un **opencode** *deja*/*pre-**instalat**) si mai ales pt a o putea uterior sa o pot ditribui/share catre voi:
+
+<hr/>
 
 Iata ce am obtinut:
 
@@ -1211,7 +1218,7 @@ ls -la *.zip
 
 </code></br></b>
 
-*Explicație opțiuni:*
+*Explicație opțiuni **cURL**:*
 
 - -f = eroare dacă fișierul nu există(nu salvează o pagină HTML de eroare)
 - -L = urmărește redirect-urile GitHub
@@ -1258,6 +1265,10 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 - Desigur acest **CUI** este ales de mine la intamlare(cu titlu de exemplu) dar...<br/> dumneavoastra trebuie sa il inlocuiti cu **CUI**-ul dorit *efectiv*(de dumneavoastra)!!!
 - Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda urmatoare (desigur de sub **opencode**:)...:
 <br><b><code>/exit</code></b>
+
+<hr/>
+
+</details>
 
 Si acum la final de capitol,...ca 
 <details>
