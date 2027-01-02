@@ -1218,12 +1218,20 @@ ls -la *.zip
 
 </code><br/></b>
 
+<details>
+      <summary>Nota explicativa <i>optiuni</i> <b>cURL</b></summary>
+
+<hr/>
+
 *Explicație opțiuni **cURL**:*
 
 - -f = eroare dacă fișierul nu există(nu salvează o pagină HTML de eroare)
 - -L = urmărește redirect-urile GitHub
 - -O = salvează fișierul cu numele original
-  
+
+<hr/>
+
+</details>  
 
 ***1.*** **Instalare** (Retineti: cu **OpenCode** deja instalat ca si... ***pre-Requirement***)
 
