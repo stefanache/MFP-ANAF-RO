@@ -703,18 +703,19 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 ===========================================================
 <b>Fișiere generate:</b>
 
- <b> 1.</b> Definiția skill-ului (<i>permanent</i>)
+<b> 1.</b> Definiția skill-ului (<i>permanent</i>)
 ====================================
 /home/nelu/.claude/skills/interpret-curl/SKILL.md — 3.852 bytes
 
- Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
+Frontmatter YAML (name, description) + documentația skill-ului: trigger, usage, unde se pune scriptul, formatul de output, cerințe (curl + jq), exemple și diagrama Mermaid a pipeline-ului.
 
- <b> 2.</b>Scriptul executabil (<i>permanent</i>) 
+<b> 2.</b>Scriptul executabil (<i>permanent</i>) 
 ====================================
 /home/nelu/bin/interpret-curl — 4.142 bytes, chmod +x, în $PATH
 
- Conținut pe scurt (129 linii):
- ------------------------------
+Conținut pe scurt (129 linii):
+------------------------------
+
 #!/bin/bash
 # parsează --cui <nr> și --date <yyyy-mm-dd>
 # dacă --cui e dat → curl POST către webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva
@@ -725,24 +726,24 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 # sed -n 'Np' citește fiecare linie în variabile
 # scrie tabelul în /tmp/interpret-curl-output.txt și îl afișează
 
- <b> 3.</b> Fișiere <i>temporare</i>(se suprascriu la fiecare rulare)
+<b> 3.</b> Fișiere <i>temporare</i>(se suprascriu la fiecare rulare)
 =========================================================
- 
- Fișier	Mărime	Conținut
- ------ ------ --------
+
+Fișier	Mărime	Conținut
+------ ------ --------
 /tmp/interpret-curl-raw.json	1.896 B	Răspunsul JSON brut de la ANAF (ultima rulare: CUI 14399840)
 /tmp/interpret-curl-fields.txt	223 B	Cele 20 de valori extrase, câte una pe linie
 /tmp/interpret-curl-output.txt	769 B	Tabelul formatat final
 /tmp/interpret-curl-fields.txt — maparea linie → câmp:
- 1  14399840                              → CUI
- 2  DANTE INTERNATIONAL SA                → denumire
- 3  INREGISTRAT din data 29.08.2006       → stare_inregistrare
- 4  2002-01-23                            → data_inregistrare
- 5  false                                 → statusRO_e_Factura
- 6  J2002000372404                        → nrRegCom
- 7  4754                                  → cod_CAEN
- 8  true                                  → scpTVA
- 9  2002-02-01                            → data_inceput_ScpTVA
+1  14399840                              → CUI
+2  DANTE INTERNATIONAL SA                → denumire
+3  INREGISTRAT din data 29.08.2006       → stare_inregistrare
+4  2002-01-23                            → data_inregistrare
+5  false                                 → statusRO_e_Factura
+6  J2002000372404                        → nrRegCom
+7  4754                                  → cod_CAEN
+8  true                                  → scpTVA
+9  2002-02-01                            → data_inceput_ScpTVA
 10  (gol)                                 → data_sfarsit_ScpTVA
 11  Şos. Virtuţii                         → sdenumire_Strada
 12  148                                   → snumar_Strada
@@ -756,14 +757,12 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 20  (gol)                                 → dcod_Postal
 /tmp/interpret-curl-raw.json conține JSON-ul complet ANAF: date_generale (inclusiv adresa completă, cod poștal, forma de proprietate, organ fiscal competent), inregistrare_scop_Tva, inregistrare_RTVAI, stare_inactiv, inregistrare_SplitTVA, adresa_sediu_social, adresa_domiciliu_fiscal, plus notFound: [].
 
- <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
+<i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
- Build · Big Pickle · 18.7s · 122.2 tok/s 
-</pre>
+Build · Big Pickle · 18.7s · 122.2 tok/s </pre>
 </code>
 <hr/>
 </details>
-
 
  - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat(deci ***manual*** din terminal ci nu automat folosind **Opencode**!!!) cateva dintre comenzile-**shell** oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut crea/genera manual(chiar eu), dar... desigur mult mai greu!!!:):
 
