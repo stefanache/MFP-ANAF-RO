@@ -78,7 +78,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 <hr/><hr/>
 
 <details>
-<summary>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</summary>
+<summary><b>Capitolul I</b>" Link-uri/Referinte/Resurse <b>AI</b> utile</summary>
 
 
 <h5>Capitolul I. Link-uri/Referinte/Resurse <b>AI</b> utile:</h5>
