@@ -6,7 +6,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(mai mult "practic" decat "t
 
 <hr/>
 
-[*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea între ***programarea tradițională*** și **sistemele agențice bazate pe LLM**.<br/> 
+[*Nota*](https://generativeai.pub/run-your-own-ai-agent-locally-ollama-mcp-and-skills-explained-a913fe46e938): Mi-a placut analogia/asocierea/maparea [d/î]ntre ***Programarea(tradițională)*** și *sistemele* **Agentice**(*bazate pe* **LLM**).<br/> 
       
 "*[Maparea](https://medium.com/@mathcube7/huffman-coding-ade8e64f31bf)/asocierea este simplă*:
 
