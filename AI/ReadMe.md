@@ -693,14 +693,14 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 <b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b>
 <hr/>
 <code>
-<pre> (47 earlier lines)
+(47 earlier lines)
 
- Domiciliu fiscal:
-  Strada:     Str. Gara Herăstrău, nr. 6
-  Localitate: Sector 2 Mun. Bucureşti, sector 2
-  Cod postal: 
-
+Domiciliu fiscal:
+Strada:     Str. Gara Herăstrău, nr. 6
+Localitate: Sector 2 Mun. Bucureşti, sector 2
+Cod postal: 
 ===========================================================
+
 <b>Fișiere generate:</b>
 
 <b> 1.</b> Definiția skill-ului (<i>permanent</i>)
@@ -759,7 +759,7 @@ Fișier	Mărime	Conținut
 
 <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
-Build · Big Pickle · 18.7s · 122.2 tok/s </pre>
+Build · Big Pickle · 18.7s · 122.2 tok/s
 </code>
 <hr/>
 </details>
