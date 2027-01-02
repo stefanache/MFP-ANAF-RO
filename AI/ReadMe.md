@@ -564,7 +564,7 @@ Diferenta/Deosebirea(**OpenCode** versus(vs.) **shell/cli/bash**) este/ar fi ca.
 
 Dupa ce i-am cerut sa interpreteze rezultatul(**ai putea sa-l scrii interpretat sub forma de tabel ?**), 
 <details>
-      <summary>iata ce mi-a oferit:</summary>
+      <summary>iata ce raspuns mi-a oferit:</summary>
 
 <hr/>
 
@@ -653,9 +653,7 @@ Apoi am intrebat:
 <details>
       <summary>raspunsul dat</summary>
 <hr/>
-<code>
- <pre>
-−3 commands, 2 thoughts, 1 read
+<code><pre>−3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
 
  <b>$ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1 </b>
