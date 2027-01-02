@@ -647,13 +647,14 @@ Build · Big Pickle · 4.4s · 138.4 tok/s
 
 Apoi am intrebat:
 
- <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>
+ <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>... si iata...
 
-... si iata...
 <details>
-      <summary>raspunsul dat</summary>
+<summary>...raspunsul oferit/acordat:</summary>
+      
 <hr/>
-<code><pre>−3 commands, 2 thoughts, 1 read
+
+<code> <pre> −3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
 
  <b>$ ls -la /home/nelu/.claude/skills/ /home/nelu/.claude/skills/interpret-curl/; echo; ls -la /home/nelu/bin/; echo; ls -la /tmp/interpret-curl* 2>&1; echo; ls -la /home/nelu/.claude/ 2>&1 </b>
@@ -745,9 +746,10 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
  <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
- Build · Big Pickle · 18.7s · 122.2 tok/s</pre></code>
+ Build · Big Pickle · 18.7s · 122.2 tok/s </pre> </code>
 
 <hr/>
+
 </details>
 
  - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat(deci ***manual*** din terminal ci nu automat folosind **Opencode**!!!) cateva dintre comenzile-**shell** oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut crea/genera manual(chiar eu), dar... desigur mult mai greu!!!:):
