@@ -114,7 +114,7 @@ Cum se compară pe scurt - in **4 coloane** ->
    Aici ne putem concentra pe <i>documente</i>(fisierele sunt containere de continut-document care sunt vazute ca si <i>sursa de date</i>!).
    <b>Agenții</b> pot interacționa cu <i>documentele</i> în câteva moduri:
    1. <b><i>Căutare</i></b>:    Ei pot <b><i>interoga</i></b> o interfață <b>API</b> cu parametri preciși pentru a căuta <i>fișiere</i>/<i>metadate pe/de fișiere</i>.
-   2. <b><i>Recuperare</i></b>: Pot face <b><i>căutări semantice</i></b> pentru a găsi <i>sursa relevantă de date</i> (acesta este doar <b>RAG</b>!)
+   2. <b><i>Recuperare</i></b>: Pot face <b><i>căutări semantice</i></b> pentru a găsi <i>sursa relevantă de date</i> (acesta este doar <img width="800" height="1000" alt="image" src="https://github.com/user-attachments/assets/7a6ba1a0-d811-4fd2-bef9-64ef038b9ad1"><b>RAG</b></img>!)
    3. <b><i>Analiză</i></b>:    Pot <b><i>interoga</i></b> o bază de date(<b>BD</b>) structurată pentru a obține informații agregate din <i>documentele</i> lor
                                 (rezumate/sumarizari).
    4. <b><i>Manipulare</i></b>: Pot apela un set de funcții expuse de/dupa tipul-de-<i>fișier</i> pentru a <b><i>manipula</i></b> <i>fișierul</i>
