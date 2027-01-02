@@ -908,7 +908,7 @@ flowchart TD
 <b>cat $HOME/bin/interpret-curl</b>
 
 <details>
-<summary><b>interpret-curl</b></summary>
+      <summary><b>interpret-curl</b></summary>
 
 <hr/>
 
@@ -1042,7 +1042,10 @@ Domiciliu fiscal:
 EOF
 
 ...nelu@master:~$</pre></code>
-<hr/></details>
+
+<hr/>
+
+</details>
 
 <u>Observatie -Importanta: </u>
 <pre>
