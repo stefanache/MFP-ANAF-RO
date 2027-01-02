@@ -142,7 +142,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 <hr/>
 
 <details>
-<summary>NOTA/OBS privind notiuni ca... <b>LLM</b>, <b>Agent</b>, Protocol-<b>AI</b>,...</summary>      
+<summary>NOTA/OBS preliminara privind notiuni ca... <b>LLM</b>, <b>Agent</b>, Protocol-<b>AI</b>,...</summary>      
 
 <hr/>
 <i><b>Nota/OBS:</b></i><br/>
@@ -162,6 +162,11 @@ Cum se compară pe scurt - in **4 coloane** ->
 <hr/>
 
 </details>
+
+<details>
+<summary>Instalarea <i>plugin</i>-ului OpenCode(<b>OC</b>) pt transmiterea de comenzi via WiFi/LAN din WhatsApp(<b>WA</b>)-ul smartPhone-ului</summary>
+
+<hr/>
 
 <br/>Revenind la **Agenti**,... de pilda,... in conversatia ta, ai putea sa-i ceri Agentului tau <b>OpenCode</b>(*aplicatiei*-[**OpenCode**](https://blog.devgenius.io/opencode-is-best-for-me-5ea2e1fb4854),...folosind pt conversatie chiar **LLM-ul** sau/propriu, din **cloud**: <b>Big Pickle</b>), sa instaleze un **plugin-bridge**-**OpenCode**, pt **Whatsapp**, fara a fi nevoie de un **API**(cu chei,logari etc...), si care  in final. sa-ti permita sa... transmiti mesaje/czi-**OpenCode**(pt *serviciul/serverul* sau permanent/activ **OpenCode**) via/prin <b>WhatsApp</b>,... direct de pe smartPhone-ul tau local, instalare(de **bridge**) care este ceruta *aplicatiei*-**OpenCode**(din PC), spunandu-i(in/din terminalul **OpenCode**-ului)... intr-o sesiune de terminal, din *aplicatia*-**OpenCode**,... ceva de genul [urmator](https://github.com/issacjohn/opencode-whatsapp):
 
@@ -403,6 +408,9 @@ Build · Big Pickle · 36.5s · 56.2 tok/s
 Astfel pot da comenzi din **Whatsapp**(de pe telefonul/smarPhone-ul meu... de parca ar fi o "*teleComanda* pt PC") si asta...in timp ce... ma uit sa spunem la TV, sau/ori navighez pe internet.
 <br/>Practic plasez comenzi, pentru serviciul-**OpenCode** instalat de aplicatia-**OpenCode**, din/de pe PC-ul meu, direct si de la distanta(max 30m)...din smartPhone-ul meu(conectat la routerul retelei mele locale).
 
+<hr/>
+
+</details>
  
  - [A step-by-step guide to creating an AI Travel Agent with Microsoft AutoGen Studio](https://medium.com/@wxia8888/a-step-by-step-guide-to-creating-an-ai-travel-agent-with-microsoft-autogen-studio-7295592331ac)
  - [30 LLM-uri pt. drept(law)-financiar](https://www.lawstudies.ro/llm/drept-financiar); [FinGPT](https://levelup.gitconnected.com/fingpt-open-source-llm-for-finance-e8ec10d0bf40)-[framework(img)](https://miro.medium.com/v2/resize:fit:1400/1*NcxcT0TfKAK8vZYBAsFAFQ.png)
