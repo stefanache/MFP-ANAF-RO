@@ -641,8 +641,19 @@ Domiciliu fiscal:
 ===========================================================
 Build · Big Pickle · 4.4s · 138.4 tok/s
 </pre>
+</code>
+<hr/>
+</details>
+
+Apoi am intrebat:
 
  <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>
+
+... si iata...
+<details>
+      <summary>raspunsul dat</summary>
+<hr/>
+<code>
  <pre>
 −3 commands, 2 thoughts, 1 read
 +Thought · 1.3s
