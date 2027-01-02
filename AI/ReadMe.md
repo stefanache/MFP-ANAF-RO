@@ -164,7 +164,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 </details>
 
 <details>
-<summary>Instalarea <i>plugin</i>-ului OpenCode(<b>OC</b>) pt transmiterea de comenzi via WiFi/LAN din WhatsApp(<b>WA</b>)-ul smartPhone-ului</summary>
+<summary>Instalarea <i>plugin</i>-ului OpenCode(<b>OC</b>) pt transmiterea de comenzi(via local-WiFi/LAN)... din WhatsApp(<b>WA</b>)-ul smartPhone-ului</summary>
 
 <hr/>
 
