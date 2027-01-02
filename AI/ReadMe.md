@@ -695,11 +695,9 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 </details>
 
 <details>      
-<summary>
-<b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b>
-</summary>
+<summary><b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b></summary>
 <hr/>
-<code> 
+<code>
 <pre> (47 earlier lines)
 
  Domiciliu fiscal:
