@@ -1209,8 +1209,10 @@ Si acum la final de capitol,...ca **Bonus**....
 <br/>dumneavoastra doar sa urmariti buna desfasurare a intregului proces.
 <br/>In prealabil, poate ar trebui totusi sa schimbati doar modelul(**/models**) si sa treceti manual(prin comanda directa de sub capota... <br/>deci direct de sub **OpenCode**) pe **Big Pickle**!
 
-Dar stai...sa lamurim totusi limitarile...
+Dar stai...sa lamurim totusi cateva dintre ...
 
+<details>
+<summary>Limitarile <b>OpenCode(OC)</b></summary>      
 <hr/>
 
 <pre>
@@ -1241,6 +1243,9 @@ modelul-cloud <b>Big Pickle</b> face parte din oferta <i>gratuită</i> <b>OpenCo
   Accesul gratuit la <b>API</b>-ul acestui model funcționează exclusiv prin clientul-oficial <b>OpenCode</b>(începând cu versiunea <b>v2</b>); 
   apelurile directe din alte aplicații sau scripturi externe sunt blocate (eroare <b>HTTP 403</b>).
 
+<hr/>
+</details>
+      
 <i><b>Ce alternative ai dacă vrei gratuitate 100% permanentă?</b></i>
 
 Dacă ai nevoie de un mediu complet gratuit pe termen lung și cu confidențialitate totală, poți conecta <b>OpenCode</b> la 
