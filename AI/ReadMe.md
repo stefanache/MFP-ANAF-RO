@@ -470,7 +470,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
 </details>
 
 <details>
-<summary><b>Capitolul II</b>:  Crearea unui <b>skill/md</b> local pentru un Ubuntu-shell via <i>cURL</i> care verifica daca... o companie/firma(identificata prin <i>CUI</i>)... este inregistrata la <i>ANAF</i>, in <i>registrul de TVA/VAT</i>,  realizat cu si pt agentul-AI <i>OpenCode(<b>OC</b>)</i></summary>
+<summary><b>Capitolul II</b>:  Crearea unui <b>skill/md</b> local/<i>OpenCode(<b>OC</b>)</i> pentru un <b>Ubuntu-shell</b> via <i><b>cURL</b></i> care verifica daca... o companie/firma(identificata prin <i><b>CUI</b></i>)... este inregistrata in <i>registrul de TVA/VAT</i>, la <i>ANAF</i></summary>
 
 <hr/><hr/>
 
