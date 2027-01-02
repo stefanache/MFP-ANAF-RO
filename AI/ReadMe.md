@@ -73,7 +73,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 <br/>• ***Agent simplu/de baza(1–5 tool-uri, fără așteptări lungi)***: îți/ne ajung **politici**(**5**)  în **prompt** ***+*** **Arbore de decizie/[DT](https://ai.sulat.com/anatomy-of-an-excellent-opencode-skill-lessons-from-cloudflare-skill-0f853babc471)**(**2**) în **SKILL.md**.
 <br/>• ***Procese cu erori, reluări sau aprobare umană(Human-in-Loop)***: adaug[i/am] **FSM**(**3**) în **runtime/RT**
 <br/>(și, dacă ai ***ramuri paralele*** sau mai **multe *servicii***(care cresc complexitatea), atunci mai adaugam si un **orchestrator** tip **BPMN**=**4**).
-<br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des(in timp si spatiu)***: abia atunci merită in/la final să întreți[i/nem] un **KG**(**1**) separat; altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului vor/va pastra/tine/memora indexul(codificarea) fiecar[u/e]i resurse/obiect/cunostinta/idee/concept/nod/muchie si reteaua/graful de cunostinte(noduri si/+ arce/muchii/relatii).
+<br/>• ***Domeniu cu multe entități, excepții și relații care se schimbă des(in timp si spatiu)***: abia atunci merită in/la final să întreți[i/nem] un **KG**(**1**) separat([**KG** driven](https://medium.com/@vashusingh2004.jan/building-an-ontology-driven-knowledge-graph-from-messy-business-data-to-ai-powered-querying-d38df8de62b6)); altfel, câteva *fișiere structurate de referință* sau *o bază relațională simplă* sunt mult mai ușor de ținut curate - Fisierele/BD **KG**-ului vor/va pastra/tine/memora indexul(codificarea) fiecar[u/e]i resurse/obiect/cunostinta/idee/concept/nod/muchie si reteaua/graful de cunostinte(noduri si/+ arce/muchii/relatii).
 
 <hr/><hr/>
 
