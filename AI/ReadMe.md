@@ -673,12 +673,9 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 </pre>
 </code>
 <hr/>
-</details>
 
-<details>      
-<summary>
  <b> $ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md </b>
-</summary>
+
 <hr/>
 <code> 
 <pre> (131 earlier lines)
@@ -692,10 +689,8 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 </pre>
 </code>
 <hr/>
-</details>
-
-<details>      
-<summary><b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b></summary>
+    
+<b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b>
 <hr/>
 <code>
 <pre> (47 earlier lines)
