@@ -640,7 +640,7 @@ Build · Big Pickle · 4.4s · 138.4 tok/s
 total 20
 drwxrwxr-x  3 nelu nelu 4096 Aug  7 10:31 .
 drwxr-x--- 93 nelu nelu 4096 Dec 13 19:03 ..
--rw-rw-r--  1 nelu nelu  228 Aug  7 09:56 CLAUDE.md
+-rw-rw-r--  1 nelu nelu  228 Aug  7 09:56 [CLAUDE.md](https://python.plainenglish.io/10-new-claude-code-skills-you-probably-havent-discovered-yet-2848c2dad24c)
 -rw-rw-r--  1 nelu nelu  457 Aug  7 10:31 settings.json
 drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 →Explored: 1 read
@@ -1065,7 +1065,7 @@ EOF
 
 Iata [raspunsul](https://www.google.com/search?q=exista+astazi+un+server-MCP+sau+un+skill.md+pt+OpenCode+sau+alt+agent+care+creaza+e-factura+xml+in+format+UBL2.2+stocat+public+in+github%3F&sourceid=chrome&ie=UTF-8&amc=1&aep=42&cud=0&source=chrome.crn.rb&mtid=A9kfa9_dBserxc8P1sz1iQQ&mstk=AUtExfBpRDVbVo7nRtP83rVDQaGMyyctWWhDkZj1qTXSlE2uQvLRlkxGHJ29IwKLKsb8knn89d_PfNID-Rd6V2IfGHlrhS_VZWbJquLxek4WLa1QrBVPowLUCZ1dEKTCLtlgCkNAwjt4sll_6k50eISQbN4AVHEXjvGMJm7EgboyeCXUP4HFnnnW5-16ACPq_HknFax8FITJziCLrAjZLQ3KoyGND5T3Ko5OyZFpHnLt_5AuoMwoFWKChtM0U5nn_QZcQ0uZVS55_bNghQ&csuir=1&udm=50):
 
-În acest moment pe **GitHub** nu există colecții dedicate de tip **SKILL.md**(formatul **OpenCode** / **Claude** ***Skills***) strict pentru instituțiile din **România(RO)**, însă soluția pe care o recomand este folosirea serverelor **MCP**(Model Context Protocol) — **OpenCode** suportă nativ **MCP**, iar comunitatea din **România** a publicat deja mai multe servere și **SDK**-uri pe **GitHub**.
+În acest moment pe **GitHub** nu există colecții dedicate de tip **SKILL.md**(formatul **OpenCode** / [**Claude** ***Skills***](https://python.plainenglish.io/10-new-claude-code-skills-you-probably-havent-discovered-yet-2848c2dad24c)) strict pentru instituțiile din **România(RO)**, însă soluția pe care o recomand este folosirea serverelor **MCP**(Model Context Protocol) — **OpenCode** suportă nativ **MCP**, iar comunitatea din **România** a publicat deja mai multe servere și **SDK**-uri pe **GitHub**.
 1. **[Servere MCP](https://mcpservers.org/servers/github-com-foreverworks-mcps-tree-main-servers-anaf-efactura) / Servere** ce expun **LLM**-uri pe ***GitHub*** (compatibile cu [**OpenCode**](https://github.com/farmage/opencode-skills), **Claude Code**, **Cursor**)
 
 Acestea oferă agentului unelte directe de apelare a **API**-urilor *oficiale*(**e-Factura**, **SPV**, **BNR**, **CUI**), fără să fie nevoie să scrii tu integrarea:
