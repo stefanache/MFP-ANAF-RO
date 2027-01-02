@@ -907,7 +907,11 @@ flowchart TD
 
 <b>cat $HOME/bin/interpret-curl</b>
 
-<details><summary><b>interpret-curl</b></summary><hr/>
+<details>
+<summary><b>interpret-curl</b></summary>
+
+<hr/>
+
 <pre>
 #!/bin/bash
 # interpret-curl - Format curl/API JSON output as a table using shell + jq
