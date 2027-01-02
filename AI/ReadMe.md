@@ -17,7 +17,7 @@ Apoi,...ceva mai jos,... in cel de-al [2-lea capitol(mai mult "practic" decat "t
 ***Remarca***: Cum deja cred ca stiti... anumite **skills**-uri, pot fi livrate(uneori chiar via/peste protocolul **MCP**), ca fiind/continand **tools**-uri(de buna practica)!!!
 
 <details>
-<summary><b>Ierarhizarea</b> privind utilizarea <b>Politicilor</b>(precum ...<b>HTN</b>/<b>GOAP</b>...) si a <b>straturilor</b>/<i>termenilor</i> <b>BPMN</b> si <b>DT/DMN</b>, <b>FSM</b>, <b>KG</b></summary>
+<summary><b>Ierarhizarea</b> privind utilizarea <b>Politicilor</b>(precum ...<b>HTN</b>/<b>GOAP</b>...) si a <b>Straturilor</b>/<i>Termenilor</i> <b>BPMN</b>(incluzand aici si... <b>DT/DMN</b>), <b>FSM</b>, <b>KG</b></summary>
 
 <hr/>
 
