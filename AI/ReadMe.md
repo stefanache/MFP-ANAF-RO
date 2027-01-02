@@ -490,7 +490,7 @@ Methodologies and Off-the-Shelf Examples](https://download.ssrn.com/2024/6/29/46
  - [<b>Set-Up MCP-server</b>](https://thenewstack.io/how-to-set-up-a-model-context-protocol-server/)
  - [<b>Agile CRM MCP Server</b>](https://www.appypieautomate.ai/integrate/mcp/agile-crm)
  - [<b>wiki.ro - MCP server</b>](https://aiparte.ro/rowiki/)
- - Others Few Examples of MCP Servers:
+ - Alte cateva example de Servere **MCP**:
    
     -- [Filesystem Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem): Reads/writes local files.<br/>
     -- [Terminal Server](https://github.com/RichardTheuws/mcp-terminal-server): Executes commands on a machine.<br/>
