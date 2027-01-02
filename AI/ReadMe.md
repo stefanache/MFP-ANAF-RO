@@ -142,7 +142,7 @@ Cum se compară pe scurt - in **4 coloane** ->
 <hr/>
 
 <details>
-<summary>NOTA/OBS preliminara privind notiuni ca... <b>LLM</b>, <b>Agent</b>, Protocol-<b>AI</b>,...</summary>      
+<summary>NOTA/OBS preliminara privind notiuni ca... <b>LLM</b>, <b>Agent</b>(cum ar fi/spre exemplu: OpenCode/<b>OC</b>), Protocol-<b>AI</b>,...</summary>      
 
 <hr/>
 <i><b>Nota/OBS:</b></i><br/>
