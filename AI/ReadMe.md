@@ -562,7 +562,11 @@ cui:  14399840
 
 Diferenta/Deosebirea(**OpenCode** versus(vs.) **shell/cli/bash**) este/ar fi ca.... de sub agent.... rezultatul intors... nu mai este atat de *ne*prietenos(la citit), deoarece **LLM**-ul il va interpreta/parsa mai intai si abia apoi il va reda, intr-un mod... pe care utilizatorul final (adica eu sau dvs) sa il poata intelege mult mai usor(*human-redable*:).
 
-Dupa ce i-am cerut sa interpreteze rezultatul(**ai putea sa-l scrii interpretat sub forma de tabel ?**), iata ce mi-a oferit:
+Dupa ce i-am cerut sa interpreteze rezultatul(**ai putea sa-l scrii interpretat sub forma de tabel ?**), 
+<details>
+      <summary>iata ce mi-a oferit:</summary>
+
+<hr/>
 
 <code><b>ai putea sa-l scrii interpretat sub forma de tabel ?</b>
 +1 thought
@@ -586,6 +590,9 @@ Cod postal domiciliu	(vid)
 Judet domiciliu	MUNICIPIUL BUCUREŞTI (cod 40, Auto: B)
 ţară	(nu specificată explicit, presupun România)
 Note: Compania are înscrierea în Registrul Comerţului din 2002 și este activă pentru TVA din 2002-02-01. Adresa socială și fiscală coincide în același clădire Globalworth Square, dar sectorii diferă (Sector 6 vs Sector 2).</code>
+
+<hr/>
+</details>
 
 Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-shell de mai sus(cele care care in final lanseaza **cURL**-ul) impreuna cu **jq**(ca interpretor al rezultatului json receptionat de la **ANAF**) si sa scrie un interprrtor in bash(shell / **.sh**) iar dupa aceea sa creeze pt acesta si un fisier **skill.md** astfel ca munca asta(de fapt planul acesta) sa nu mai fie nevoie sa o mai repet pe/in viitor.
 
