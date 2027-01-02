@@ -1169,7 +1169,7 @@ Dacă vrei referinte de articole și ghiduri despre cum funcționează și cum s
 <hr/>
 
 <details>
-<summary>Instalare <i></i>skill.md</i> pt acest tool/skill particular creat anterior: <b>interpret-curl</b> </summary>
+<summary>Instalare <i>skill.md</i> pt acest tool/skill particular creat anterior: <b>interpret-curl</b> </summary>
 
 <hr/>
 
@@ -1188,16 +1188,16 @@ Deci ce aveti de facut pt a-l plasa in **opencode**-ul dvs preinstalat ?
 
 Descarcati zip-ul meu **interpret-curl-skill.zip** <br/>din directorul acesta.... **AI/interpret-curl-skill.zip**:
 
-<br> Nota: 
+<br/> Nota: 
 
 <br/>        - Daca folositi  **Git**( in loc de **curl**) si nu-l aveti deja instalat pe **Ubuntu 24 ori 26 . 04**<br/>(*daca nu aveti deja **git**-ul instalat in prealabil?!*)
-<br>         - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
-<br> Asadar ... <b>Ctrl+Alt+T</b> - pt a deschide o ferestra de terminal <b>shell/CLI/bash</b> si apoi...<br/>
+<br/>        - Dar in principiu **cURL** ar fi indeajuns pt descarcarea arhivei-**zip** si eventual a acestui fisier **ReadMe.md**...!
+<br/> Asadar ... <b>Ctrl+Alt+T</b> - pt a deschide o ferestra de terminal <b>shell/CLI/bash</b> si apoi...<br/>
 <br/><b><code>
 clear
 sudo apt update
 sudo apt install -y git unzip
-git --version</code></br></b>
+git --version</code><br/></b>
 
 ....si apoi...
 
@@ -1216,7 +1216,7 @@ curl -fL -O "https://raw.githubusercontent.com/stefanache/MFP-ANAF-RO/main/AI/Re
 dir *.zip
 ls -la *.zip
 
-</code></br></b>
+</code><br/></b>
 
 *Explicație opțiuni **cURL**:*
 
@@ -1264,13 +1264,13 @@ opencode run --model opencode/big-pickle "Folosește @interpret-curl pentru CUI 
 
 - Desigur acest **CUI** este ales de mine la intamlare(cu titlu de exemplu) dar...<br/> dumneavoastra trebuie sa il inlocuiti cu **CUI**-ul dorit *efectiv*(de dumneavoastra)!!!
 - Pt a parasi **opencode**(pt a iesi din sesiunea curenta de utilizare a sa!) folositi comanda urmatoare (desigur de sub **opencode**:)...:
-<br><b><code>/exit</code></b>
+<br/><b><code>/exit</code></b>
 
 <hr/>
 
 </details>
 
-Si acum la final de capitol,...ca 
+Si acum la final de capitol,...ca... 
 <details>
 <summary><b>Bonus</b>....</summary>
 
