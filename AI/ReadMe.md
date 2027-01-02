@@ -670,10 +670,18 @@ drwxr-x--- 93 nelu nelu 4096 Dec 13 19:03 ..
 drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 →Explored: 1 read
 +Thought · 528ms
+</pre>
+</code>
+<hr/>
+</details>
 
+<details>      
+<summary>
  <b> $ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md </b>
- 
-(131 earlier lines)
+</summary>
+<hr/>
+<code> 
+<pre> (131 earlier lines)
     D --> E
     E --> F[Extract fields with jq > /tmp/interpret-curl-fields.txt]
     F --> G[Read each field by line number with sed]
@@ -681,9 +689,18 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
     H --> I[Output to stdout]
     I --> End
 ```
+</pre>
+</code>
+<hr/>
+</details>
+
+<details>      
+<summary>
 <b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b>
- 
-(47 earlier lines)
+</summary>
+<hr/>
+<code> 
+<pre> (47 earlier lines)
 
  Domiciliu fiscal:
   Strada:     Str. Gara Herăstrău, nr. 6
@@ -748,13 +765,12 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 
  <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
- Build · Big Pickle · 18.7s · 122.2 tok/s </pre> 
- 
- </code>
-
+ Build · Big Pickle · 18.7s · 122.2 tok/s 
+</pre>
+</code>
 <hr/>
-
 </details>
+
 
  - De curiozitate am deschis in paralel o alta fereastra terminal(nelu@master:~$) si am incercat(deci ***manual*** din terminal ci nu automat folosind **Opencode**!!!) cateva dintre comenzile-**shell** oferite in raspuns(de fapt am vrut sa vad ce contin cele 2 fisiere **permanente**, generate automat si pe care le-as fi putut crea/genera manual(chiar eu), dar... desigur mult mai greu!!!:):
 
