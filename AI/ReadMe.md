@@ -601,7 +601,7 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 <code><b>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</b></code>
 
 <details>
-<summary>Mai intai l-am cautat sa vedem daca exista si apoi l-am testat:</summary>
+<summary>Mai intai l-am cautat(in consola <b>OC</b>), sa vedem daca exista si apoi l-am testat(tot de sub aplicatia/consola-<b>OC</b>):</summary>
 
 <hr/>
 <code>
