@@ -674,7 +674,7 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 </code>
 <hr/>
 
- <b> $ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md </b>
+<b> $ cat /home/nelu/.claude/skills/interpret-curl/SKILL.md </b>
 
 <hr/>
 <code> 
@@ -693,7 +693,7 @@ drwxrwxr-x  4 nelu nelu 4096 Dec 13 19:03 skills
 <b> $ echo "--- fields.txt ---"; cat -n /tmp/interpret-curl-fields.txt; echo; echo "--- raw.json ---"; cat /tmp/interpret-curl-raw.json; echo; echo; echo "--- output.txt ---"; cat /tmp/interpret-curl-output.txt </b>
 <hr/>
 <code>
-(47 earlier lines)
+<pre>(47 earlier lines)
 
 Domiciliu fiscal:
 Strada:     Str. Gara Herăstrău, nr. 6
@@ -717,7 +717,7 @@ Conținut pe scurt (129 linii):
 ------------------------------
 
 #!/bin/bash
-# parsează --cui <nr> și --date <yyyy-mm-dd>
+# parsează --cui <nr> și --date \<yyyy-mm-dd\>
 # dacă --cui e dat → curl POST către webservicesp.anaf.ro/api/PlatitorTvaRest/v9/tva
 # altfel → citește JSON de pe stdin
 # salvează în /tmp/interpret-curl-raw.json
@@ -759,7 +759,7 @@ Fișier	Mărime	Conținut
 
 <i><b>Observație</b></i>: raw.json are mult mai multe date decât afișează tabelul (ex. stare_inactiv, statusSplitTVA, organFiscalCompetent, forma_juridica, adresa completă cu detalii). Dacă vrei, pot extinde scriptul să le includă.
 
-Build · Big Pickle · 18.7s · 122.2 tok/s
+Build · Big Pickle · 18.7s · 122.2 tok/s</pre>
 </code>
 <hr/>
 </details>
