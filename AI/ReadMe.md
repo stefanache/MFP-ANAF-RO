@@ -601,7 +601,7 @@ Apoi am cerut din **Opencode**(model=**Big Pickle**) sa foloseasca comenzile-she
 <code><b>arata-mi unde ai stocat fisierele generate pt **skill.md** si interpret-curl si ce contin</b></code>
 
 <details>
-<summary>Iata ce a raspuns:</summary>
+<summary>Mai intai l-am cautat sa vedem daca exista si apoi l-am testat:</summary>
 
 <hr/>
 <code>
@@ -645,7 +645,7 @@ Build · Big Pickle · 4.4s · 138.4 tok/s
 <hr/>
 </details>
 
-Apoi am intrebat:
+...Iar, apoi am intrebat:
 
  <b>arata-mi unde ai stocat fisierele generate pt skill.md si interpret-curl si ce contin</b>... si iata...
 
