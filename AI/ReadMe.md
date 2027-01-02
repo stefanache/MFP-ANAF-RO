@@ -171,6 +171,11 @@ Cum se compară pe scurt - in **4 coloane** ->
 
 ...si dupa instalarea <b>bridge</b>-ului/<b>plugin</b>-ului,...direct din aplicatia-<b>OpenCode</b>, rulati comanda urmatoare...<br/><b><code> xdg-open ~/.local/share/opencode/whatsapp/qr.html</code></b>
 
+<details>
+<summary>Dialog-ul meu cu... <b>OpenCode</b>(in consola <b>OC</b>):</summary>
+
+<hr/>
+
 Iata de fapt intregul meu *dialog* de la/cu consola aplicatiei-**OpenCode**:
 
 <pre>...
@@ -391,8 +396,10 @@ Build · Big Pickle · 36.5s · 56.2 tok/s
  ...
 
 </pre>
- 
-<br/>Astfel, dupa "legarea"/atasarea/"<b>pair</b><i>ing</i>" dintre  **bridge**-ului(nou instalat de aplicatia-opencode) din PC-ul meu local, cu decice-ul/smartphone-ul meu(atasarea telefonului meu din Android OS din aplicatia **WhatsApp**, prin citirea, din aplicatia **WhatsApp(Android)**, a codului-**QR** din PC-ul meu, deschisa de aplicatia-OpenCode, prin deschiderea in browser a fisierului **qr.html**, deschis in browserul de pe PC, cu ajutorul utilitarul **xdg-open**), am putut da comenzi specifice(ls,status,where...) dar si oricare alte comenzi de la distanta(din reteaua mea locala totusi), direct din **Whatsapp**-ul de pe smartPhone-ul personal(conectat la reteaua mea locala si atasat la bridge-ul, instalat ca plugin in/din **OpenCode**), ca si cand as fi fost in fata terminalului cu **opencode** deschis. Numai ca... *aplicatia* **opencode** din PC, nu trebuie deschisa, deoarece **opencode**-ul are deja un *serviciu* deschis/activ/in functiune permanent si acesta poate recepta comenzile mele din sesiunea mea, deschisa pe telefon, adresate direct din grupul meu **WhatsApp**-denumit de catre mine: "**me**"(din care fac parte numai eu, adica numarul meu personal de telefon).
+<hr/>
+</details>
+
+<br/>Astfel, dupa "legarea"/atasarea/"<b>pair</b><i>ing</i>" dintre  **bridge**-ului(nou instalat de aplicatia-opencode) din PC-ul meu local, cu device-ul/smartphone-ul meu(atasarea telefonului meu din Android OS din aplicatia **WhatsApp**, prin citirea, din aplicatia **WhatsApp(Android)**, a codului-**QR** din PC-ul meu, deschisa de aplicatia-**OpenCode**, prin deschiderea in browser a fisierului **qr.html**, deschis in browserul de pe PC, cu ajutorul utilitarul **xdg-open**), am putut da comenzi specifice(ls,status,where...) dar si oricare alte comenzi de la distanta(din reteaua mea locala totusi), direct din **Whatsapp**-ul de pe smartPhone-ul personal(conectat la reteaua mea locala si atasat la bridge-ul, instalat ca plugin in/din **OpenCode**), ca si cand as fi fost in fata terminalului cu **opencode** deschis. Numai ca... *aplicatia* **opencode** din PC, nu trebuie deschisa, deoarece **opencode**-ul are deja un *serviciu* deschis/activ/in functiune permanent si acesta poate recepta comenzile mele din sesiunea mea, deschisa pe telefon, adresate direct din grupul meu **WhatsApp**-denumit de catre mine: "**me**"(din care fac parte numai eu, adica numarul meu personal de telefon).
 Astfel pot da comenzi din **Whatsapp**(de pe telefonul/smarPhone-ul meu... de parca ar fi o "*teleComanda* pt PC") si asta...in timp ce... ma uit sa spunem la TV, sau/ori navighez pe internet.
 <br/>Practic plasez comenzi, pentru serviciul-**OpenCode** instalat de aplicatia-**OpenCode**, din/de pe PC-ul meu, direct si de la distanta(max 30m)...din smartPhone-ul meu(conectat la routerul retelei mele locale).
 
